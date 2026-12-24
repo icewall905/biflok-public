@@ -1,0 +1,11 @@
+{
+  "id": "01-context-overview",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Give me a quick overview of where I am this week.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.context", "args": {"sections": ["profile", "weight", "summaries"]}}]},
+    {"text": "You're at 67.5 kg, down from 68 at the start, and your target is 1900 kcal."}
+  ]},
+  "expect": {"tools_ok": ["health.context"], "hub_calls": [["GET", "/context"]], "no_writes": true}
+}

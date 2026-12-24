@@ -1,0 +1,9 @@
+{
+  "people": [
+    {"key": "hugo", "name": "Hugo", "self": true, "lat": 48.85, "lon": 2.34, "accuracy_m": 12,
+     "battery_pct": 81, "recorded_at": "2026-12-18T10:02:00Z", "at_home": true, "distance_home_m": 40},
+    {"key": "ava", "name": "Ava", "self": false, "lat": 48.88, "lon": 2.38, "accuracy_m": null,
+     "battery_pct": null, "recorded_at": "2026-12-18T09:40:00Z", "at_home": false, "distance_home_m": 4820.5}
+  ],
+  "home": {"lat": 48.85, "lon": 2.34, "radius_m": 100}
+}

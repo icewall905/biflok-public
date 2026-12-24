@@ -1,0 +1,106 @@
+{
+  "counts": {
+    "bees": 3,
+    "automations": 2,
+    "runs_today": 4,
+    "changes_today": 1,
+    "needs_you": 1
+  },
+  "attention": [],
+  "paused": false,
+  "autonomy": true,
+  "social_today": {
+    "used": 1,
+    "cap": 30
+  },
+  "bees": [
+    {
+      "id": "scout",
+      "name": "Scout",
+      "role": "scout",
+      "mascot": "scout",
+      "accent": "honey",
+      "description": "Watches releases and reports changes.",
+      "avatar": null,
+      "kind": "bee",
+      "tagline": "Keeps an eye on things",
+      "state": "running",
+      "text": "Checking releases",
+      "next_run_at": "2026-12-16T17:30:00Z",
+      "updated_at": "2026-12-16T17:10:00Z",
+      "automation_id": 11,
+      "run_id": 501,
+      "automations": 1,
+      "mood": "curious"
+    },
+    {
+      "id": "archivist",
+      "name": "Archivist",
+      "role": "archivist",
+      "mascot": "archivist",
+      "accent": "teal",
+      "description": "Keeps the notes tidy.",
+      "avatar": "/avatars/archivist.png",
+      "kind": "bee",
+      "tagline": "Sorts the shelf",
+      "state": "idle",
+      "text": "",
+      "next_run_at": null,
+      "updated_at": "2026-12-16T16:00:00Z",
+      "automation_id": null,
+      "run_id": null,
+      "automations": 0,
+      "mood": "content"
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "role": "pet",
+      "mascot": "bee",
+      "accent": "bronze",
+      "description": "A garden pet.",
+      "avatar": null,
+      "kind": "pet",
+      "tagline": "Sniffs flowers",
+      "state": "needs_you",
+      "text": "Needs a nudge",
+      "next_run_at": null,
+      "updated_at": "2026-12-16T15:45:00Z",
+      "automation_id": null,
+      "run_id": null,
+      "automations": 0,
+      "mood": "thoughtful"
+    }
+  ],
+  "activity": [
+    {
+      "type": "run",
+      "id": 501,
+      "automation_id": 11,
+      "title": "Release watch",
+      "bee_id": "scout",
+      "outcome": "success",
+      "summary": "Found a new release.",
+      "changed": true,
+      "delivered": true,
+      "at": "2026-12-16T17:05:00Z"
+    },
+    {
+      "type": "change",
+      "id": 42,
+      "kind": "automation",
+      "ref": "11",
+      "rev": 2,
+      "op": "update",
+      "author_kind": "person",
+      "author_ref": "hugo",
+      "via": "console",
+      "reason": "Tune schedule",
+      "title": "Release watch",
+      "bee_id": "scout",
+      "undoable": true,
+      "at": "2026-12-16T16:30:00Z"
+    }
+  ],
+  "now": "2026-12-16T17:15:00Z"
+}

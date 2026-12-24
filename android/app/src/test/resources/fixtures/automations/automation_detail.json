@@ -1,0 +1,66 @@
+{
+  "id": 11,
+  "slug": "release-watch",
+  "person_key": "hugo",
+  "title": "Release watch",
+  "kind": "watch",
+  "bee_id": "scout",
+  "instruction": "Check releases and report changes.",
+  "tools": ["web_search"],
+  "trigger": {
+    "type": "schedule",
+    "rrule": "FREQ=DAILY;BYHOUR=9;BYMINUTE=0",
+    "timezone": "Europe/Copenhagen"
+  },
+  "schedule_id": 41,
+  "condition": "change",
+  "match_hint": null,
+  "delivery": {
+    "mode": "notify",
+    "quiet_hours": true
+  },
+  "budget": {
+    "max_seconds": 120,
+    "max_output_tokens": 600,
+    "max_tool_calls": 4
+  },
+  "probe": null,
+  "state": {},
+  "status": "active",
+  "expires_at": null,
+  "max_runs": null,
+  "runs": [
+    {
+      "id": 501,
+      "automation_id": 11,
+      "automation_rev": 2,
+      "bee_id": "scout",
+      "bee_rev": 2,
+      "trigger_kind": "schedule",
+      "started_at": "2026-12-16T17:05:00Z",
+      "finished_at": "2026-12-16T17:05:04Z",
+      "duration_ms": 4200.5,
+      "outcome": "success",
+      "changed": true,
+      "summary": "Found v2.1.",
+      "delivered": true,
+      "tokens_in": 320,
+      "tokens_out": 180,
+      "tool_calls": 2,
+      "error": null,
+      "trace_turn_id": null,
+      "ping": null,
+      "ping_reason": null
+    }
+  ],
+  "last_run_at": "2026-12-16T17:05:00Z",
+  "last_result": "Found v2.1.",
+  "legacy_watch_id": null,
+  "created_by_run": null,
+  "consecutive_failures": 0,
+  "rev": 2,
+  "created_at": "2026-12-10T09:00:00Z",
+  "updated_at": "2026-12-16T16:30:00Z",
+  "next_run_at": "2026-12-17T08:00:00Z",
+  "last_outcome": "success"
+}

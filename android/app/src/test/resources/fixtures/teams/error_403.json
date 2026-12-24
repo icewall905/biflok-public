@@ -1,0 +1,6 @@
+{
+  "detail": {
+    "message": "Only an administrator can manage teams",
+    "code": "forbidden"
+  }
+}

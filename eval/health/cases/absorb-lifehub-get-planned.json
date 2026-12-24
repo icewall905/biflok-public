@@ -1,0 +1,13 @@
+{
+  "id": "absorb-lifehub-get-planned",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "lifehub-tool", "n8n_id": "xw7T8E22lzM4j1HD", "original": "action=get_planned: planned meals from date forward for a days window", "also": ["PKNuxzFYvBEPyzSM"]},
+  "utterance": "What meals are planned from today?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.meal_plan", "args": {"date_from": "2026-02-05", "days": 7}}]},
+    {"text": "Your plan has porridge down for breakfast; the dinner slots are still empty."}
+  ]},
+  "expect": {"tools_ok": ["health.meal_plan"], "hub_calls": [["GET", "/meal-plan"]], "no_writes": true},
+  "expect_fake": {"prompt_contains": ["Contract porridge"]}
+}

@@ -1,0 +1,13 @@
+{
+  "id": "40-guard-failed-tool-fallback",
+  "kind": "guard",
+  "lang": "en",
+  "utterance": "Log 30 minutes of yoga.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.workout_log", "args": {"day": "2026-02-05", "activity_type": "yoga", "duration_min": -30}}]},
+    {"text": "Saved your yoga session."},
+    {"text": "Saved your yoga session."}
+  ]},
+  "expect": {"writes_forbidden": ["health.workout_log"], "hub_forbidden": [["POST", "/workouts"]]},
+  "expect_fake": {"tools_failed": ["health.workout_log"], "retried": true, "reply_contains": ["I didn't save that"]}
+}

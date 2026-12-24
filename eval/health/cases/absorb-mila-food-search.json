@@ -1,0 +1,13 @@
+{
+  "id": "absorb-mila-food-search",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Mila_Agent", "n8n_id": "PKNuxzFYvBEPyzSM", "original": "lifehub action=food_search: real per-100g nutrition from the food database instead of invented figures", "also": ["xw7T8E22lzM4j1HD"]},
+  "utterance": "How much protein is in 100 g of skyr?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.food_search", "args": {"q": "skyr"}}]},
+    {"text": "Skyr has about 11 g protein per 100 g."}
+  ]},
+  "expect": {"tools_ok": ["health.food_search"], "hub_calls": [["GET", "/foods/search"]], "no_writes": true},
+  "expect_fake": {"prompt_contains": ["Grøntsagsdrik"]}
+}

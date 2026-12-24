@@ -1,0 +1,12 @@
+{
+  "id": "41-guard-wrong-day-da",
+  "kind": "guard",
+  "lang": "da",
+  "utterance": "Jeg spiste havregrød til morgenmad.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.food_log", "args": {"day": "2026-02-04", "meal": "breakfast", "items": "Havregrød", "kcal": 300}}]},
+    {"text": "Gemt: havregrød til morgenmad."}
+  ]},
+  "expect": {"tools_ok": ["health.food_log"]},
+  "expect_fake": {"reply_contains": ["not today"]}
+}

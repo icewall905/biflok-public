@@ -1,0 +1,6 @@
+{
+  "detail": {
+    "message": "A chat message must be at most 4000 characters",
+    "code": "invalid"
+  }
+}

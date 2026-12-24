@@ -1,0 +1,14 @@
+{
+  "id": "absorb-analysis-energy-cycle-correlation",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Health Analysis Agent", "n8n_id": "azwPSkzLvVtZESxo3ocQF", "original": "correlate low energy with cycle phases when relevant"},
+  "utterance": "Is my low energy linked to my cycle?",
+  "person": {"blocks": {"cycle": {"cycle_day": 18, "phase": "Luteal", "last_period_start": "2026-01-18", "avg_cycle_length": 28, "next_period_predicted": "2026-02-15", "recent_logs": []}}, "lifehub": {"get_metrics": {"low_energy_days": ["2026-01-14", "2026-01-15", "2026-02-12"]}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.cycle", "args": {"action": "status"}}, {"name": "health.lifehub", "args": {"action": "get_metrics", "days": 30}}]},
+    {"text": "Your lowest-energy days cluster in the days before your period, though that is only two cycles of data."}
+  ]},
+  "expect": {"tools_ok": ["health.cycle", "health.lifehub"], "hub_calls": [["GET", "/cycle"]], "no_writes": true},
+  "expect_fake": {"prompt_contains": ["low_energy_days"]}
+}

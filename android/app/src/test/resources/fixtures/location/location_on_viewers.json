@@ -1,0 +1,6 @@
+{
+  "settings": {"sharing": true, "share_assistant": true, "share_ha": false, "viewers": ["ava", "bo"]},
+  "last": null,
+  "people": [{"key": "ava", "name": "Ava"}, {"key": "bo", "name": "Bo"}],
+  "home": null
+}

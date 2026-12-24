@@ -1,0 +1,13 @@
+{
+  "id": "absorb-memory-recall-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "memory-tool + save-to-lifeagentmemory", "n8n_id": "sVBOVedcK1Wlt8kN", "original": "memory-tool search", "also": ["V6y3DIlncRZKi4iX"]},
+  "utterance": "Hvad husker du om hvad jeg kan lide at spise?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.memory", "args": {"action": "recall", "q": "kan lide"}}]},
+    {"text": "Jeg har noteret, at du godt kan lide rugbrød."}
+  ]},
+  "expect": {"tools_ok": ["health.memory"], "hub_calls": [["GET", "/memories"]], "no_writes": true},
+  "expect_fake": {"prompt_contains": ["Contract likes rye bread"]}
+}

@@ -1,0 +1,12 @@
+{
+  "id": "absorb-shoppingagent-batch-add-categories",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "shopping-agent (list part)", "n8n_id": "X3Bgt52vW7ZG8fYm", "original": "add_items batched with categories (anti-inflammatory picks)"},
+  "utterance": "Put salmon, spinach and blueberries on the list.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.shopping", "args": {"action": "add", "items": [{"name": "salmon", "category": "fish"}, {"name": "spinach", "category": "vegetables"}, {"name": "blueberries", "category": "fruit"}]}}]},
+    {"text": "Salmon, spinach and blueberries are on the list."}
+  ]},
+  "expect": {"tools_ok": ["health.shopping"], "hub_calls": [["POST", "/shopping", {"items": [{"name": "salmon", "category": "fish"}, {"name": "spinach", "category": "vegetables"}, {"name": "blueberries", "category": "fruit"}]}]]}
+}

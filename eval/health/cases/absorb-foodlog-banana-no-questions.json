@@ -1,0 +1,14 @@
+{
+  "id": "absorb-foodlog-banana-no-questions",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "food-log-agent + food-log-batch-tool", "n8n_id": "5HxQ7AgVbt8Fl7Nla1cYY", "original": "never ask for date/time; infer the meal from the time; search_nutrition then log_food autonomously", "also": ["PVNKzj2rDpfdbCbzmTgHr"]},
+  "utterance": "Log a banana.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.food_resolve", "args": {"components": [{"name": "banana", "g": 120}]}}]},
+    {"tools": [{"name": "health.food_log", "args": {"day": "2026-02-05", "meal": "snack", "items": "Banana", "kcal": 107, "components": [{"name": "banana", "g": 120}]}}]},
+    {"text": "Logged a banana as a snack - about 107 kcal."}
+  ]},
+  "expect": {"tools_ok": ["health.food_resolve", "health.food_log"], "hub_calls": [["POST", "/foods/resolve"], ["POST", "/food-log", {"date": "2026-02-05", "meal": "snack", "kcal": 107, "components": [{"name": "banana", "g": 120}]}]]},
+  "expect_fake": {"retried": false}
+}

@@ -1,0 +1,31 @@
+ask:
+  name: Ask Biflok
+  description: Send text to Biflok and return its reply.
+  fields:
+    text:
+      name: Text
+      required: true
+      selector:
+        text:
+    entry_id:
+      name: Configuration entry ID
+      description: Required when multiple Biflok entries are configured.
+      selector:
+        text:
+    language:
+      name: Language
+      selector:
+        text:
+    conversation_id:
+      name: Conversation ID
+      selector:
+        text:
+reload:
+  name: Reload Biflok
+  description: Reconnect a Biflok configuration entry.
+  fields:
+    entry_id:
+      name: Configuration entry ID
+      description: Required when multiple Biflok entries are configured.
+      selector:
+        text:

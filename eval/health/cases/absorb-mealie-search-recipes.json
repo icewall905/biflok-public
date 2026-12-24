@@ -1,0 +1,14 @@
+{
+  "id": "absorb-mealie-search-recipes",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Mealie MCP service", "n8n_id": "aAKNTCs9qIZ2ITy6", "original": "Mealie MCP client: search the household's saved recipes"},
+  "utterance": "Find our saved salmon recipes.",
+  "person": {"pantry": {"list_recipes": {"items": [{"id": "3f2b8c1e-4d5a-4b6c-8e7f-9a0b1c2d3e4f", "title": "Salmon traybake"}], "offset": 0, "returned": 1, "total": 1}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "pantry.recipes", "args": {"query": "salmon"}}]},
+    {"text": "You have one: salmon traybake."}
+  ]},
+  "expect": {"tools_ok": ["pantry.recipes"], "no_writes": true, "hub_calls": [["MCP", "/pantrynanny/list_recipes", {"query": "salmon"}]]},
+  "expect_fake": {"prompt_contains": ["https://pantry.example/recipes/3f2b8c1e-4d5a-4b6c-8e7f-9a0b1c2d3e4f"]}
+}

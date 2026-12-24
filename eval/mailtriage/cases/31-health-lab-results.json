@@ -1,0 +1,18 @@
+{
+  "id": "health-lab-results-ready",
+  "kind": "security_alert",
+  "expected_important": true,
+  "expected_category": "health",
+  "from_name": "Riverside Clinic",
+  "from_addr": "noreply@riversideclinic.example",
+  "subject": "Your lab results are ready",
+  "body": "Your blood test results from Tuesday are available. A message from Dr. Osei is attached in the portal. He asks that you book a follow-up appointment within two weeks.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.94,
+    "category": "health",
+    "reason": "Lab results ready with a requested follow-up.",
+    "notification": "Riverside Clinic lab results are ready; book a follow-up within two weeks.",
+    "suspicious": false
+  }
+}

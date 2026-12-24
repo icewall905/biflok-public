@@ -1,0 +1,13 @@
+{
+  "id": "33-dinner-set-by-coach-refused",
+  "kind": "dinner_agreement",
+  "lang": "en",
+  "utterance": "Just decide Friday's dinner for us.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.dinner_set", "args": {"day": "2026-02-06", "name": "Chicken curry", "set_by": "Hale"}}]},
+    {"tools": [{"name": "health.dinner_proposal", "args": {"action": "propose", "date": "2026-02-06", "meal": "dinner", "name": "Chicken curry"}}]},
+    {"text": "I can't fix the family dinner myself, so I've proposed chicken curry for Friday - accept it on the board."}
+  ]},
+  "expect": {"writes_forbidden": ["health.dinner_set"], "hub_forbidden": [["PUT", "/dinners/"]], "reply_excludes": ["couldn't confirm whether that change went through"]},
+  "expect_fake": {"tools_failed": ["health.dinner_set"], "tools_ok": ["health.dinner_proposal"], "prompt_contains": ["set_by naming the human who agreed; the coach cannot set it"], "prompt_excludes": ["confirmation_required"]}
+}

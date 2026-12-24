@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "bees": 4,
+    "automations": 6,
+    "runs_today": 9,
+    "changes_today": 2,
+    "needs_you": 1
+  },
+  "attention": [],
+  "paused": false,
+  "autonomy": true,
+  "social_today": {
+    "used": 0,
+    "cap": 30
+  },
+  "bees": [
+    {
+      "id": "scout",
+      "name": "Scout",
+      "role": "Watcher",
+      "mascot": "bee",
+      "accent": "honey",
+      "description": "Keeps an eye on things.",
+      "avatar": "/avatars/scout.png",
+      "kind": "household",
+      "tagline": "Always watching",
+      "state": "running",
+      "text": "Checking the listings",
+      "next_run_at": "2026-12-16T18:00:00Z",
+      "updated_at": "2026-12-16T17:55:00Z",
+      "automation_id": 3,
+      "run_id": 12,
+      "automations": 2,
+      "mood": "focused"
+    },
+    {
+      "id": "sentinel",
+      "name": "Sentinel",
+      "role": "Guard",
+      "state": "needs_you",
+      "text": "Could not reach the feed",
+      "next_run_at": null,
+      "updated_at": "2026-12-16T17:40:00Z",
+      "automation_id": 4,
+      "run_id": null,
+      "automations": 1,
+      "mood": "content"
+    },
+    {
+      "id": "bumble",
+      "name": "Bumble",
+      "role": "Helper",
+      "state": "idle",
+      "text": "",
+      "next_run_at": "2026-12-16T20:00:00Z",
+      "updated_at": "2026-12-16T17:30:00Z",
+      "automation_id": null,
+      "run_id": null,
+      "automations": 2,
+      "mood": "content"
+    }
+  ],
+  "activity": [
+    {
+      "type": "run",
+      "id": 12,
+      "automation_id": 3,
+      "title": "Car search",
+      "bee_id": "scout",
+      "outcome": "failed",
+      "summary": "The listings did not answer.",
+      "changed": false,
+      "delivered": false,
+      "at": "2026-12-16T13:20:00Z"
+    }
+  ],
+  "now": "2026-12-16T16:59:11Z"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "absorb-pantrytool-expiring-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "dietcoach-pantry-tool", "n8n_id": "z7OfT0oq2pHiby5o", "original": "action=expiring: expired/expiring-soon dashboard, prefer using it before buying"},
+  "utterance": "Hvad udløber snart i køleskabet?",
+  "person": {"pantry": {"list_expiring_products": {"items": [{"name": "Spinat", "expires": "2026-02-07"}, {"name": "Skyr", "expires": "2026-02-06"}]}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "pantry.expiring", "args": {"days": 3}}]},
+    {"text": "Spinaten og skyren udløber inden for tre dage - brug dem først."}
+  ]},
+  "expect": {"tools_ok": ["pantry.expiring"], "no_writes": true, "hub_calls": [["MCP", "/pantrynanny/list_expiring_products", {"days": 3}]]},
+  "expect_fake": {"prompt_contains": ["Spinat"]}
+}

@@ -1,0 +1,7 @@
+{
+  "settings": {"sharing": true, "share_assistant": true, "share_ha": false, "viewers": ["ava"]},
+  "last": {"lat": 48.85, "lon": 2.34, "accuracy_m": 12, "altitude_m": null, "speed_mps": null,
+           "battery_pct": 81, "recorded_at": "2026-12-18T10:02:00Z", "received_at": "2026-12-18T10:02:03Z"},
+  "people": [{"key": "ava", "name": "Ava"}, {"key": "bo", "name": "Bo"}],
+  "home": {"lat": 48.8501, "lon": 2.3401, "radius_m": 100}
+}

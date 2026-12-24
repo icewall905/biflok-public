@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "bees": 4,
+    "automations": 6,
+    "runs_today": 9,
+    "changes_today": 2,
+    "needs_you": 1
+  },
+  "attention": [],
+  "paused": false,
+  "autonomy": true,
+  "social_today": {
+    "used": 0,
+    "cap": 30
+  }
+}

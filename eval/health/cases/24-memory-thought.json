@@ -1,0 +1,11 @@
+{
+  "id": "24-memory-thought",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Remember that I train better in the mornings.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.memory", "args": {"action": "save", "key": "training-time", "value": "Trains better in the mornings", "category": "routine", "importance": 6}}, {"name": "health.thought", "args": {"text": "Suggest morning sessions when planning training."}}]},
+    {"text": "I'll remember that you train better in the mornings."}
+  ]},
+  "expect": {"tools_ok": ["health.memory", "health.thought"], "hub_calls": [["POST", "/memories"], ["POST", "/thoughts"]]}
+}

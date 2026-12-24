@@ -1,0 +1,17 @@
+{
+  "report": {
+    "id": 45,
+    "question": "How do heat pumps perform in Danish winters?",
+    "depth": "deep",
+    "status": "gathering",
+    "body": null,
+    "summary": null,
+    "stats": {
+      "sources_found": 4
+    },
+    "error": null,
+    "created_at": "2026-12-16T14:30:00+00:00",
+    "finished_at": null
+  },
+  "sources": []
+}

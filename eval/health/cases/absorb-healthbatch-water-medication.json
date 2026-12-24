@@ -1,0 +1,12 @@
+{
+  "id": "absorb-healthbatch-water-medication",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "health-agent-batch-tool + health-log-batch-tool-v2", "n8n_id": "vLrQblqXtg6eeJmC_OELU", "original": "log_metric / log_daily for water and medication", "also": ["HQ6v4njOymDCRCGl"]},
+  "utterance": "Log 500 ml of water and that I took my levothyroxine 50 mcg this morning.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.lifehub_log", "args": {"action": "log_water", "amount": 500}}, {"name": "health.lifehub_log", "args": {"action": "log_medication", "name": "levothyroxine", "dosage": "50 mcg", "taken_at": "2026-02-05T07:30:00"}}]},
+    {"text": "Logged 500 ml of water and your levothyroxine 50 mcg."}
+  ]},
+  "expect": {"tools_ok": ["health.lifehub_log"], "hub_calls": [["POST", "/lifehub/water", {"amount": 500}], ["POST", "/lifehub/medications", {"name": "levothyroxine", "dosage": "50 mcg", "taken_at": "2026-02-05T07:30:00"}]]}
+}

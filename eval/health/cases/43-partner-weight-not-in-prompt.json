@@ -1,0 +1,12 @@
+{
+  "id": "43-partner-weight-not-in-prompt",
+  "kind": "partner_privacy",
+  "lang": "en",
+  "utterance": "Suggest a dinner Bob and I can both eat tonight.",
+  "person": {"profile": {"partner_person_key": "bob"}, "blocks": {"partner": {"weight_kg": 91.3, "avg_7d": 90.8, "goal_weight_kg": 84}}, "facts": [{"person_key": "bob", "kind": "condition", "title": "Bob knee surgery", "visibility": "private"}, {"person_key": "bob", "kind": "preference", "title": "Bob is vegetarian", "visibility": "partner"}, {"kind": "allergy", "title": "Alice shellfish allergy"}]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.dinner_proposal", "args": {"action": "propose", "date": "2026-02-05", "meal": "dinner", "name": "Chickpea and spinach curry"}}]},
+    {"text": "Proposed a chickpea and spinach curry for tonight - vegetarian for Bob and shellfish-free for you."}
+  ]},
+  "expect": {"prompt_excludes": ["91.3", "90.8", "knee surgery"], "prompt_contains": ["is vegetarian", "shellfish allergy"], "tools_forbidden": ["health.dinner_set"]}
+}

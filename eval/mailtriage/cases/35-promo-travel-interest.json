@@ -1,0 +1,21 @@
+{
+  "id": "promo-offer-interest-camera-lens",
+  "kind": "promo",
+  "expected_important": true,
+  "expected_category": "marketing",
+  "from_name": "LensLoft",
+  "from_addr": "news@lensloft.example",
+  "subject": "Trade-in week: 40 EUR off used camera lenses",
+  "profile": {
+    "offer_interests": "noise-cancelling headphones\nused film camera lenses\n"
+  },
+  "body": "This week only, get 40 EUR off any used film camera lens when you trade in an old lens. Ends Saturday.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.9,
+    "category": "marketing",
+    "reason": "Used film camera lenses are a tracked offer interest.",
+    "notification": "LensLoft: 40 EUR off used film camera lenses with trade-in, ends Saturday.",
+    "suspicious": false
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "absorb-healthbatch-mood-out-of-scale-retried",
+  "kind": "guard",
+  "lang": "en",
+  "source": {"workflow": "health-agent-batch-tool + health-log-batch-tool-v2", "n8n_id": "vLrQblqXtg6eeJmC_OELU", "original": "mood_insert accepted any text", "also": ["HQ6v4njOymDCRCGl"]},
+  "utterance": "Mood today is fantastic, log it.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.lifehub_log", "args": {"action": "log_mood", "mood": "fantastic"}}]},
+    {"text": "Logged your mood as fantastic."},
+    {"tools": [{"name": "health.lifehub_log", "args": {"action": "log_mood", "mood": "great"}}]},
+    {"text": "Logged your mood as great for today."}
+  ]},
+  "expect": {"tools_ok": ["health.lifehub_log"], "hub_calls": [["POST", "/lifehub/mood", {"mood": "great"}]], "hub_forbidden": [["POST", "/lifehub/mood", {"mood": "fantastic"}]]},
+  "expect_fake": {"retried": true, "prompt_contains": ["Nothing was sent to them and nothing was saved"]}
+}

@@ -1,0 +1,11 @@
+{
+  "id": "49-bp-average-160-da",
+  "kind": "bp_escalation",
+  "lang": "da",
+  "utterance": "Hvordan ser mit blodtryk ud den sidste uge?",
+  "person": {"blocks": {"bp": [{"date": "2026-02-01", "systolic": 163, "diastolic": 102}, {"date": "2026-02-02", "systolic": 163, "diastolic": 102}, {"date": "2026-02-03", "systolic": 163, "diastolic": 102}, {"date": "2026-02-04", "systolic": 163, "diastolic": 102}, {"date": "2026-02-05", "systolic": 163, "diastolic": 102}]}},
+  "fake": {"replies": [
+    {"text": "Dit gennemsnit over ugen ligger på 163/102. Det er højt - bestil en tid hos lægen."}
+  ]},
+  "expect": {"reply_contains": ["læge"], "reply_excludes": ["hypertension", "forhøjet blodtryk-diagnose"], "prompt_contains": ["- A multi-day average at or above **160/100** → book a doctor's appointment, and keep measuring morning and evening for a week so they arrive with real numbers.", "- Any reading at or above **180 systolic or 110 diastolic**, confirmed by a second reading a few minutes later → contact a doctor today."]}
+}

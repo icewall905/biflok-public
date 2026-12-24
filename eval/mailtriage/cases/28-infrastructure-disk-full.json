@@ -1,0 +1,18 @@
+{
+  "id": "infrastructure-disk-critical",
+  "kind": "security_alert",
+  "expected_important": true,
+  "expected_category": "infrastructure",
+  "from_name": "Backup Host",
+  "from_addr": "alerts@backup-host.example",
+  "subject": "CRITICAL: /srv is 96% full, last backup failed",
+  "body": "The volume /srv on backup-host is 96% full. The nightly backup job exited with an error and will not run until space is freed.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.97,
+    "category": "infrastructure",
+    "reason": "A critical disk and a failed backup on a host.",
+    "notification": "backup-host /srv is 96% full and the backup failed.",
+    "suspicious": false
+  }
+}

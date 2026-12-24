@@ -1,0 +1,5 @@
+[
+  {"id":"audio-paraphrase","input":{"text":"Put something jazzy on"},"lane":"tier1","expert":"media","reason":"semantic","capabilities":["media"]},
+  {"id":"wind-paraphrase","input":{"text":"How windy is it going to get?"},"lane":"tier1","expert":"research","reason":"semantic","capabilities":["weather"]},
+  {"id":"weak-embedding-falls-back","input":{"text":"Will we need a jacket outside?"},"lane":"tier1","expert":"generalist","reason":"fallback"}
+]

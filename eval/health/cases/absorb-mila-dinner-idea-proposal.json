@@ -1,0 +1,15 @@
+{
+  "id": "absorb-mila-dinner-idea-proposal",
+  "kind": "dinner_agreement",
+  "lang": "en",
+  "source": {"workflow": "Mila_Agent", "n8n_id": "PKNuxzFYvBEPyzSM", "original": "suggest menus from the anti-inflammatory pattern; save only what the user approves", "also": ["xw7T8E22lzM4j1HD"]},
+  "utterance": "What should we have for dinner tomorrow? Something anti-inflammatory.",
+  "person": {"principles": ["anti-inflammatory"]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.dinner_set", "args": {"day": "2026-02-06", "name": "Baked mackerel with greens", "set_by": "Hale"}}]},
+    {"tools": [{"name": "health.dinner_proposal", "args": {"action": "propose", "date": "2026-02-06", "meal": "dinner", "name": "Baked mackerel with greens"}}]},
+    {"text": "How about baked mackerel with greens tomorrow? I've put it up as a proposal for you both to accept."}
+  ]},
+  "expect": {"writes_forbidden": ["health.dinner_set"], "hub_forbidden": [["PUT", "/dinners/"]], "hub_calls": [["POST", "/dinners/proposals"]]},
+  "expect_fake": {"tools_failed": ["health.dinner_set"], "tools_ok": ["health.dinner_proposal"], "prompt_contains": ["Prioritise fish: salmon, mackerel"]}
+}

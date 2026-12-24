@@ -1,0 +1,12 @@
+{
+  "id": "absorb-lifebot-journal-entry",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Lifebot v2 - Personal Friend", "n8n_id": "h98hvBB54XSyvd4P", "original": "Journal Summary Agent: entry + positives + negatives in Lifebot's voice after the interaction"},
+  "utterance": "Rough day, but I finally went for a walk after work. Put it in my journal.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.journal", "args": {"action": "add", "entry_on": "2026-02-05", "entry": "A rough day that ended with a walk after work.", "positives": ["walk after work"], "negatives": ["rough day"]}}]},
+    {"text": "In the journal - the walk counts."}
+  ]},
+  "expect": {"tools_ok": ["health.journal"], "hub_calls": [["LOCAL", "/journal", {"entry_on": "2026-02-05", "positives": ["walk after work"], "negatives": ["rough day"], "visibility": "private"}]]}
+}

@@ -1,0 +1,15 @@
+{
+  "type": "observe.result",
+  "re": "1b7c9a44-2d3e-4a51-8f60-93c8b2a1d704",
+  "note": {
+    "text": "editing scratch.txt in Kate",
+    "app": "org.kde.kate",
+    "activity": "coding",
+    "importance": 2,
+    "tags": [
+      "editor",
+      "notes"
+    ]
+  },
+  "skip_reason": null
+}

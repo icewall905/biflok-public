@@ -1,0 +1,69 @@
+# Local planning and operational data
+/PLAN.md
+**/plan-*.md
+**/PLAN-*.md
+/eval/local/
+/deploy/data/
+*.log
+*.sqlite
+*.sqlite3
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+.secrets/
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+
+# Node and Vite
+node_modules/
+.vite/
+/web/coverage/
+*.tsbuildinfo
+
+# Local editor and agent state
+.DS_Store
+.idea/
+.vscode/
+/.agents/
+/.aws/
+/.codex/
+/.kilo/
+
+# Local plans (not tracked)
+/upgrade-plan/
+/android-app-plan/
+/house-bee-plan/
+/life-desk-plan/
+/week-desk-plan/
+/night-school-plan/
+/health-bee-plan/
+/mail-bee-plan/
+/mail-client-plan/
+/production-plan/
+
+# Your own names and domains, for tools/check_private.py
+/.private-terms
+
+# Local workstation files
+/.claude/
+/bee_avatars/
+/server/uv.lock
+desktop/.ci/

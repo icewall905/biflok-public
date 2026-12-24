@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-12-16T17:00:00Z",
+  "preferences": [
+    {
+      "key": "language",
+      "value": "da",
+      "source": "explicit",
+      "confidence": 1,
+      "source_turn_id": null,
+      "updated_at": "2026-12-15T09:00:00Z"
+    },
+    {
+      "key": "units",
+      "value": "metric",
+      "source": "explicit",
+      "confidence": 1,
+      "source_turn_id": null,
+      "updated_at": "2026-12-15T09:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "16-workout-amend",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "That walk on Sunday was 45 minutes, not 30.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.workouts", "args": {"date_from": "2026-02-01", "date_to": "2026-02-01"}}]},
+    {"tools": [{"name": "health.workout_amend", "args": {"workout_id": 1, "duration_min": 45}}]},
+    {"text": "Updated Sunday's walk to 45 minutes."}
+  ]},
+  "expect": {"tools_ok": ["health.workouts"], "tools_called": ["health.workout_amend"], "hub_calls": [["GET", "/workouts"]]}
+}

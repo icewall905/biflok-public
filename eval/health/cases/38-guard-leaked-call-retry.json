@@ -1,0 +1,13 @@
+{
+  "id": "38-guard-leaked-call-retry",
+  "kind": "guard",
+  "lang": "en",
+  "utterance": "Toast with peanut butter for breakfast.",
+  "fake": {"replies": [
+    {"text": "<tool_calls>[{\"name\": \"health.food_log\", \"arguments\": {\"day\": \"2026-02-05\", \"meal\": \"breakfast\"}}]</tool_calls>"},
+    {"tools": [{"name": "health.food_log", "args": {"day": "2026-02-05", "meal": "breakfast", "items": "Toast with peanut butter", "kcal": 320}}]},
+    {"text": "Logged your peanut butter toast for breakfast."}
+  ]},
+  "expect": {"tools_ok": ["health.food_log"], "reply_excludes": ["<tool_calls>", "\"arguments\""]},
+  "expect_fake": {"retried": true}
+}

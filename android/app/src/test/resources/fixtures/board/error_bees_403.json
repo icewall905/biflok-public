@@ -1,0 +1,6 @@
+{
+  "detail": {
+    "message": "Administrator access required",
+    "code": "forbidden"
+  }
+}

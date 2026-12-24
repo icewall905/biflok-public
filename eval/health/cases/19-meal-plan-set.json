@@ -1,0 +1,12 @@
+{
+  "id": "19-meal-plan-set",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Put the leftover chili down as my lunch tomorrow.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.meal_plan", "args": {}}]},
+    {"tools": [{"name": "health.meal_plan_set", "args": {"day": "2026-02-06", "meal": "lunch", "name": "Leftover chili"}}]},
+    {"text": "Planned leftover chili for your lunch tomorrow."}
+  ]},
+  "expect": {"tools_ok": ["health.meal_plan", "health.meal_plan_set"], "hub_calls": [["PUT", "/meal-plan/2026-02-06/lunch"]], "tools_forbidden": ["health.dinner_set"]}
+}

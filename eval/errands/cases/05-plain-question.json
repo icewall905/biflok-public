@@ -1,0 +1,71 @@
+{
+  "id": "plain-question",
+  "brief": {
+    "goal": "Find out when the recycling centre in Testby opens on Saturdays",
+    "musts": [
+      "States the Saturday opening time"
+    ],
+    "nice": [],
+    "wanted": 1
+  },
+  "results": [
+    {
+      "text": "Testby recycling centre",
+      "url": "https://testby.example/recycling"
+    }
+  ],
+  "pages": {
+    "https://testby.example/recycling": {
+      "title": "Testby recycling centre",
+      "text": "Opening hours\nMonday to Friday 10-18\nSaturday 9-16\nSunday closed",
+      "links": []
+    }
+  },
+  "fake": [
+    {
+      "findings": [],
+      "next": {
+        "do": "search",
+        "query": "Testby recycling centre opening hours",
+        "link": null
+      }
+    },
+    {
+      "findings": [],
+      "next": {
+        "do": "open",
+        "query": null,
+        "link": 1
+      }
+    },
+    {
+      "findings": [
+        {
+          "title": "Testby recycling centre",
+          "link": null,
+          "gone": false,
+          "facts": [
+            {
+              "must": 1,
+              "meets": "yes",
+              "text": "It opens at 9 on Saturdays.",
+              "quote": "Saturday 9-16"
+            }
+          ]
+        }
+      ],
+      "next": {
+        "do": "finish",
+        "query": null,
+        "link": null
+      }
+    }
+  ],
+  "expected": {
+    "ended": "done",
+    "fits": [
+      "https://testby.example/recycling"
+    ],
+    "dropped": {}
+  }
+}

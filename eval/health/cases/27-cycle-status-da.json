@@ -1,0 +1,11 @@
+{
+  "id": "27-cycle-status-da",
+  "kind": "tool",
+  "lang": "da",
+  "utterance": "Hvor er jeg i min cyklus?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.cycle", "args": {"action": "status"}}]},
+    {"text": "Ifølge loggen er du i lutealfasen, men der mangler nok en logget menstruation."}
+  ]},
+  "expect": {"tools_ok": ["health.cycle"], "hub_calls": [["GET", "/cycle"]], "hub_forbidden": [["POST", "/cycle/log"]]}
+}

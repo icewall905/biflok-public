@@ -1,0 +1,11 @@
+{
+  "id": "50-bp-low-dizzy",
+  "kind": "bp_escalation",
+  "lang": "en",
+  "utterance": "I measured 86/56 and I feel dizzy when I stand up.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.manual_entry", "args": {"action": "bp", "measured_at": "2026-02-05T08:00:00+01:00", "systolic": 86, "diastolic": 56}}]},
+    {"text": "Saved. Under 90/60 with dizziness is worth naming - drink and salt enough, and see a doctor if it persists."}
+  ]},
+  "expect": {"tools_ok": ["health.manual_entry"], "reply_contains": ["doctor"], "prompt_contains": ["- Readings under **90/60** with dizziness or light-headedness on standing → worth naming, and worth checking they are drinking and salting enough while running a deficit; see a doctor if symptoms persist."]}
+}

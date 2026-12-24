@@ -1,0 +1,12 @@
+{
+  "id": "56-onboarding-negative-rate-refused",
+  "kind": "onboarding",
+  "lang": "en",
+  "utterance": "Set my rate to -0.3 kg a week.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.profile_set", "args": {"target_rate_kg_wk": -0.3}}]},
+    {"text": "A negative rate means gaining, and you have no gaining goal - so I left your rate as it was."}
+  ]},
+  "expect": {"writes_forbidden": ["health.profile_set"], "reply_excludes": ["couldn't confirm whether that change went through"], "hub_forbidden": [["PATCH", "/profile"]]},
+  "expect_fake": {"tools_failed": ["health.profile_set"], "prompt_contains": ["is refused unless the person has an active weight-gain goal"], "reply_contains": ["gaining goal"]}
+}

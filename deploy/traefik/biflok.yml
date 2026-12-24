@@ -1,0 +1,50 @@
+# Biflok route group for the Traefik v3 file provider (/opt/traefik/dynamic/*.yml).
+# Only the canonical Biflok host and the authorized old-host redirect are defined here.
+# Unrelated live aliases and other route files are deliberately not touched.
+http:
+  routers:
+    biflok-canonical-web:
+      rule: "Host(`biflok.example`)"
+      entryPoints:
+        - web
+      middlewares:
+        - biflok-https-redirect
+      service: noop@internal
+    biflok-canonical-secure:
+      rule: "Host(`biflok.example`)"
+      entryPoints:
+        - websecure
+      service: biflok
+      tls: {}
+    biflok-legacy-host-redirect-web:
+      rule: "Host(`retinue.example`)"
+      priority: 100
+      entryPoints:
+        - web
+      middlewares:
+        - biflok-legacy-host-redirect
+      service: noop@internal
+    biflok-legacy-host-redirect-secure:
+      rule: "Host(`retinue.example`)"
+      priority: 100
+      entryPoints:
+        - websecure
+      middlewares:
+        - biflok-legacy-host-redirect
+      service: noop@internal
+      tls: {}
+  middlewares:
+    biflok-https-redirect:
+      redirectScheme:
+        scheme: https
+        permanent: true
+    biflok-legacy-host-redirect:
+      redirectRegex:
+        regex: "^https?://retinue\\.example(:[0-9]+)?(.*)$"
+        replacement: "https://biflok.example$2"
+        permanent: true
+  services:
+    biflok:
+      loadBalancer:
+        servers:
+          - url: "http://192.0.2.166:5992"

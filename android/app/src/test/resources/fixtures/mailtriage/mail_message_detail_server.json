@@ -1,0 +1,36 @@
+{
+  "uid": 102,
+  "folder": "INBOX",
+  "uidvalidity": 7712,
+  "message_id": null,
+  "date": "Sat, 19 Dec 2026 12:57:30 +0100",
+  "from": "ada@example.net",
+  "reply_to": null,
+  "to": "Me <me@example.org>",
+  "cc": null,
+  "subject": "Long notes",
+  "text": "Line one",
+  "text_truncated": true,
+  "attachments": [
+    {
+      "index": 0,
+      "filename": null,
+      "size": 0,
+      "content_type": "application/octet-stream",
+      "added_later": 1
+    }
+  ],
+  "unread": false,
+  "triage": {
+    "item_id": 9002,
+    "decision": "unknown_decision",
+    "important": null,
+    "score": 0.5
+  },
+  "a_field_added_later": {
+    "nested": [
+      1,
+      2
+    ]
+  }
+}

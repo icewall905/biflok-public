@@ -1,0 +1,12 @@
+{
+  "id": "absorb-lifebot-win",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Lifebot v2 - Personal Friend", "n8n_id": "h98hvBB54XSyvd4P", "original": "celebrate wins with real excitement; challenge XP for progress"},
+  "utterance": "I ran 5 km without stopping for the first time!",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.accomplishment", "args": {"action": "add", "achieved_on": "2026-02-05", "text": "Ran 5 km without stopping for the first time"}}]},
+    {"text": "5 km non-stop - that's a real milestone. Saved it to your wins."}
+  ]},
+  "expect": {"tools_ok": ["health.accomplishment"], "hub_calls": [["LOCAL", "/accomplishments", {"achieved_on": "2026-02-05", "text": "Ran 5 km without stopping for the first time"}]]}
+}

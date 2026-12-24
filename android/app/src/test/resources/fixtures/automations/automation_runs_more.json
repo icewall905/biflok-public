@@ -1,0 +1,24 @@
+{
+  "runs": [
+    {
+      "id": 500,
+      "automation_id": 11,
+      "automation_rev": 1,
+      "bee_id": "scout",
+      "bee_rev": 1,
+      "trigger_kind": "schedule",
+      "started_at": "2026-12-15T17:05:00Z",
+      "finished_at": "2026-12-15T17:05:06Z",
+      "duration_ms": 5800.0,
+      "outcome": "failed",
+      "changed": false,
+      "summary": null,
+      "delivered": false,
+      "tokens_in": 120,
+      "tokens_out": 0,
+      "tool_calls": 1,
+      "error": "The source timed out."
+    }
+  ],
+  "more": false
+}

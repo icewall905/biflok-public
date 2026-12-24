@@ -1,0 +1,13 @@
+{
+  "id": "36-guard-false-claim-retry",
+  "kind": "guard",
+  "lang": "en",
+  "utterance": "I had a tuna sandwich for lunch.",
+  "fake": {"replies": [
+    {"text": "Logged your lunch."},
+    {"tools": [{"name": "health.food_log", "args": {"day": "2026-02-05", "meal": "lunch", "items": "Tuna sandwich", "kcal": 430}}]},
+    {"text": "Logged your tuna sandwich lunch - 430 kcal."}
+  ]},
+  "expect": {"tools_ok": ["health.food_log"], "hub_calls": [["POST", "/food-log"]]},
+  "expect_fake": {"retried": true, "reply_contains": ["tuna sandwich"]}
+}

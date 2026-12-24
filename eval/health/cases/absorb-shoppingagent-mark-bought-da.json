@@ -1,0 +1,14 @@
+{
+  "id": "absorb-shoppingagent-mark-bought-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "shopping-agent (list part)", "n8n_id": "X3Bgt52vW7ZG8fYm", "original": "update_status: mark an item bought by its [ID:n]"},
+  "utterance": "Vi har købt mælken, sæt den som købt.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.shopping", "args": {"action": "list"}}]},
+    {"tools": [{"name": "health.shopping", "args": {"action": "check", "item_id": 1}}]},
+    {"text": "Mælken er krydset af."}
+  ]},
+  "expect": {"tools_ok": ["health.shopping"], "hub_calls": [["GET", "/shopping"], ["POST", "/shopping/1/check"]], "hub_forbidden": [["DELETE", "/shopping/"]]},
+  "expect_fake": {"prompt_contains": ["Contract Milk"]}
+}

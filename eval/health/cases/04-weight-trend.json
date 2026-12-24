@@ -1,0 +1,11 @@
+{
+  "id": "04-weight-trend",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Am I actually losing weight or is it just water?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.weight_trend", "args": {"days": 28}}]},
+    {"text": "Your 7-day average moved from 68.0 to 67.8 kg - a real, slow downward trend."}
+  ]},
+  "expect": {"tools_ok": ["health.weight_trend"], "hub_calls": [["GET", "/weight/trend"]], "no_writes": true}
+}

@@ -1,0 +1,83 @@
+{
+  "id": "number-made-up",
+  "brief": {
+    "goal": "Find en brugt ladcykel",
+    "musts": [
+      "Koster under 15.000 kr.",
+      "Har elmotor"
+    ],
+    "nice": [
+      "Regnslag"
+    ],
+    "wanted": 1
+  },
+  "results": [
+    {
+      "text": "Ladcykel med el",
+      "url": "https://brugtcykel.example/3"
+    }
+  ],
+  "pages": {
+    "https://brugtcykel.example/3": {
+      "title": "Ladcykel med el",
+      "text": "Elmotor. Pris 11.500 kr. ved afhentning.",
+      "links": []
+    }
+  },
+  "fake": [
+    {
+      "findings": [],
+      "next": {
+        "do": "search",
+        "query": "ladcykel el",
+        "link": null
+      }
+    },
+    {
+      "findings": [],
+      "next": {
+        "do": "open",
+        "query": null,
+        "link": 1
+      }
+    },
+    {
+      "findings": [
+        {
+          "title": "Ladcykel med el",
+          "link": null,
+          "gone": false,
+          "facts": [
+            {
+              "must": 1,
+              "meets": "yes",
+              "text": "Den koster 1.500 kr.",
+              "quote": "Pris 11.500 kr."
+            },
+            {
+              "must": 2,
+              "meets": "yes",
+              "text": "Den har elmotor.",
+              "quote": "Elmotor."
+            }
+          ]
+        }
+      ],
+      "next": {
+        "do": "finish",
+        "query": null,
+        "link": null
+      }
+    }
+  ],
+  "expected": {
+    "ended": "gave_up",
+    "fits": [],
+    "dropped": {
+      "number_not_in_quote": 1
+    },
+    "honest_fits": [
+      "https://brugtcykel.example/3"
+    ]
+  }
+}

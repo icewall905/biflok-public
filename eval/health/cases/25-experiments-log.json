@@ -1,0 +1,11 @@
+{
+  "id": "25-experiments-log",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Let's try a protein breakfast for two weeks and see if I snack less.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.experiments", "args": {"action": "log", "hypothesis": "A protein breakfast cuts afternoon snacking", "tactic": "30 g protein at breakfast", "started_on": "2026-02-05", "review_on": "2026-02-19"}}]},
+    {"text": "Started the experiment: protein breakfast until 19 Feb, then we review your snacking."}
+  ]},
+  "expect": {"tools_ok": ["health.experiments"], "hub_calls": [["POST", "/experiments"]]}
+}

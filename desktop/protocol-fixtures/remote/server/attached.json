@@ -1,0 +1,30 @@
+{
+  "type": "attached",
+  "session": "3f2b9c4e-1a7d-4c3e-9b8a-5d6e7f8a9b0c",
+  "state": {
+    "id": "3f2b9c4e-1a7d-4c3e-9b8a-5d6e7f8a9b0c",
+    "person": "hugo",
+    "person_name": "Hugo",
+    "platform": "kde-wayland",
+    "client_version": "0.1.0",
+    "started_at": "2026-12-17T09:00:00Z",
+    "device_name": "Desktop",
+    "mode": "idle",
+    "remote_allowed": true,
+    "controllable": true,
+    "busy": false,
+    "active_app": "firefox"
+  },
+  "history": [
+    {
+      "role": "user",
+      "text": "What is on my screen?",
+      "at": "2026-12-17T09:01:00Z"
+    },
+    {
+      "role": "assistant",
+      "text": "Firefox, showing Biflok.",
+      "at": "2026-12-17T09:01:04Z"
+    }
+  ]
+}

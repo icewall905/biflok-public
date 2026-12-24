@@ -1,0 +1,58 @@
+[
+  {
+    "id": 42,
+    "kind": "reminder",
+    "message": "Call the dentist before noon.",
+    "status": "queued",
+    "due_at": "2099-12-16T18:30:00Z",
+    "notify_status": null,
+    "delivered_at": null,
+    "notified_at": null,
+    "acknowledged_at": null,
+    "speaker_prompt_until": null,
+    "speaker_fallback_at": null,
+    "notify_kind": "push"
+  },
+  {
+    "id": 41,
+    "kind": "reminder",
+    "message": "Take out the bins.",
+    "status": "delivered",
+    "due_at": "2026-12-16T07:00:00Z",
+    "notify_status": "sent",
+    "delivered_at": "2026-12-16T07:00:05Z",
+    "notified_at": "2026-12-16T07:00:05Z",
+    "acknowledged_at": null,
+    "speaker_prompt_until": null,
+    "speaker_fallback_at": null,
+    "notify_kind": "voice"
+  },
+  {
+    "id": 43,
+    "kind": "reminder",
+    "message": "Water the plants on Saturday.",
+    "status": "queued",
+    "due_at": "2099-12-19T09:00:00Z",
+    "notify_status": null,
+    "delivered_at": null,
+    "notified_at": null,
+    "acknowledged_at": null,
+    "speaker_prompt_until": null,
+    "speaker_fallback_at": null,
+    "notify_kind": null
+  },
+  {
+    "id": 44,
+    "kind": "timer",
+    "message": "Pasta timer",
+    "status": "cancelled",
+    "due_at": "2099-12-16T17:00:00Z",
+    "notify_status": null,
+    "delivered_at": null,
+    "notified_at": null,
+    "acknowledged_at": null,
+    "speaker_prompt_until": null,
+    "speaker_fallback_at": null,
+    "notify_kind": null
+  }
+]

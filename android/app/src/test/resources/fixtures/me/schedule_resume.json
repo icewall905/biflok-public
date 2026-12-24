@@ -1,0 +1,21 @@
+{
+  "id": 8,
+  "kind": "reminder",
+  "calendar_managed": false,
+  "title": "Pills",
+  "message": "Take the pills.",
+  "rrule": "FREQ=DAILY;BYHOUR=8;BYMINUTE=0",
+  "repeats": "every day at 08:00",
+  "dtstart": "2026-12-01T08:00:00+01:00",
+  "timezone": "Europe/Copenhagen",
+  "next_run_at": "2026-12-17T08:00:00+01:00",
+  "until": null,
+  "channel": "speaker",
+  "area_id": "office",
+  "enabled": true,
+  "paused_until": null,
+  "created_by": "console",
+  "created_at": "2026-12-01T10:00:00Z",
+  "updated_at": "2026-12-16T10:00:00Z",
+  "echo": "Pills is due Thursday at 08:00, repeating every day at 08:00."
+}

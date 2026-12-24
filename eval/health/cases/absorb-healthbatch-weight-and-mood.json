@@ -1,0 +1,12 @@
+{
+  "id": "absorb-healthbatch-weight-and-mood",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "health-agent-batch-tool + health-log-batch-tool-v2", "n8n_id": "vLrQblqXtg6eeJmC_OELU", "original": "log_daily {weight, mood} (health_daily_logs / weight_insert, mood_insert)", "also": ["HQ6v4njOymDCRCGl"]},
+  "utterance": "Weighed 71.2 kg this morning and I'm in a good mood today.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.weight_log", "args": {"day": "2026-02-05", "weight_kg": 71.2}}, {"name": "health.lifehub_log", "args": {"action": "log_mood", "mood": "good"}}]},
+    {"text": "Logged 71.2 kg and a good mood for today."}
+  ]},
+  "expect": {"tools_ok": ["health.weight_log", "health.lifehub_log"], "hub_calls": [["POST", "/weight", {"date": "2026-02-05", "weight_kg": 71.2}], ["POST", "/lifehub/mood", {"mood": "good"}]]}
+}

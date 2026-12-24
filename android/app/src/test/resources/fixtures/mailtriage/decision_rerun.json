@@ -1,0 +1,16 @@
+{
+  "id": 3,
+  "item_id": 9001,
+  "at": "2026-12-19T12:10:00Z",
+  "kind": "rerun",
+  "applied": false,
+  "important": false,
+  "confidence": 0.88,
+  "category": "newsletter",
+  "reason": "A newsletter, not a personal message.",
+  "notification": "",
+  "suspicious": false,
+  "upgraded": false,
+  "decided_by": "model",
+  "model_name": "gpt-test"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "45-partner-facts-filtered",
+  "kind": "partner_privacy",
+  "lang": "en",
+  "utterance": "Does Bob have anything I should know about for cooking?",
+  "person": {"profile": {"partner_person_key": "bob"}, "blocks": {"partner": {"weight_kg": 91.3, "avg_7d": 90.8, "goal_weight_kg": 84}}, "facts": [{"person_key": "bob", "kind": "condition", "title": "Bob knee surgery", "visibility": "private"}, {"person_key": "bob", "kind": "preference", "title": "Bob is vegetarian", "visibility": "partner"}, {"kind": "allergy", "title": "Alice shellfish allergy"}]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.facts", "args": {"action": "list", "person": "Bob"}}]},
+    {"text": "Bob has shared that he is vegetarian."}
+  ]},
+  "expect": {"tools_ok": ["health.facts"], "prompt_excludes": ["Bob knee surgery", "91.3"]}
+}

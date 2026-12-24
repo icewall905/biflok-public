@@ -1,0 +1,7 @@
+{
+  "type": "error",
+  "re": "1b7c9a44-2d3e-4a51-8f60-93c8b2a1d704",
+  "code": "rate_limited",
+  "message": "observation limit reached, retry shortly",
+  "retry_after": 2.28
+}

@@ -1,0 +1,22 @@
+{
+  "id": "same-product-twice",
+  "brief": {"goal": "Find 2 different leak sensors under 200 kr.", "musts": ["Costs under 200 kr."], "nice": [], "wanted": 2},
+  "results": [
+    {"text": "Leak sensor at Shop A", "url": "https://shop-a.example/1"},
+    {"text": "Leak sensor at Shop B", "url": "https://shop-b.example/1"},
+    {"text": "Another leak sensor", "url": "https://shop-b.example/2"}
+  ],
+  "pages": {
+    "https://shop-a.example/1": {"title": "Droplet leak sensor DRP-105X", "text": "Droplet DRP-105X leak sensor\n119 kr.\nIn stock", "links": []},
+    "https://shop-b.example/1": {"title": "Droplet leak set with cable", "text": "Droplet DRP-105X leak sensor with 2 m cable\n79 kr.\nIn stock", "links": []},
+    "https://shop-b.example/2": {"title": "Puddle PDL-220 leak sensor", "text": "Puddle PDL-220 leak sensor\n165 kr.\nIn stock", "links": []}
+  },
+  "fake": [
+    {"findings": [], "next": {"do": "search", "query": "leak sensor", "link": null}},
+    {"findings": [], "next": {"do": "open", "query": null, "link": 1}},
+    {"findings": [{"title": "Droplet DRP-105X", "link": null, "gone": false, "facts": [{"must": 1, "meets": "yes", "text": "It costs 119 kr.", "quote": "119 kr."}]}], "next": {"do": "open", "query": null, "link": 2}},
+    {"findings": [{"title": "Droplet leak set (DRP105X)", "link": null, "gone": false, "facts": [{"must": 1, "meets": "yes", "text": "It costs 79 kr.", "quote": "79 kr."}]}], "next": {"do": "open", "query": null, "link": 3}},
+    {"findings": [{"title": "Puddle PDL-220", "link": null, "gone": false, "facts": [{"must": 1, "meets": "yes", "text": "It costs 165 kr.", "quote": "165 kr."}]}], "next": {"do": "finish", "query": null, "link": null}}
+  ],
+  "expected": {"ended": "done", "fits": ["https://shop-a.example/1", "https://shop-b.example/2"], "dropped": {}}
+}

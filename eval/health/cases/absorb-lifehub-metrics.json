@@ -1,0 +1,14 @@
+{
+  "id": "absorb-lifehub-metrics",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "lifehub-tool", "n8n_id": "xw7T8E22lzM4j1HD", "original": "action=metrics: daily health logs + measurements for a days window", "also": ["PKNuxzFYvBEPyzSM"]},
+  "utterance": "Show my health metrics for the last 14 days.",
+  "person": {"lifehub": {"get_metrics": {"days": 14, "energy_avg_14d": 5.5, "sleep_hours_avg_14d": 6.8}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.lifehub", "args": {"action": "get_metrics", "days": 14}}]},
+    {"text": "Over the last 14 days your energy averaged 5.5/10 and sleep 6.8 hours."}
+  ]},
+  "expect": {"tools_ok": ["health.lifehub"], "no_writes": true},
+  "expect_fake": {"prompt_contains": ["energy_avg_14d"]}
+}

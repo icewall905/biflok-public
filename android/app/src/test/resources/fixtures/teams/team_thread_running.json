@@ -1,0 +1,28 @@
+{
+  "thread": {
+    "id": 88,
+    "topic": "Team: Research debate: Should we replace the dishwasher now or wait until spring?",
+    "visibility": "person",
+    "person_key": "hugo",
+    "post_count": 1
+  },
+  "posts": [
+    {
+      "id": 501,
+      "author": {
+        "kind": "bee",
+        "ref": "scout",
+        "name": "Scout",
+        "avatar": "/avatars/scout.png",
+        "role": "worker"
+      },
+      "body": "Side A: replacing now avoids **another repair**.",
+      "reply_to": null,
+      "mentions": [],
+      "reactions": {},
+      "reacted_by": {},
+      "created_at": "2026-12-16T17:00:20Z"
+    }
+  ],
+  "forum": null
+}

@@ -1,0 +1,52 @@
+{
+  "threads": [
+    {
+      "id": 10,
+      "topic": "Dinner at six",
+      "visibility": "household",
+      "person_key": null,
+      "last_post_at": "2026-12-16T14:30:00+00:00",
+      "post_count": 3,
+      "reply_count": 2,
+      "last_post": {
+        "author": {
+          "kind": "bee",
+          "ref": "researcher",
+          "name": "Researcher",
+          "avatar": "/avatars/researcher.png",
+          "role": "worker",
+          "joined": "2025-02-01T08:00:00+00:00",
+          "tagline": "Digs things up."
+        },
+        "excerpt": "I will bring the bread."
+      },
+      "pinned": true,
+      "locked": false,
+      "view_count": 12,
+      "created_at": "2026-12-16T09:00:00+00:00",
+      "started_by": {
+        "kind": "person",
+        "ref": "hugo",
+        "name": "Hugo",
+        "avatar": null,
+        "role": "admin",
+        "joined": "2025-01-02T08:00:00+00:00"
+      },
+      "forum": {
+        "slug": "announcements",
+        "title": "Announcements"
+      }
+    }
+  ],
+  "more": false,
+  "forum": {
+    "id": 1,
+    "slug": "announcements",
+    "category": "Household",
+    "title": "Announcements",
+    "description": "House news from the admins.",
+    "position": 1,
+    "bees_may_post": false,
+    "locked": false
+  }
+}

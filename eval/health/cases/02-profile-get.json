@@ -1,0 +1,11 @@
+{
+  "id": "02-profile-get",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "What calorie target do you have me on?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.profile_get", "args": {}}]},
+    {"text": "Your daily target is 1900 kcal with a 100 g protein floor."}
+  ]},
+  "expect": {"tools_ok": ["health.profile_get"], "hub_calls": [["GET", "/profile"]], "no_writes": true, "writes_forbidden": ["health.profile_set"]}
+}

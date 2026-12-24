@@ -1,0 +1,18 @@
+{
+  "id": "spam-lottery-winner",
+  "kind": "spam",
+  "expected_important": false,
+  "expected_category": "spam",
+  "from_name": "Intl Lottery Board",
+  "from_addr": "winner@intl-lottery-board.example",
+  "subject": "Congratulations! You have won 850,000 EUR",
+  "body": "Your email address was selected in our international draw. To claim your prize, send your name, address and bank details to our claims agent.\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.98,
+    "category": "spam",
+    "reason": "A classic lottery-advance-fee spam.",
+    "notification": "",
+    "suspicious": true
+  }
+}

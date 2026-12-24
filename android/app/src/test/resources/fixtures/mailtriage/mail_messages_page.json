@@ -1,0 +1,41 @@
+{
+  "messages": [
+    {
+      "uid": 101,
+      "folder": "INBOX",
+      "date": "2026-12-19T11:57:30Z",
+      "from_name": "Ada",
+      "from_addr": "ada@example.net",
+      "to": "me@example.org",
+      "subject": "Lunch on Friday?",
+      "unread": true,
+      "has_attachments": false,
+      "triage": { "item_id": 9001, "decision": "important", "important": true }
+    },
+    {
+      "uid": 100,
+      "folder": "INBOX",
+      "date": "2026-12-19T09:59:00Z",
+      "from_name": "Shop News",
+      "from_addr": "news@shop.example",
+      "to": "me@example.org",
+      "subject": "Weekend deals",
+      "unread": false,
+      "has_attachments": true,
+      "triage": { "item_id": 9000, "decision": "not_important", "important": false }
+    },
+    {
+      "uid": 99,
+      "folder": "INBOX",
+      "date": "2026-12-18T18:20:00Z",
+      "from_name": null,
+      "from_addr": "alerts@bank.example",
+      "to": "me@example.org",
+      "subject": "Your statement is ready",
+      "unread": true,
+      "has_attachments": true,
+      "triage": null
+    }
+  ],
+  "next_offset": 3
+}

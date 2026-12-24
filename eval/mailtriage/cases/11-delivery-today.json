@@ -1,0 +1,18 @@
+{
+  "id": "delivery-today-window",
+  "kind": "delivery",
+  "expected_important": true,
+  "expected_category": "delivery",
+  "from_name": "Speedy Courier",
+  "from_addr": "tracking@speedycourier.example",
+  "subject": "Your parcel arrives today between 14:00 and 16:00",
+  "body": "Your parcel with order BFL-2213 is on the van and will arrive today between 14:00 and 16:00. Someone must be home to sign.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.95,
+    "category": "delivery",
+    "reason": "A same-day delivery that needs someone home.",
+    "notification": "Speedy Courier delivers today 14:00-16:00; be home to sign.",
+    "suspicious": false
+  }
+}

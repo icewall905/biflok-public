@@ -1,0 +1,38 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Biflok",
+        "data": {
+          "url": "Biflok base URL",
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not connect to a Biflok server that supports streaming.",
+      "invalid_auth": "Biflok rejected this API key.",
+      "invalid_url": "Enter a valid HTTP or HTTPS base URL."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Conversation settings",
+        "data": {
+          "assistant_id": "Assistant",
+          "prefer_local": "Prefer Home Assistant intents",
+          "bridge_entities": "Share these Assist-exposed entity states",
+          "event_entities": "Send every change of these entities to Biflok"
+        },
+        "data_description": {
+          "bridge_entities": "Leave this empty to disable sharing. Biflok receives each selected entity’s state and area.",
+          "event_entities": "For house rules and routines. These are sent whether or not they are exposed to Assist, and Biflok keeps their history. Nothing is sent while house events are off in Biflok."
+        }
+      }
+    },
+    "error": {
+      "too_many_entities": "Select at most 256 entities."
+    }
+  }
+}

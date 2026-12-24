@@ -1,0 +1,14 @@
+[
+  {
+    "id": 150,
+    "category": "event",
+    "content": "A memory that was forgotten.",
+    "status": "forgotten",
+    "confidence": 0.5,
+    "source": "learned",
+    "source_turn_id": null,
+    "sensitivity": "private",
+    "updated_at": "2026-12-09T12:00:00Z",
+    "turn": null
+  }
+]

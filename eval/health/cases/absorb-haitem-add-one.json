@@ -1,0 +1,12 @@
+{
+  "id": "absorb-haitem-add-one",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "add_item_to_shopping_list", "n8n_id": "Uk0uZyzXISFfwSMU", "original": "Home Assistant node adds one item to todo.shopping_list (the voice path)"},
+  "utterance": "Add coffee to the shopping list.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.shopping", "args": {"action": "add", "items": [{"name": "coffee"}]}}]},
+    {"text": "Coffee is on the shopping list."}
+  ]},
+  "expect": {"tools_ok": ["health.shopping"], "hub_calls": [["POST", "/shopping", {"items": [{"name": "coffee"}]}]]}
+}

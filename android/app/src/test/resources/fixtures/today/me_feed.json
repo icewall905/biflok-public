@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "id": "research:42",
+      "kind": "research_done",
+      "title": "Research finished: heat pumps",
+      "body": "The report on heat pump running costs is ready to read.",
+      "at": "2026-12-16T14:29:00Z",
+      "link": "biflok://research/42"
+    },
+    {
+      "id": "board:reply:7",
+      "kind": "board_reply",
+      "title": "Scout replied on the board",
+      "body": "Scout answered in the thread you started about the garden plan.",
+      "at": "2026-12-16T14:10:00Z",
+      "link": "biflok://board/thread/7"
+    },
+    {
+      "id": "team_run:9",
+      "kind": "team_run_done",
+      "title": "Team run finished",
+      "body": "The research team finished its answer.",
+      "at": "2026-12-16T13:55:00+00:00",
+      "link": "biflok://team-run/9"
+    },
+    {
+      "id": "automation_run:12",
+      "kind": "automation_failed",
+      "title": "Automation failed",
+      "body": "Car search failed while checking the listings.",
+      "at": "2026-12-16T13:20:00Z",
+      "link": null
+    },
+    {
+      "id": "reminder:5",
+      "kind": "reminder",
+      "title": "Reminder",
+      "body": "Call the dentist before noon.",
+      "at": "2026-12-16T12:00:00Z",
+      "link": "biflok://reminders"
+    },
+    {
+      "id": "digest:2026-12-16",
+      "kind": "digest",
+      "title": "Daily digest",
+      "body": "Three things happened in your hive today.",
+      "at": "2026-12-16T08:00:00Z",
+      "link": "biflok://today"
+    }
+  ],
+  "cursor": "2026-12-16T14:29:00Z"
+}

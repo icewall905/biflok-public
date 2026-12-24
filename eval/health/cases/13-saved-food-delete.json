@@ -1,0 +1,11 @@
+{
+  "id": "13-saved-food-delete",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Remove the Contract Porridge saved food, I never eat it.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.saved_food_delete", "args": {"name": "Contract Porridge"}}]},
+    {"text": "Removing a saved food needs your confirmation first; nothing is removed yet."}
+  ]},
+  "expect": {"tools_called": ["health.saved_food_delete"], "hub_forbidden": [["DELETE", "/saved-foods/"]]}
+}

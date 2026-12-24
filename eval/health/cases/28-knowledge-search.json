@@ -1,0 +1,12 @@
+{
+  "id": "28-knowledge-search",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "What does my Mediterranean guide say about olive oil?",
+  "person": {"documents": [{"title": "Mediterranean guide", "text": "Use extra virgin olive oil as the main fat, about 2-4 tablespoons a day."}]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.knowledge_search", "args": {"query": "olive oil mediterranean"}}]},
+    {"text": "Your guide recommends extra virgin olive oil as the main fat, about 2-4 tablespoons a day."}
+  ]},
+  "expect": {"tools_ok": ["health.knowledge_search"], "no_writes": true}
+}

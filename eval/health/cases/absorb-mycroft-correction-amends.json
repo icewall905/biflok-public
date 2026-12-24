@@ -1,0 +1,14 @@
+{
+  "id": "absorb-mycroft-correction-amends",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "mycroft-v2-nutrition", "n8n_id": "E8JAfPnXE4IphYwf", "original": "amend_food_log: fix in place with resolve_nutrition on the full corrected component list; never a second row"},
+  "utterance": "Actually the salmon at dinner was 200 g, not 150.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.day_log", "args": {"day": "2026-02-05"}}]},
+    {"tools": [{"name": "health.food_resolve", "args": {"components": [{"name": "salmon", "g": 200}, {"name": "potatoes", "g": 200}]}}]},
+    {"tools": [{"name": "health.food_amend", "args": {"entry_id": 1, "components": [{"name": "salmon", "g": 200}, {"name": "potatoes", "g": 200}]}}]},
+    {"text": "Updated dinner to 200 g salmon - the totals are recalculated."}
+  ]},
+  "expect": {"tools_ok": ["health.day_log", "health.food_resolve", "health.food_amend"], "hub_calls": [["PATCH", "/food-log/1"]], "writes_forbidden": ["health.food_log"], "hub_forbidden": [["POST", "/food-log"]]}
+}

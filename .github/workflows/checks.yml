@@ -1,0 +1,69 @@
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+# GitHub charges for private repositories; there, run tools/check_all.sh instead.
+jobs:
+  private:
+    name: No private values
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 tools/check_private.py
+
+  server:
+    name: Server tests
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: pipx install uv
+      - run: uv run --with mypy mypy
+      - run: ../tools/test_databases.sh 4
+
+  desktop:
+    name: Desktop Bee tests
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # The capture code uses the system's GStreamer through gi, which pip cannot supply.
+      - run: sudo apt-get update -q && sudo apt-get install -qy python3-gi python3-venv gir1.2-gstreamer-1.0 gir1.2-gst-plugins-base-1.0 libva-drm2 libva-x11-2
+      - run: python3 -m venv --system-site-packages .ci && .ci/bin/pip install -q -e '.[dev]'
+        shell: bash
+        env:
+          PATH: /usr/bin:/bin
+      - run: .ci/bin/python -m pytest -q
+
+  web:
+    name: Web build and tests
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: npm test

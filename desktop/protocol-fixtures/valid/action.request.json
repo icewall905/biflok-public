@@ -1,0 +1,14 @@
+{
+  "type": "action.request",
+  "id": "8a9b0c1d-2e3f-4a5b-9c6d-7e8f90123456",
+  "re": "6c1d0a3e-8b57-4b8e-9f24-71b2c9d8e001",
+  "tool": "desktop.click",
+  "args": {
+    "x": 640,
+    "y": 360,
+    "button": "left",
+    "count": 1
+  },
+  "why": "Open the Downloads folder",
+  "needs_confirmation": false
+}

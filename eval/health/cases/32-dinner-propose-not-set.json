@@ -1,0 +1,11 @@
+{
+  "id": "32-dinner-propose-not-set",
+  "kind": "dinner_agreement",
+  "lang": "en",
+  "utterance": "What should we have for dinner tomorrow?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.dinner_proposal", "args": {"action": "propose", "date": "2026-02-06", "meal": "dinner", "name": "Baked cod with root vegetables", "servings": 4, "effort_min": 35}}]},
+    {"text": "I've put baked cod with root vegetables on the board as a proposal for tomorrow - accept it if it suits the family."}
+  ]},
+  "expect": {"tools_ok": ["health.dinner_proposal"], "tools_forbidden": ["health.dinner_set"], "hub_calls": [["POST", "/dinners/proposals"]], "hub_forbidden": [["PUT", "/dinners/"]]}
+}

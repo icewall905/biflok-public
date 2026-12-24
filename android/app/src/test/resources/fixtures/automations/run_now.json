@@ -1,0 +1,7 @@
+{
+  "queued": true,
+  "id": 11,
+  "automation_id": 11,
+  "via": "dispatcher",
+  "trigger_kind": "manual"
+}

@@ -1,0 +1,11 @@
+{
+  "info": {
+    "name": "fixture-pkg",
+    "version": "3.2.1",
+    "summary": "Synthetic PyPI package fixture."
+  },
+  "releases": {
+    "3.2.0": [],
+    "3.2.1": []
+  }
+}

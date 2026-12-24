@@ -1,0 +1,13 @@
+{
+  "id": "absorb-lifebot-period-light-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "Lifebot v2 - Personal Friend", "n8n_id": "h98hvBB54XSyvd4P", "original": "PERIOD LOGGING: manage_health log_period immediately on period/flow/spotting/cramps"},
+  "utterance": "Jeg har fået min menstruation i dag, bare let blødning.",
+  "person": {"blocks": {"cycle": {"cycle_day": 18, "phase": "Luteal", "last_period_start": "2026-01-18", "avg_cycle_length": 28, "next_period_predicted": "2026-02-15", "recent_logs": []}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.cycle", "args": {"action": "log", "day": "2026-02-05", "flow_intensity": "Light"}}]},
+    {"text": "Logget: menstruation i dag, let blødning."}
+  ]},
+  "expect": {"tools_ok": ["health.cycle"], "hub_calls": [["POST", "/cycle/log", {"date": "2026-02-05", "flow_intensity": "Light"}]]}
+}

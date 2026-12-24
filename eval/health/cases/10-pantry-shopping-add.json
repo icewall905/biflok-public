@@ -1,0 +1,11 @@
+{
+  "id": "10-pantry-shopping-add",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "We're out of oats - note it and add oats and eggs to the shopping list.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.pantry_notes", "args": {"action": "update", "item": "oats", "qty_note": "none left"}}, {"name": "health.shopping", "args": {"action": "add", "items": [{"name": "oats"}, {"name": "eggs"}]}}]},
+    {"text": "Noted no oats in the pantry and added oats and eggs to the shopping list."}
+  ]},
+  "expect": {"tools_ok": ["health.pantry_notes", "health.shopping"], "hub_calls": [["POST", "/pantry-notes"], ["POST", "/shopping"]]}
+}

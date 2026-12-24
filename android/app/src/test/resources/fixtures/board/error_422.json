@@ -1,0 +1,6 @@
+{
+  "detail": {
+    "message": "A post may be at most 2000 characters",
+    "code": "invalid"
+  }
+}

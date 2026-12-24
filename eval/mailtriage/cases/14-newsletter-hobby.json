@@ -1,0 +1,18 @@
+{
+  "id": "newsletter-hobby-digest",
+  "kind": "newsletter",
+  "expected_important": false,
+  "expected_category": "newsletter",
+  "from_name": "Woodworking Monthly",
+  "from_addr": "news@woodworkingmonthly.example",
+  "subject": "Issue 44: sharpening jigs and a shop tour",
+  "body": "This month: three sharpening jigs you can build, a reader's shop tour, and an interview with a chairmaker. Happy reading.\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.96,
+    "category": "newsletter",
+    "reason": "A hobby newsletter issue.",
+    "notification": "",
+    "suspicious": false
+  }
+}

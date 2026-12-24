@@ -1,0 +1,1 @@
+{"api_version":"1","can_act_for":["@b:test"],"display_name":"Alice Test","scopes":["read","write","ingest"],"subject":"@a:test"}

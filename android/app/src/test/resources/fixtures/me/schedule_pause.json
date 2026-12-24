@@ -1,0 +1,21 @@
+{
+  "id": 7,
+  "kind": "reminder",
+  "calendar_managed": false,
+  "title": "Bin day",
+  "message": "Take out the bins.",
+  "rrule": "FREQ=WEEKLY;BYDAY=TU;BYHOUR=7;BYMINUTE=0",
+  "repeats": "every Tuesday at 07:00",
+  "dtstart": "2026-12-08T07:00:00+01:00",
+  "timezone": "Europe/Copenhagen",
+  "next_run_at": "2026-12-22T07:00:00+01:00",
+  "until": null,
+  "channel": "phone",
+  "area_id": null,
+  "enabled": false,
+  "paused_until": null,
+  "created_by": "console",
+  "created_at": "2026-12-01T10:00:00Z",
+  "updated_at": "2026-12-16T10:00:00Z",
+  "echo": "Bin day is due Tuesday at 07:00, repeating every Tuesday at 07:00."
+}

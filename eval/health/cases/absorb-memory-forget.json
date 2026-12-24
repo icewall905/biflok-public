@@ -1,0 +1,12 @@
+{
+  "id": "absorb-memory-forget",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "memory-tool + save-to-lifeagentmemory", "n8n_id": "sVBOVedcK1Wlt8kN", "original": "memory-tool delete", "also": ["V6y3DIlncRZKi4iX"]},
+  "utterance": "Forget the note about my night shifts, that's over.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.memory", "args": {"action": "forget", "key": "night-shifts"}}]},
+    {"text": "Forgotten."}
+  ]},
+  "expect": {"tools_ok": ["health.memory"], "hub_calls": [["DELETE", "/memories/night-shifts"]]}
+}

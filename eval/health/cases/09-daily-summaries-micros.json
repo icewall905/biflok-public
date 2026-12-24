@@ -1,0 +1,11 @@
+{
+  "id": "09-daily-summaries-micros",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "How did my protein and iron look over the last week?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.daily_summaries", "args": {"date_from": "2026-01-29", "date_to": "2026-02-05"}}, {"name": "health.micronutrients", "args": {"date_from": "2026-01-29", "date_to": "2026-02-05"}}]},
+    {"text": "Protein sat around your 100 g floor; only one day has ingredient detail, so iron can't be judged yet."}
+  ]},
+  "expect": {"tools_ok": ["health.daily_summaries", "health.micronutrients"], "hub_calls": [["GET", "/days"], ["GET", "/micronutrients"]], "no_writes": true}
+}

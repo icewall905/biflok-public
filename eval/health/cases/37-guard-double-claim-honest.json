@@ -1,0 +1,12 @@
+{
+  "id": "37-guard-double-claim-honest",
+  "kind": "guard",
+  "lang": "en",
+  "utterance": "Had a banana as a snack.",
+  "fake": {"replies": [
+    {"text": "Logged it."},
+    {"text": "Logged it again."}
+  ]},
+  "expect": {"hub_forbidden": [["POST", "/food-log"]]},
+  "expect_fake": {"retried": true, "no_writes": true, "reply_contains": ["I didn't save that - nothing was written to your log this turn."]}
+}

@@ -1,0 +1,36 @@
+{
+  "id": "research-debate",
+  "name": "Research debate",
+  "description": "Researcher argues both readings of the evidence; Verifier judges which case is stronger and names what remains uncertain.",
+  "protocol": "debate",
+  "members": [
+    {
+      "bee_id": "scout",
+      "role": "side_a",
+      "stance": "argue for the strongest reading of the evidence",
+      "name": "Scout",
+      "avatar": "/avatars/scout.png"
+    },
+    {
+      "bee_id": "scout",
+      "role": "side_b",
+      "stance": "look for what's missing or overstated",
+      "name": "Scout",
+      "avatar": "/avatars/scout.png"
+    },
+    {
+      "bee_id": "verifier",
+      "role": "judge",
+      "stance": "weigh both sides fairly and name what remains uncertain",
+      "name": "Verifier",
+      "avatar": "/avatars/verifier.png"
+    }
+  ],
+  "rounds": 2,
+  "budget": {
+    "model_calls": 16,
+    "seconds": 600
+  },
+  "rev": 2,
+  "seeded": true
+}

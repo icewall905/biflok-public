@@ -1,0 +1,28 @@
+[
+  {
+    "id": "team-debate-en",
+    "language": "en",
+    "utterance": "have a team argue whether we should buy a heat pump",
+    "expected_tool_call": {
+      "tool": "team.start",
+      "arguments": {
+        "team_id": "research-debate",
+        "question": "Should we buy a heat pump?",
+        "reason": "Person asked a team to debate whether to buy a heat pump"
+      }
+    }
+  },
+  {
+    "id": "team-debate-da",
+    "language": "da",
+    "utterance": "lad et hold diskutere om vi skal købe en varmepumpe",
+    "expected_tool_call": {
+      "tool": "team.start",
+      "arguments": {
+        "team_id": "research-debate",
+        "question": "Skal vi købe en varmepumpe?",
+        "reason": "Personen bad et hold diskutere om vi skal købe en varmepumpe"
+      }
+    }
+  }
+]

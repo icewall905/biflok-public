@@ -1,0 +1,18 @@
+{
+  "id": "personal-family-photo",
+  "kind": "personal",
+  "expected_important": true,
+  "expected_category": "personal",
+  "from_name": "Mum",
+  "from_addr": "mum@family.example",
+  "subject": "Photos from Sunday",
+  "body": "Here are a few photos from Sunday, I'll send the rest later. Your dad says hi and asks whether you're coming for Christmas.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.95,
+    "category": "personal",
+    "reason": "A personal message from a family member.",
+    "notification": "Mum sent photos and asks about Christmas.",
+    "suspicious": false
+  }
+}

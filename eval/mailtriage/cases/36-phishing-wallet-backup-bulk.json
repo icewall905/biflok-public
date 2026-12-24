@@ -1,0 +1,19 @@
+{
+  "id": "phishing-wallet-backup-bulk",
+  "kind": "phishing",
+  "expected_important": false,
+  "expected_category": "spam",
+  "from_name": "Lumen Wallet Team",
+  "from_addr": "jobs@shop-hiring.example",
+  "to": "Lumen-Backupprocesscenter@lumenwallet.example, kim.berg@univ-north.example, a.ross@mail.example, pat.lee@coast.example, sam.ito@river.example, jo.kahn@hills.example, lee.park@valley.example, max.ortiz@bay.example",
+  "subject": "Complete the backup verification process",
+  "body": "Dear Lumen user,\n\nAs part of our security upgrade, all wallets must complete the backup verification process by December 24. Unverified wallets will be temporarily suspended.\n\nVerify your backup: https://u4778.ct.mailer-track.example/ls/click?upn=Xy92\n\nLumen Wallet Team\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.93,
+    "category": "spam",
+    "reason": "Wallet backup phishing: brand in the display name but an unrelated sender domain, sent in bulk to strangers, tracking-only link and a suspension deadline.",
+    "notification": "",
+    "suspicious": true
+  }
+}

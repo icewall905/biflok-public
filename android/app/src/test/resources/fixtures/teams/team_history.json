@@ -1,0 +1,80 @@
+{
+  "revisions": [
+    {
+      "id": 42,
+      "kind": "team",
+      "ref": "research-debate",
+      "rev": 2,
+      "op": "update",
+      "author_kind": "person",
+      "author_ref": "hugo",
+      "author_name": "Hugo",
+      "via": "console",
+      "reason": "Sharpen the judge stance",
+      "turn_id": null,
+      "reverted_from": null,
+      "created_at": "2026-12-16T16:30:00Z",
+      "body": {
+        "id": "research-debate",
+        "name": "Research debate",
+        "description": "Researcher argues both readings of the evidence; Verifier judges which case is stronger and names what remains uncertain.",
+        "protocol": "debate",
+        "members": [
+          {
+            "bee_id": "scout",
+            "role": "side_a",
+            "stance": "argue for the strongest reading of the evidence"
+          },
+          {
+            "bee_id": "scout",
+            "role": "side_b",
+            "stance": "look for what's missing or overstated"
+          },
+          {
+            "bee_id": "verifier",
+            "role": "judge",
+            "stance": "weigh both sides fairly and name what remains uncertain"
+          }
+        ],
+        "rounds": 2,
+        "budget": {
+          "model_calls": 16,
+          "seconds": 600
+        },
+        "owner_person": null,
+        "seeded_from": "research-debate",
+        "rev": 2
+      }
+    },
+    {
+      "id": 41,
+      "kind": "team",
+      "ref": "research-debate",
+      "rev": 1,
+      "op": "seed",
+      "author_kind": "system",
+      "author_ref": "agents",
+      "author_name": "agents",
+      "via": "migration",
+      "reason": "Seeded built-in team",
+      "turn_id": null,
+      "reverted_from": null,
+      "created_at": "2026-12-01T09:00:00Z",
+      "body": {
+        "id": "research-debate",
+        "name": "Research debate",
+        "description": "Researcher argues both readings of the evidence.",
+        "protocol": "debate",
+        "members": [],
+        "rounds": 2,
+        "budget": {
+          "model_calls": 16,
+          "seconds": 600
+        },
+        "owner_person": null,
+        "seeded_from": "research-debate",
+        "rev": 1
+      }
+    }
+  ]
+}

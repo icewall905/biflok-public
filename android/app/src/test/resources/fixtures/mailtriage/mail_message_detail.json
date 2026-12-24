@@ -1,0 +1,20 @@
+{
+  "uid": 101,
+  "folder": "INBOX",
+  "uidvalidity": 7712,
+  "message_id": "<abc123@example.net>",
+  "date": "2026-12-19T11:57:30Z",
+  "from": "Ada <ada@example.net>",
+  "reply_to": "ada@example.net",
+  "to": "me@example.org",
+  "cc": "team@example.net",
+  "subject": "Lunch on Friday?",
+  "text": "Are you free for lunch on Friday? Ada",
+  "text_truncated": false,
+  "attachments": [
+    { "index": 1, "filename": "menu.pdf", "size": 48213, "content_type": "application/pdf" },
+    { "index": 2, "filename": "photo.jpg", "size": 20480, "content_type": "image/jpeg" }
+  ],
+  "unread": true,
+  "triage": { "item_id": 9001, "decision": "important", "important": true }
+}

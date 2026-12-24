@@ -1,0 +1,6 @@
+{
+  "detail": {
+    "message": "Someone changed this pet since the page loaded. Reload and try again.",
+    "code": "conflict"
+  }
+}

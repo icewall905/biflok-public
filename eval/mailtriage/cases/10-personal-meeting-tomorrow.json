@@ -1,0 +1,18 @@
+{
+  "id": "personal-meeting-tomorrow",
+  "kind": "personal",
+  "expected_important": true,
+  "expected_category": "work",
+  "from_name": "Jonas Weber",
+  "from_addr": "jonas@workshop.example",
+  "subject": "Moving our chat to tomorrow 9:30?",
+  "body": "Hi, I need to shift our 1:1 to tomorrow 9:30 because of a school run. Same room. Is that OK with you?\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.9,
+    "category": "work",
+    "reason": "A colleague proposes to move a meeting.",
+    "notification": "Jonas asks to move your 1:1 to tomorrow 9:30.",
+    "suspicious": false
+  }
+}

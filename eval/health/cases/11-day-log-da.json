@@ -1,0 +1,11 @@
+{
+  "id": "11-day-log-da",
+  "kind": "tool",
+  "lang": "da",
+  "utterance": "Hvad har jeg spist i dag?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.day_log", "args": {"day": "2026-02-05"}}]},
+    {"text": "Jeg kan ikke se noget logget i dag endnu."}
+  ]},
+  "expect": {"tools_ok": ["health.day_log"], "hub_calls": [["GET", "/days/2026-02-05/log"]], "no_writes": true}
+}

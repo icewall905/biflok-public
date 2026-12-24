@@ -1,0 +1,14 @@
+[
+  {
+    "id": 102,
+    "category": "fact",
+    "content": "Works from home on Thursdays.",
+    "status": "active",
+    "confidence": 1,
+    "source": "explicit",
+    "source_turn_id": null,
+    "sensitivity": "normal",
+    "updated_at": "2026-12-16T09:10:00Z",
+    "turn": null
+  }
+]

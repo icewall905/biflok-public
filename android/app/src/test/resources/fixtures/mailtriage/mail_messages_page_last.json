@@ -1,0 +1,29 @@
+{
+  "messages": [
+    {
+      "uid": 98,
+      "folder": "INBOX",
+      "date": "2026-12-18T09:05:00Z",
+      "from_name": "Hugo",
+      "from_addr": "hugo@example.net",
+      "to": "me@example.org",
+      "subject": "Re: Dinner next week",
+      "unread": false,
+      "has_attachments": false,
+      "triage": null
+    },
+    {
+      "uid": 97,
+      "folder": "INBOX",
+      "date": "2026-12-17T16:40:00Z",
+      "from_name": null,
+      "from_addr": "no-reply@cloud.example",
+      "to": "me@example.org",
+      "subject": "Your backup completed",
+      "unread": false,
+      "has_attachments": false,
+      "triage": { "item_id": 8998, "decision": "skipped", "important": false }
+    }
+  ],
+  "next_offset": null
+}

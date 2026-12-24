@@ -1,0 +1,70 @@
+{
+  "range": "7d",
+  "profiles": [
+    {
+      "id": 1,
+      "name": "Personal mail",
+      "status": "active",
+      "mailbox": "me@example.org / INBOX",
+      "last_poll_at": "2026-12-19T12:00:00Z",
+      "next_poll_at": "2026-12-19T12:01:00Z",
+      "last_error": null,
+      "dry_run": false
+    },
+    {
+      "id": 2,
+      "name": "Work mail",
+      "status": "error",
+      "mailbox": "work@example.org / INBOX",
+      "last_poll_at": "2026-12-19T09:00:00Z",
+      "next_poll_at": "2026-12-19T12:05:00Z",
+      "last_error": "Could not sign in to the mailbox.",
+      "dry_run": false
+    }
+  ],
+  "totals": {
+    "handled": 412,
+    "important": 37,
+    "not_important": 361,
+    "upgraded": 6,
+    "deferred": 1,
+    "skipped": 7,
+    "alert_failed": 0,
+    "corrections": 3,
+    "agreement_rate": 0.99,
+    "median_latency_ms": 2100
+  },
+  "by_category": [
+    { "category": "marketing", "important": 0, "not_important": 190 },
+    { "category": "personal", "important": 14, "not_important": 2 }
+  ],
+  "timeline": [
+    { "bucket": "2026-12-18", "important": 5, "not_important": 51 },
+    { "bucket": "2026-12-19", "important": 2, "not_important": 40 }
+  ],
+  "top_senders": [
+    { "from_addr": "news@shop.example", "count": 40, "important": 0 }
+  ],
+  "attention": [
+    {
+      "id": 9001,
+      "profile_id": 1,
+      "received_at": "2026-12-19T11:58:00Z",
+      "sent_at": "2026-12-19T11:57:30Z",
+      "from_name": "Ada",
+      "from_addr": "ada@example.net",
+      "subject": "Lunch on Friday?",
+      "state": "done",
+      "decision": "upgraded",
+      "important": true,
+      "upgraded": true,
+      "confidence": 0.74,
+      "category": "personal",
+      "action": "notified",
+      "decided_by": "model",
+      "model_name": "gpt-test",
+      "corrected": false,
+      "user_verdict": null
+    }
+  ]
+}

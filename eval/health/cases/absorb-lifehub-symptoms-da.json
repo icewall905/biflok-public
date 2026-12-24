@@ -1,0 +1,14 @@
+{
+  "id": "absorb-lifehub-symptoms-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "lifehub-tool", "n8n_id": "xw7T8E22lzM4j1HD", "original": "action=symptoms: recent symptoms", "also": ["PKNuxzFYvBEPyzSM"]},
+  "utterance": "Hvilke symptomer har jeg haft for nylig?",
+  "person": {"lifehub": {"get_symptoms": {"symptoms": [{"symptom": "hovedpine", "severity": 4}, {"symptom": "hovedpine", "severity": 3}, {"symptom": "ledsmerter", "severity": 5}]}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.lifehub", "args": {"action": "get_symptoms", "days": 7}}]},
+    {"text": "Du har logget hovedpine to gange og ledsmerter én gang den sidste uge."}
+  ]},
+  "expect": {"tools_ok": ["health.lifehub"], "no_writes": true},
+  "expect_fake": {"prompt_contains": ["ledsmerter"]}
+}

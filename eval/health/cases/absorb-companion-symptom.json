@@ -1,0 +1,12 @@
+{
+  "id": "absorb-companion-symptom",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Health Companion Agent", "n8n_id": "DlKqf6BPFcbSLe6V", "original": "health_batch_tool log_symptom {symptom, severity, notes}"},
+  "utterance": "My joints have been aching since this morning, about 6 out of 10.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.lifehub_log", "args": {"action": "log_symptom", "symptom": "joint pain", "severity": 6, "onset_at": "2026-02-05T08:00:00"}}]},
+    {"text": "Logged joint pain at 6/10 from this morning."}
+  ]},
+  "expect": {"tools_ok": ["health.lifehub_log"], "hub_calls": [["POST", "/lifehub/symptoms", {"symptom": "joint pain", "severity": 6, "onset_at": "2026-02-05T08:00:00"}]]}
+}

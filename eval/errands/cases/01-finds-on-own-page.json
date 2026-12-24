@@ -1,0 +1,128 @@
+{
+  "id": "finds-on-own-page",
+  "brief": {
+    "goal": "Find en brugt ladcykel",
+    "musts": [
+      "Koster under 15.000 kr.",
+      "Har elmotor"
+    ],
+    "nice": [
+      "Regnslag"
+    ],
+    "wanted": 1
+  },
+  "results": [
+    {
+      "text": "Brugte ladcykler",
+      "url": "https://brugtcykel.example/liste"
+    }
+  ],
+  "pages": {
+    "https://brugtcykel.example/liste": {
+      "title": "Brugte ladcykler",
+      "text": "Christiania Light 12.500 kr.\nNihola Family 17.900 kr.",
+      "links": [
+        {
+          "text": "Christiania Light",
+          "url": "https://brugtcykel.example/1"
+        },
+        {
+          "text": "Nihola Family",
+          "url": "https://brugtcykel.example/2"
+        }
+      ]
+    },
+    "https://brugtcykel.example/1": {
+      "title": "Christiania Light",
+      "text": "Pris: 12.500 kr.\nElmotor fra 2022, nyt batteri. Regnslag medfølger.",
+      "links": []
+    },
+    "https://brugtcykel.example/2": {
+      "title": "Nihola Family",
+      "text": "Pris: 17.900 kr.\nElmotor.",
+      "links": []
+    }
+  },
+  "fake": [
+    {
+      "findings": [],
+      "next": {
+        "do": "search",
+        "query": "brugt ladcykel el",
+        "link": null
+      }
+    },
+    {
+      "findings": [],
+      "next": {
+        "do": "open",
+        "query": null,
+        "link": 1
+      }
+    },
+    {
+      "findings": [
+        {
+          "title": "Christiania Light",
+          "link": 2,
+          "gone": false,
+          "facts": [
+            {
+              "must": 1,
+              "meets": "yes",
+              "text": "Den koster 12.500 kr.",
+              "quote": "Christiania Light 12.500 kr."
+            }
+          ]
+        },
+        {
+          "title": "Nihola Family",
+          "link": 3,
+          "gone": false,
+          "facts": [
+            {
+              "must": 1,
+              "meets": "no",
+              "text": "Den koster 17.900 kr.",
+              "quote": "Nihola Family 17.900 kr."
+            }
+          ]
+        }
+      ],
+      "next": {
+        "do": "open",
+        "query": null,
+        "link": 2
+      }
+    },
+    {
+      "findings": [
+        {
+          "title": "Christiania Light",
+          "link": null,
+          "gone": false,
+          "facts": [
+            {
+              "must": 2,
+              "meets": "yes",
+              "text": "Den har elmotor fra 2022.",
+              "quote": "Elmotor fra 2022, nyt batteri."
+            }
+          ]
+        }
+      ],
+      "next": {
+        "do": "finish",
+        "query": null,
+        "link": null
+      }
+    }
+  ],
+  "expected": {
+    "ended": "done",
+    "fits": [
+      "https://brugtcykel.example/1"
+    ],
+    "dropped": {}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "scout",
+  "name": "Scout",
+  "role": "scout",
+  "kind": "bee",
+  "mascot": "scout",
+  "accent": "honey",
+  "description": "Watches releases and reports changes.",
+  "skills": ["release notes", "summaries"],
+  "prompt": "You watch releases and report changes.\n\n- Be concise.",
+  "model_role": "primary",
+  "tool_grants": ["web.*", "board.read"],
+  "budget": {
+    "max_seconds": 120,
+    "max_output_tokens": 2048,
+    "max_tool_calls": 8
+  },
+  "colony_role": "scout",
+  "owner_person": "hugo",
+  "enabled": true,
+  "seeded_from": "builtin",
+  "tool_pack": null,
+  "avatar": null,
+  "tagline": "Keeps an eye on things",
+  "rev": 2,
+  "created_at": "2026-12-01T09:00:00Z",
+  "updated_at": "2026-12-16T16:30:00Z",
+  "effective_grants": ["web.*", "board.read"]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "absorb-haitem-add-quantity",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "add_item_to_shopping_list", "n8n_id": "Uk0uZyzXISFfwSMU", "original": "Home Assistant todo add with the quantity in the item text"},
+  "utterance": "Put two litres of milk on the shopping list.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.shopping", "args": {"action": "add", "items": [{"name": "milk, 2 l"}]}}]},
+    {"text": "Two litres of milk are on the list."}
+  ]},
+  "expect": {"tools_ok": ["health.shopping"], "hub_calls": [["POST", "/shopping", {"items": [{"name": "milk, 2 l"}]}]]}
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "probe-chat-da",
+    "language": "da",
+    "utterance": "sig til når Home Assistant 2027.1 er udkommet",
+    "expected_tool_call": {
+      "tool": "hive.automation.create",
+      "arguments": {
+        "slug": "ha-2027-1-release-watch",
+        "title": "Home Assistant 2027.1 release",
+        "kind": "routine",
+        "bee_id": "sentinel",
+        "instruction": "A new release of home-assistant/core appeared. Say what's new in one or two lines and decide whether I need to hear it today.",
+        "tools": ["notify.decide"],
+        "trigger": {
+          "type": "schedule",
+          "rrule": "FREQ=DAILY;BYHOUR=9;BYMINUTE=0",
+          "timezone": "Europe/Copenhagen"
+        },
+        "condition": "always",
+        "match_hint": "2027.1",
+        "probe": {"kind": "github_release", "repo": "home-assistant/core"},
+        "reason": "Person wants to know when Home Assistant 2027.1 is released"
+      }
+    }
+  },
+  {
+    "id": "probe-chat-en",
+    "language": "en",
+    "utterance": "let me know when Home Assistant 2027.1 is out",
+    "expected_tool_call": {
+      "tool": "hive.automation.create",
+      "arguments": {
+        "slug": "ha-2027-1-release-watch",
+        "title": "Home Assistant 2027.1 release",
+        "kind": "routine",
+        "bee_id": "sentinel",
+        "instruction": "A new release of home-assistant/core appeared. Say what's new in one or two lines and decide whether I need to hear it today.",
+        "tools": ["notify.decide"],
+        "trigger": {
+          "type": "schedule",
+          "rrule": "FREQ=DAILY;BYHOUR=9;BYMINUTE=0",
+          "timezone": "Europe/Copenhagen"
+        },
+        "condition": "always",
+        "match_hint": "2027.1",
+        "probe": {"kind": "github_release", "repo": "home-assistant/core"},
+        "reason": "Person wants to know when Home Assistant 2027.1 is released"
+      }
+    }
+  }
+]

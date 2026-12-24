@@ -1,0 +1,26 @@
+From: "Gadget Digest" <news@gadgetdigest.example>
+To: owner@example.com
+Subject: This week's best deals
+Date: Wed, 22 Oct 2025 06:00:00 +0000
+Message-ID: <newsletter-0002@gadgetdigest.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="digest-boundary"
+
+--digest-boundary
+Content-Type: text/plain; charset="utf-8"
+
+Gadget Digest &amp; friends
+The best deals this week.
+Read the full issue: https://gadgetdigest.example/issues/42
+Unsubscribe: https://gadgetdigest.example/unsubscribe?u=abc
+
+--digest-boundary
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+  <table><tr><td><a href="https://offers.shop.example/weekly">Top picks</a></td></tr></table>
+  <div>Deals too good to miss. <a href="https://shop.example/cart">Shop now</a></div>
+  <p style="font-size:2px"><a href="https://track.example/pixel.gif">.</a></p>
+</body></html>
+
+--digest-boundary--

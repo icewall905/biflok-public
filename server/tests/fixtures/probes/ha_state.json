@@ -1,0 +1,13 @@
+{
+  "entity_id": "sensor.office_temperature",
+  "state": "21.4",
+  "attributes": {
+    "friendly_name": "Office temperature",
+    "unit_of_measurement": "°C",
+    "device_class": "temperature",
+    "temperature": 21.4,
+    "battery": 87
+  },
+  "last_changed": "2026-12-15T09:00:00.000000+00:00",
+  "last_updated": "2026-12-15T09:00:00.000000+00:00"
+}

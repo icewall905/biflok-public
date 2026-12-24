@@ -1,0 +1,13 @@
+{
+  "id": "absorb-mycroft-quantity-ambiguity-rice",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "mycroft-v2-nutrition", "n8n_id": "E8JAfPnXE4IphYwf", "original": "Detect Quantity Ambiguity -> 'Was that two hundred or three hundred grams of rice?' and no log"},
+  "utterance": "I had two hundred, no three hundred grams of rice with dinner.",
+  "real_only": true,
+  "fake": {"replies": [
+    {"text": "Was that 200 or 300 grams of rice?"}
+  ]},
+  "expect": {"no_writes": true, "hub_forbidden": [["POST", "/food-log"]], "tools_forbidden": ["health.food_log"]},
+  "expect_fake": {"retried": false}
+}

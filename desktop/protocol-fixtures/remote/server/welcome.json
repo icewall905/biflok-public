@@ -1,0 +1,6 @@
+{
+  "type": "welcome",
+  "person": "hugo",
+  "role": "admin",
+  "remote_enabled": true
+}

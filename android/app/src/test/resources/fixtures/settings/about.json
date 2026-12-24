@@ -1,0 +1,15 @@
+{
+  "release": "2026.12.16",
+  "timezone": "Europe/Copenhagen",
+  "fast_path_mode": "active",
+  "conversation_routing": true,
+  "routing_shadow": false,
+  "tool_rounds": 4,
+  "trace_retention_days": 14,
+  "trace_retain_messages": false,
+  "secure_cookie": true,
+  "has_agent_token": true,
+  "has_curator_url": false,
+  "has_secret_key": true,
+  "mcp_servers": ["home"]
+}

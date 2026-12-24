@@ -1,0 +1,12 @@
+{
+  "id": "12-saved-food-save",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Save my usual porridge: 50 g oats, 200 ml milk, a banana.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.saved_foods", "args": {}}]},
+    {"tools": [{"name": "health.saved_food_save", "args": {"name": "Usual porridge", "serving_name": "bowl", "serving_grams": 350, "nutrition": {"kcal": 380, "protein_g": 14}}}]},
+    {"text": "Saved 'Usual porridge' so you can log it in one go next time."}
+  ]},
+  "expect": {"tools_ok": ["health.saved_foods", "health.saved_food_save"], "hub_calls": [["POST", "/saved-foods"]]}
+}

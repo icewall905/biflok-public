@@ -1,0 +1,42 @@
+{
+  "thread": {
+    "id": 10,
+    "topic": "Dinner at six",
+    "visibility": "household",
+    "person_key": null,
+    "last_post_at": "2026-12-16T14:40:00+00:00",
+    "post_count": 3,
+    "reply_count": 2,
+    "last_post": null,
+    "pinned": false,
+    "locked": false,
+    "view_count": 12,
+    "created_at": "2026-12-16T09:00:00+00:00",
+    "started_by": null,
+    "forum": {
+      "slug": "announcements",
+      "title": "Announcements"
+    }
+  },
+  "posts": [
+    {
+      "id": 103,
+      "author": {
+        "kind": "person",
+        "ref": "hugo",
+        "name": "Hugo",
+        "avatar": null,
+        "role": "admin",
+        "joined": null,
+        "post_count": 5
+      },
+      "body": "See you all there.",
+      "reply_to": null,
+      "mentions": [],
+      "reactions": {},
+      "reacted_by": {},
+      "created_at": "2026-12-16T14:40:00+00:00"
+    }
+  ],
+  "forum": null
+}

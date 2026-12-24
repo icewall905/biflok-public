@@ -1,0 +1,11 @@
+{
+  "id": "35-plan-week-dinner-proposals",
+  "kind": "dinner_agreement",
+  "lang": "en",
+  "utterance": "Plan my lunches and our dinners for Monday and Tuesday.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.plan_week", "args": {"slots": [{"date": "2026-02-09", "meal": "lunch", "name": "Lentil soup"}, {"date": "2026-02-09", "meal": "dinner", "name": "Salmon traybake"}, {"date": "2026-02-10", "meal": "dinner", "name": "Bean chili"}]}}]},
+    {"text": "Planned your lunch and put two dinners up as proposals for the family to accept."}
+  ]},
+  "expect": {"tools_ok": ["health.plan_week"], "tools_forbidden": ["health.dinner_set"], "hub_calls": [["POST", "/plan/week"]], "hub_forbidden": [["PUT", "/dinners/"]]}
+}

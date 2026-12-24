@@ -1,0 +1,11 @@
+{
+  "id": "15-workout-log-da",
+  "kind": "tool",
+  "lang": "da",
+  "utterance": "Jeg løb 5 km på 30 minutter i formiddags.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.workout_log", "args": {"day": "2026-02-05", "activity_type": "running", "duration_min": 30, "distance_m": 5000}}]},
+    {"text": "Gemt: 5 km løb på 30 minutter. Flot!"}
+  ]},
+  "expect": {"tools_ok": ["health.workout_log"], "hub_calls": [["POST", "/workouts"]]}
+}

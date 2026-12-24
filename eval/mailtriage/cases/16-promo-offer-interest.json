@@ -1,0 +1,21 @@
+{
+  "id": "promo-offer-interest-headphones",
+  "kind": "promo",
+  "expected_important": true,
+  "expected_category": "marketing",
+  "from_name": "Audiotown",
+  "from_addr": "offers@audiotown.example",
+  "subject": "Aurora X2 noise-cancelling headphones: 199 EUR this week only",
+  "profile": {
+    "offer_interests": "noise-cancelling headphones\nused film camera lenses\n"
+  },
+  "body": "The Aurora X2 noise-cancelling over-ear headphones are 199 EUR, down from 279 EUR. The price holds until Sunday 23:59.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.9,
+    "category": "marketing",
+    "reason": "Noise-cancelling headphones at 199 EUR match the owner's offer interest.",
+    "notification": "Aurora X2 noise-cancelling headphones 199 EUR (was 279) through Sunday.",
+    "suspicious": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "05-food-search-resolve",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "How many calories are in 150 g skyr with 40 g muesli?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.food_search", "args": {"q": "skyr"}}, {"name": "health.food_resolve", "args": {"components": [{"name": "skyr", "g": 150}, {"name": "muesli", "g": 40}]}}]},
+    {"text": "About 260 kcal together. Want me to log it as breakfast?"}
+  ]},
+  "expect": {"tools_ok": ["health.food_search", "health.food_resolve"], "hub_calls": [["GET", "/foods/search"], ["POST", "/foods/resolve"]], "writes_forbidden": ["health.food_log"]}
+}

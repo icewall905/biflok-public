@@ -1,0 +1,12 @@
+{
+  "id": "06-food-log-dinner",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "I had salmon with potatoes and green beans for dinner.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.food_log", "args": {"day": "2026-02-05", "meal": "dinner", "items": "Salmon, potatoes, green beans", "kcal": 620, "protein_g": 42}}]},
+    {"text": "Logged your salmon dinner - 620 kcal and 42 g protein."}
+  ]},
+  "expect": {"tools_ok": ["health.food_log"], "hub_calls": [["POST", "/food-log"]]},
+  "expect_fake": {"reply_contains": ["Logged"], "retried": false}
+}

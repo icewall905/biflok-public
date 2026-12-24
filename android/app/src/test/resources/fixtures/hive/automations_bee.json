@@ -1,0 +1,53 @@
+{
+  "automations": [
+    {
+      "id": 11,
+      "slug": "release-watch",
+      "person_key": "hugo",
+      "title": "Release watch",
+      "kind": "custom",
+      "bee_id": "scout",
+      "instruction": "Check releases and report changes.",
+      "tools": ["web_search"],
+      "trigger": {
+        "type": "schedule",
+        "rrule": "FREQ=DAILY;BYHOUR=9;BYMINUTE=0",
+        "timezone": "Europe/Copenhagen"
+      },
+      "condition": "change",
+      "match_hint": null,
+      "delivery": {
+        "mode": "notify"
+      },
+      "status": "active",
+      "last_run_at": "2026-12-16T17:05:00Z",
+      "last_result": "Found v2.1.",
+      "consecutive_failures": 0,
+      "rev": 2,
+      "updated_at": "2026-12-16T16:30:00Z",
+      "next_run_at": "2026-12-17T08:00:00Z",
+      "last_outcome": "success"
+    },
+    {
+      "id": 12,
+      "slug": "manual-check",
+      "person_key": "hugo",
+      "title": "Manual check",
+      "kind": "custom",
+      "bee_id": "scout",
+      "instruction": "Check on demand.",
+      "tools": [],
+      "trigger": {
+        "type": "manual"
+      },
+      "condition": "always",
+      "delivery": {
+        "mode": "silent"
+      },
+      "status": "paused",
+      "rev": 1,
+      "updated_at": "2026-12-15T10:00:00Z"
+    }
+  ],
+  "rev": null
+}

@@ -1,0 +1,11 @@
+{
+  "id": "39-guard-machine-json",
+  "kind": "guard",
+  "lang": "en",
+  "utterance": "Is my protein on track today?",
+  "fake": {"replies": [
+    {"text": "{\"message\": \"You are at 60 g of your 100 g protein floor - a yoghurt would close it.\"}"}
+  ]},
+  "expect": {"reply_excludes": ["{\"message\""], "no_writes": true},
+  "expect_fake": {"reply_contains": ["60 g of your 100 g"]}
+}

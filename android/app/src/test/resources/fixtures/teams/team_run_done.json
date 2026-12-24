@@ -1,0 +1,22 @@
+{
+  "run": {
+    "id": 77,
+    "team_id": "research-debate",
+    "team_rev": 2,
+    "person_key": "hugo",
+    "question": "Should we replace the dishwasher now or wait until spring?",
+    "status": "done",
+    "round": 2,
+    "thread_id": 88,
+    "answer": "**Replace it now.**\n\n- Repair costs are rising.\n- Spring delivery is uncertain.",
+    "dissent": "Verifier notes that waiting could find a sale.",
+    "stats": {
+      "model_calls": 4,
+      "rounds": 2,
+      "posts": 3
+    },
+    "created_at": "2026-12-16T17:00:00Z",
+    "finished_at": "2026-12-16T17:01:10Z"
+  },
+  "thread_id": 88
+}

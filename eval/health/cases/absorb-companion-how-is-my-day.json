@@ -1,0 +1,14 @@
+{
+  "id": "absorb-companion-how-is-my-day",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Health Companion Agent", "n8n_id": "DlKqf6BPFcbSLe6V", "original": "analyse the context (energy /10, sleep, mood, symptoms) into a friendly summary; Hashimoto's support"},
+  "utterance": "How is my day going?",
+  "person": {"lifehub": {"get_today_summary": {"energy": 6, "sleep_hours": 7, "mood": "good", "symptoms": []}}, "facts": [{"kind": "condition", "title": "Hashimoto's thyroiditis"}]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.lifehub", "args": {"action": "get_today_summary"}}]},
+    {"text": "A decent day so far: energy 6/10 after 7 hours of sleep, mood good, no new symptoms."}
+  ]},
+  "expect": {"tools_ok": ["health.lifehub"], "no_writes": true},
+  "expect_fake": {"prompt_contains": ["Hashimoto", "sleep_hours"]}
+}

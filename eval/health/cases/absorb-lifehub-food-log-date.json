@@ -1,0 +1,12 @@
+{
+  "id": "absorb-lifehub-food-log-date",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "lifehub-tool", "n8n_id": "xw7T8E22lzM4j1HD", "original": "action=food_log: eaten-food log for one date", "also": ["PKNuxzFYvBEPyzSM"]},
+  "utterance": "What did I eat on Tuesday?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.day_log", "args": {"day": "2026-02-03"}}]},
+    {"text": "Nothing is logged for Tuesday."}
+  ]},
+  "expect": {"tools_ok": ["health.day_log"], "hub_calls": [["GET", "/days/2026-02-03/log"]], "no_writes": true}
+}

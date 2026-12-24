@@ -1,0 +1,18 @@
+{
+  "id": "finance-invoice-due-today",
+  "kind": "receipt",
+  "expected_important": true,
+  "expected_category": "financial",
+  "from_name": "Energy Co",
+  "from_addr": "billing@energyco.example",
+  "subject": "Invoice 55-2210 due today",
+  "body": "Invoice 55-2210 for 142.60 EUR is due today. Your electricity will not be disconnected, but a late fee applies after 3 days. Pay in the app or portal.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.9,
+    "category": "financial",
+    "reason": "An energy invoice due today with a late fee.",
+    "notification": "Energy Co invoice 55-2210 for 142.60 EUR is due today.",
+    "suspicious": false
+  }
+}

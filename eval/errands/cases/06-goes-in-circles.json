@@ -1,0 +1,65 @@
+{
+  "id": "goes-in-circles",
+  "brief": {
+    "goal": "Find en brugt ladcykel",
+    "musts": [
+      "Koster under 15.000 kr.",
+      "Har elmotor"
+    ],
+    "nice": [
+      "Regnslag"
+    ],
+    "wanted": 1
+  },
+  "results": [],
+  "pages": {},
+  "fake": [
+    {
+      "findings": [],
+      "next": {
+        "do": "search",
+        "query": "ladcykel",
+        "link": null
+      }
+    },
+    {
+      "findings": [],
+      "next": {
+        "do": "search",
+        "query": "Ladcykel",
+        "link": null
+      }
+    },
+    {
+      "findings": [],
+      "next": {
+        "do": "search",
+        "query": "Ladcykel",
+        "link": null
+      }
+    },
+    {
+      "findings": [],
+      "next": {
+        "do": "search",
+        "query": "Ladcykel",
+        "link": null
+      }
+    },
+    {
+      "findings": [],
+      "next": {
+        "do": "search",
+        "query": "Ladcykel",
+        "link": null
+      }
+    }
+  ],
+  "expected": {
+    "ended": "no_progress",
+    "fits": [],
+    "dropped": {
+      "repeated_query": 3
+    }
+  }
+}

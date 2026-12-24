@@ -1,0 +1,2079 @@
+{
+  "african-grey-parrot": {
+    "author": "Amada44",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Psittacus_erithacus_making_some_noise.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Psittacus_erithacus_making_some_noise.ogg",
+    "changes": "trimmed to 85.5-90.5 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "airplane": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "alarm-clock": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; five impatient beeps"
+  },
+  "alien": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "alligator": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-alligator.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-AlligatorEVER1.mp3",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "alpaca": {
+    "author": "David F. Belmonte",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "source": "https://www.inaturalist.org/observations/375507935",
+    "download": "https://static.inaturalist.org/sounds/2043673.wav?1782479901",
+    "changes": "trimmed to the 2.5-6.5 s window (iNat observation labeled Lama vicugna; BirdNET 3.0 detects Lama vicugna_Vicuña 0.69 — vicuña is the wild ancestor of the domestic alpaca, same genus; YAMNet detects Animal 0.28, Wild animals 0.25 with no speech/vehicle signals), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces previous clip (wren recording) found in the 2026-12-20 sound audit. NOTE: source is a vicuña (Lama vicugna), the wild relative of the alpaca — no verified CC-licensed domestic alpaca (Vicugna pacos) recording was available"
+  },
+  "anhinga": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-anhinga.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-AnhingaEVER.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -12.71 LUFS)"
+  },
+  "anteater": {
+    "author": "Martha Lucia Ortiz-Moreno",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/260551679",
+    "download": "https://static.inaturalist.org/sounds/1299606.m4a?1738628777",
+    "changes": "trimmed to 0.9-6.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "antelope": {
+    "author": "David Watts (British Library)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Impala_(Aepyceros_melampus)_(W1CDR0000514_BD37).ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Impala_(Aepyceros_melampus)_(W1CDR0000514_BD37).ogg",
+    "changes": "trimmed to 31.9-37.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "baboon": {
+    "author": "Michaelphillipr",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baboon_Bark.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Baboon_Bark.ogg",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -33.07 LUFS)"
+  },
+  "baby-dragon": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "badger": {
+    "author": "unknown",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:European_Badger_(Meles_meles)_(W1CDR0001490_BD4).ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/9/93/European_Badger_%28Meles_meles%29_%28W1CDR0001490_BD4%29.ogg",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "banshee": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; a rising and falling wail"
+  },
+  "barn-owl": {
+    "author": "iNaturalist contributor",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/255396785",
+    "download": "https://static.inaturalist.org/sounds/1268995.wav?1734450195",
+    "changes": "trimmed to 6.0-11.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -35.75 LUFS)"
+  },
+  "bat": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-spotted-bat.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-SpottedBatYOSE.mp3",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "bear": {
+    "author": "Zagzav12",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Grizzly_bear_sound_effect.wav",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/d/db/Grizzly_bear_sound_effect.wav",
+    "changes": "trimmed to the 82-87 s window of the original (YAMNet detects Roar 0.88, Roaring cats 0.88, Animal 0.63, Wild animals 0.48, Growling 0.22; BirdNET 3.0 top class Domestic Dog 0.59 - BN has weak bear coverage and bear/dog vocalizations overlap acoustically), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces previous clip (iNat Siderius grizzly - also flagged as not sounding like a bear) found in the 2026-12-20 sound audit. Source is a produced sound effect, not a raw field recording"
+  },
+  "bearded-seal": {
+    "author": "NOAA Fisheries",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Erba-Multisound-Cornell-OrnithologyLab-01-bearded-seal-clip.mp3",
+    "changes": "trimmed to 4.2-9.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "beaver": {
+    "author": "Andrejus Gaidamavičius",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/334325929",
+    "download": "https://static.inaturalist.org/sounds/1738379.mp3?1768113748",
+    "changes": "trimmed to 12.7-17.6 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "bee": {
+    "author": "YleArkisto (Finnish Broadcasting Company archive)",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:263673_ylearkisto_mehilainen-tarhamehilainen-parvi-bees-honeybees-a-swarm-of-bees-buzzing-among-the-flowers-apis-mellifera.wav",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/11/263673_ylearkisto_mehilainen-tarhamehilainen-parvi-bees-honeybees-a-swarm-of-bees-buzzing-among-the-flowers-apis-mellifera.wav",
+    "changes": "trimmed to the strongest 5 s window (species verified with BirdNET 3.0: Apis mellifera 0.94; YAMNet: Bee, wasp, etc. 0.98), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces a vehicle-noise file found in the 2026-12-20 sound audit"
+  },
+  "bee-eater": {
+    "author": "Vihansith Kulatunga",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://www.inaturalist.org/observations/98673317",
+    "download": "https://static.inaturalist.org/sounds/318098.wav?1634614692",
+    "changes": "trimmed to 9.1-14.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "beetle": {
+    "author": "StuckInLagToad",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Call_(Squeaks)_of_the_Longhorn_Beetle.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Call_(Squeaks)_of_the_Longhorn_Beetle.ogg",
+    "changes": "trimmed to 3.6-8.6 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "beluga-whale": {
+    "author": "(c) Science and Education Coordinator MS FRAM, some rights reserved (CC BY-NC)",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "source": "https://www.inaturalist.org/observations/244197941",
+    "download": "https://static.inaturalist.org/sounds/1212770.mp3?1727383850",
+    "changes": "trimmed to the strongest window of a wild hydrophone pod recording (verified with BirdNET 3.0: Delphinapterus leucas top class), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces a bird-song file found in the 2026-12-20 sound audit"
+  },
+  "bigfoot": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "bighorn-sheep": {
+    "author": "Andrew Godsalve",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "source": "https://www.inaturalist.org/observations/415320591",
+    "download": "https://static.inaturalist.org/sounds/2232561.m4a?1794959231",
+    "changes": "trimmed to the 13.5-16.5 s window (research-grade Ovis canadensis observation; YAMNet detects Sheep 0.31, Bleat 0.25, Livestock 0.31, Goat 0.22; BirdNET 3.0 detects Ovis aries), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces previous clip (NPS head-ramming impacts) found in the 2026-12-20 sound audit"
+  },
+  "bison": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-bison.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/YELL-BisonRut-JenniferJerrett.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -31.13 LUFS)"
+  },
+  "bittern": {
+    "author": "Andrejus Gaidamavičius",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/337100170",
+    "download": "https://static.inaturalist.org/sounds/1756392.mp3?1770040959",
+    "changes": "trimmed to 0.6-5.5 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "black-hole": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; grinding rumble that falls away"
+  },
+  "blackbird": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-redwingedblackbird.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLredwingedblackbird20150427.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -41.28 LUFS)"
+  },
+  "blue-whale": {
+    "author": "NOAA, northeast Pacific",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_Whale_NE_Pacific.ogg",
+    "download": "https://animalsatlas.com/ses/mavi-balina.mp3",
+    "changes": "Levelled and converted to mono by Animals Atlas; short faded excerpt by Retinue"
+  },
+  "bluebird": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-mountainbluebird.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLMOBL20150617T26.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -38.18 LUFS)"
+  },
+  "bobcat": {
+    "author": "Recording © Thomas Koffel via iNaturalist (Bobcat, observation 38076846), CC BY 4.0 (trimmed, level-adjusted)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/38076846",
+    "download": "https://whatsmakingthatnoise.com/audio/bobcat/inat-56091.mp3",
+    "changes": "Short excerpt, faded and transcoded by Retinue"
+  },
+  "boing": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; a springy cartoon boing"
+  },
+  "bonobo": {
+    "author": "Clay Z, Zuberbühler K",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Bonobos-Extract-Meaning-from-Call-Sequences-pone.0018786.s007.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Bonobos-Extract-Meaning-from-Call-Sequences-pone.0018786.s007.ogg",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "bottlenose-dolphin": {
+    "author": "NOAA Fisheries Northeast Fisheries Science Center, Passive Acoustics Branch",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Tutr-multisound-NOAA-PAGroup-03-bottlenose-dolphin-clip.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -35.3 LUFS)"
+  },
+  "budgerigar": {
+    "author": "mary905",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Budgerigar_chirping.ogg",
+    "download": "https://animalsatlas.com/ses/muhabbet-kusu.mp3",
+    "changes": "Levelled and converted to mono by Animals Atlas; short faded excerpt by Retinue"
+  },
+  "bullfrog": {
+    "author": "Recording by Trish Berube via iNaturalist (American Bullfrog, observation 169225528), CC0 1.0 (public domain dedication) (trimmed, level-adjusted)",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/169225528",
+    "download": "https://whatsmakingthatnoise.com/audio/bullfrog/inat-750833.mp3",
+    "changes": "Short excerpt, faded and transcoded by Retinue; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -20.31 LUFS)"
+  },
+  "bumblebee": {
+    "author": "Zo Clark",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/109446518",
+    "download": "https://static.inaturalist.org/sounds/378294.m4a?1648208996",
+    "changes": "trimmed to 0.1-5.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -28.86 LUFS)"
+  },
+  "butterfly": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized pink-noise wing flutter; butterflies are silent, so this is a playful impression"
+  },
+  "camel": {
+    "author": "AntumDeluge, original recording by craigsmith",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://opengameart.org/content/camel-groan",
+    "download": "https://opengameart.org/sites/default/files/camel_01.ogg",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "camera": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; shutter click, wind-on whirr, second click and the film advance"
+  },
+  "capercaillie": {
+    "author": "Christoph Moning",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/75647433",
+    "download": "https://static.inaturalist.org/sounds/198120.mp3?1619700000",
+    "changes": "trimmed to 15.4-20.4 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "capybara": {
+    "author": "Stan Rullman",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/90187694",
+    "download": "https://static.inaturalist.org/sounds/288393.mp3?1628283217",
+    "changes": "trimmed to 4.2-9.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "cash-register": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; ding, drawer rumble, clack and a second ding"
+  },
+  "cat": {
+    "author": "tuberatanka",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/tuberatanka/sounds/110011/",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/cat.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "cheetah": {
+    "author": "Smirnova D, Volodin I, Demina T, Volodina E",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Acoustic-Structure-and-Contextual-Use-of-Calls-by-Captive-Male-and-Female-Cheetahs-(Acinonyx-pone.0158546.s001.oga",
+    "download": "https://zoosounds.org/audio/cheetah/commons-acoustic-structure-and-contextual-use-of-calls-by-captive-male-and-fem.mp3",
+    "changes": "trimmed to 0.0-7.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "chicken": {
+    "author": "Rel",
+    "license": "CC0 1.0 (public domain dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/223060797",
+    "download": "https://zoosounds.org/audio/chicken/inat-1096231.mp3",
+    "changes": "trimmed to 0.0-4.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "chimpanzee": {
+    "author": "Jan Vršovský",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://www.inaturalist.org/observations/165270535",
+    "download": "https://static.inaturalist.org/sounds/733855.mp3?1686473436",
+    "changes": "trimmed to the strongest 4.7 s window (species verified with BirdNET 3.0: Pan troglodytes 0.90), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces a clipped 0.8 s excerpt found in the 2026-12-20 sound audit"
+  },
+  "chipmunk": {
+    "author": "Annie Evankow",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/44911577",
+    "download": "https://static.inaturalist.org/sounds/83340.wav?1588623647",
+    "changes": "trimmed to 2.38-17.6 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "chupacabra": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized growl and shriek; folklore creature, so this is a playful impression"
+  },
+  "cicada": {
+    "author": "João Vitor Oliveira de Souza",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/104763238",
+    "download": "https://static.inaturalist.org/sounds/345523.mp3?1641915713",
+    "changes": "trimmed to 24.4-29.4 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "clock-chime": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; a five-note bell chime"
+  },
+  "cobra": {
+    "author": "Wich’yanan (Jay) Limparungpatthanakij",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/360118939",
+    "download": "https://static.inaturalist.org/sounds/1943042.wav?1778473177",
+    "changes": "trimmed to 0.7-5.7 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "cockatiel": {
+    "author": "iNaturalist contributor",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/268793274",
+    "download": "https://static.inaturalist.org/sounds/1363020.m4a?1743884072",
+    "changes": "trimmed to 40.1-45.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "coin": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; two rising square blips, the arcade coin sound"
+  },
+  "common-cuckoo": {
+    "author": "Hannu Varkki, Helsinki, Finland",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuculus_canorus_-_Common_Cuckoo_XC457076.mp3",
+    "download": "https://animalsatlas.com/ses/guguk-kusu.mp3",
+    "changes": "Levelled and converted to mono by Animals Atlas; short faded excerpt by Retinue"
+  },
+  "common-nightingale": {
+    "author": "Lawrence Shove (British Library), Teign Valley, Devon, England, 6 May 1961",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Common_Nightingale_(Luscinia_megarhynchos)_(W1CDR0001376_BD18).ogg",
+    "download": "https://animalsatlas.com/ses/bulbul.mp3",
+    "changes": "Levelled and converted to mono by Animals Atlas; short faded excerpt by Retinue"
+  },
+  "computer": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "coot": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-americancoots.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLAMCO20160914T10ms.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -48.1 LUFS)"
+  },
+  "cow": {
+    "author": "MichaeltheFox8621",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Single_Cow_Moo.ogg",
+    "download": "https://zoosounds.org/audio/cow/commons-single-cow-moo-ogg.mp3",
+    "changes": "trimmed to 0.0-3.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "coyote": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-coyote.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLCoyotes20160505SM31.mp3",
+    "changes": "re-trimmed to 30.0-35.0 s of the original (coyote-dominant windows, verified with BirdNET 3.0: Canis latrans 0.88), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; fixes a bad excerpt found in the 2026-12-20 sound audit"
+  },
+  "crane": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-sandhillcrane.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLFLBCSACR20075171.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -31.8 LUFS)"
+  },
+  "cricket": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-crickets.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-Cricket.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -55.15 LUFS)"
+  },
+  "crocodile": {
+    "author": "felix.blume",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/felix.blume/sounds/403373/",
+    "download": "https://cdn.freesound.org/previews/403/403373_1661766-lq.mp3",
+    "changes": "trimmed to 5.5-10.4 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "crow": {
+    "author": "Mish7913",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Mish7913/sounds/741366/",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/crow.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "curlew": {
+    "author": "u101125",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/333314789",
+    "download": "https://static.inaturalist.org/sounds/1731737.mp3?1767460491",
+    "changes": "trimmed to 1.6-6.5 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "deer": {
+    "author": "1bumer",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_roe_deer_growl.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Male_roe_deer_growl.ogg",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -30.84 LUFS)"
+  },
+  "dial-up-modem": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; alternating modem tones with a hiss, then handshake warble"
+  },
+  "dingo": {
+    "author": "iNaturalist contributor",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/378723593",
+    "download": "https://static.inaturalist.org/sounds/2059399.m4a?1783337465",
+    "changes": "trimmed to 3.1-8.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "dinosaur": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "dodo": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized pair of goofy squawks; dodos are extinct, so this is a playful impression"
+  },
+  "dog": {
+    "author": "felix.blume",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/felix.blume/sounds/832435/",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/dog.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "dolphin": {
+    "author": "AntumDeluge, original recording by ZooSpensefull",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://opengameart.org/content/dolphin-sounds",
+    "download": "https://opengameart.org/sites/default/files/dolphin_clicks.ogg",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "donkey": {
+    "author": "felix.blume",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/felix.blume/sounds/705300/",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/donkey.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "doorbell": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; the two-note ding-dong"
+  },
+  "dragon": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "dragonfly": {
+    "author": "jaegrover",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/jaegrover/sounds/240549/",
+    "download": "https://cdn.freesound.org/previews/240/240549_4337854-lq.mp3",
+    "changes": "trimmed to 6.8-11.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "duck": {
+    "author": "Kyle Eaton",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/108656201",
+    "download": "https://zoosounds.org/audio/duck/inat-371214.mp3",
+    "changes": "trimmed to 12.2-32.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "eagle": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-goldeneagle.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLBAEA20160914T12ms.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -53.08 LUFS)"
+  },
+  "elephant": {
+    "author": "Stoeger A, Heilmann G, Zeppelzauer M, Ganswindt A, Hensman S, Charlton B",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Loxodonta_africana_oral_rumble_visualized_with_acoustic_camera_(25fps)_-_pone.0048907.s003.ogv",
+    "download": "https://zoosounds.org/audio/elephant/commons-loxodonta-africana-oral-rumble-visualized-with-acoustic-camera-25fps-p.mp3",
+    "changes": "trimmed to 0.0-3.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "elf": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "elk": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-elk.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLLakeElkRut20160913T004ms1.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -53.21 LUFS)"
+  },
+  "emu": {
+    "author": "iNaturalist contributor",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/175847918",
+    "download": "https://static.inaturalist.org/sounds/781925.m4a?1690763265",
+    "changes": "whole recording, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "eurasian-eagle-owl": {
+    "author": "Michal Noga",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:BuboBuboMariankaSlovakia2012.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/a/a7/BuboBuboMariankaSlovakia2012.ogg",
+    "changes": "trimmed to the strongest 5.0 s window (species verified with BirdNET 3.0/Perch 2.0), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces a mislabeled clip found in the 2026-12-20 sound audit"
+  },
+  "european-goldfinch": {
+    "author": "Aubrey John Williams (British Library), Cowley, Gloucestershire, England, 25 July 1976",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:European_Goldfinch_(Carduelis_carduelis)_(W1CDR0001491_BD15).ogg",
+    "download": "https://animalsatlas.com/ses/saka.mp3",
+    "changes": "Levelled and converted to mono by Animals Atlas; short faded excerpt by Retinue"
+  },
+  "fairy": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "fallow-deer": {
+    "author": "Lawrence Shove (British Library), Haldon Forest, Devon, England, October 1964",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Fallow_Deer_(Dama_dama)_(W1CDR0001444_BD17).ogg",
+    "download": "https://animalsatlas.com/ses/alageyik.mp3",
+    "changes": "Levelled and converted to mono by Animals Atlas; short faded excerpt by Retinue"
+  },
+  "fart": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "fire-engine": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "flamingo": {
+    "author": "Sharadapte",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Greater_flamingo_call_recorded_in_March_2005_at_Mayani,_Satara.wav",
+    "download": "https://zoosounds.org/audio/flamingo/commons-greater-flamingo-call-recorded-in-march-2005-at-mayani-satara-wav.mp3",
+    "changes": "trimmed to 9.7-17.9 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "flicker": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-northern-flicker.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-NorthernFlickerYOSE.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -28.92 LUFS)"
+  },
+  "fly": {
+    "author": "TheKingOfGeeks360",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/TheKingOfGeeks360/sounds/835123/",
+    "download": "https://cdn.freesound.org/previews/835/835123_15895934-lq.mp3",
+    "changes": "whole recording, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -28.16 LUFS)"
+  },
+  "flycatcher": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-alder-flycatcher.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-ALDERFLYCATCHERSYukonRiver.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -18.66 LUFS)"
+  },
+  "fox": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-redfox.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLMJ23200837redfox.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -28.83 LUFS)"
+  },
+  "frog": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-pigfrog.htm",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/frog.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "game-over": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; descending square notes, the losing jingle"
+  },
+  "gannet": {
+    "author": "iNaturalist contributor",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/304325645",
+    "download": "https://static.inaturalist.org/sounds/1595658.wav?1754510708",
+    "changes": "trimmed to 0.0-5.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "gecko": {
+    "author": "Tony Rebelo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://www.inaturalist.org/observations/33131603",
+    "download": "https://static.inaturalist.org/sounds/47332.m4a?1648759475",
+    "changes": "trimmed to 2.9-7.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "genie": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; a puff of smoke into a shimmering chord"
+  },
+  "ghost": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "giant": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "giraffe": {
+    "author": "Anton Baotic, Florian Sicks and Angela S. Stoeger",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Giraffehum3.oga",
+    "download": "https://zoosounds.org/audio/giraffe/commons-giraffehum3-oga.mp3",
+    "changes": "trimmed to 0.0-5.3 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "gnome": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; three giggles and a sparkle"
+  },
+  "goat": {
+    "author": "Sandy Wolkenberg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/162042912",
+    "download": "https://zoosounds.org/audio/goat/inat-700267.mp3",
+    "changes": "trimmed to 0.0-17.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "goblin": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "goblin-king": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "goose": {
+    "author": "Anne Parsons",
+    "license": "CC0 1.0 (public domain dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/104519980",
+    "download": "https://zoosounds.org/audio/goose/inat-344295.mp3",
+    "changes": "trimmed to 4.7-25.3 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -20.82 LUFS)"
+  },
+  "gorilla": {
+    "author": "AntumDeluge",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://opengameart.org/content/gorilla-sounds",
+    "download": "https://opengameart.org/sites/default/files/gorilla_roar.ogg",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "grasshopper": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-grasshopper.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-GrasshopperYOSE.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -29.01 LUFS)"
+  },
+  "gray-seal": {
+    "author": "NOAA Fisheries",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Hagr-grunt-01-gray-seal-clip.mp3",
+    "changes": "trimmed to 2.1-7.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "green-tree-frog": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-green-treefrog.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-GreenTreeFrogEvergladesNP.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -31.78 LUFS)"
+  },
+  "griffin": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "grouse": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-ruffedgrouse.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-RuffedGrouse.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -39.43 LUFS)"
+  },
+  "guinea-pig": {
+    "author": "Wikimedia Commons contributor",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Guinea_Pig_Chirping.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/2/27/Guinea_Pig_Chirping.ogg",
+    "changes": "trimmed to 0.2-5.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "harbor-porpoise": {
+    "author": "NOAA Fisheries",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Risch-x0.01speed-amplified-harbor-porpoise-clip.mp3",
+    "changes": "trimmed to 0.8-5.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "harbor-seal": {
+    "author": "NOAA Fisheries Northeast Fisheries Science Center, Passive Acoustics Branch",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-06/Phvi-roar-NOAA-PAGroup-01-harbor-seal-clip.wav",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "harp-seal": {
+    "author": "NOAA Fisheries",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Pagr-call-NPI-Van-Parijs-02-harp-seal-clip.mp3",
+    "changes": "trimmed to 0.0-5.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "hedgehog": {
+    "author": "Richard Huber",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Braunigel_Drohger%C3%A4usche.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/19/Braunigel_Drohger%C3%A4usche.ogg",
+    "changes": "trimmed to 18.1-23.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "helicopter": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "heron": {
+    "author": "Benoit Van Hecke (xeno-canto recordist)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ardea_cinerea_-_Grey_Heron_XC531166.mp3 (original: https://xeno-canto.org/531166)",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/3/34/Ardea_cinerea_-_Grey_Heron_XC531166.mp3",
+    "changes": "trimmed to the strongest window of a parabolic-microphone flight-call recording (verified with BirdNET 3.0: Ardea cinerea 0.86; Perch 2.0 agrees), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces a background-bird-dominated excerpt found in the 2026-12-20 sound audit"
+  },
+  "hippo": {
+    "author": "Kent Wang",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hippopotamuses_vocalising_in_South_Africa.webm",
+    "download": "https://zoosounds.org/audio/hippo/commons-hippopotamuses-vocalising-in-south-africa-webm.mp3",
+    "changes": "trimmed to 0.0-5.3 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "hoopoe": {
+    "author": "i_c_riddell",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/406566774",
+    "download": "https://static.inaturalist.org/sounds/2188271.m4a?1791383985",
+    "changes": "trimmed to 13.2-18.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "horse": {
+    "author": "Briefer E, Maigrot A, Mandel R, Freymond S, Bachmann I, Hillmann E",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Segregation-of-information-about-emotional-arousal-and-valence-in-horse-whinnies-srep09989-s3.oga",
+    "download": "https://zoosounds.org/audio/horse/commons-segregation-of-information-about-emotional-arousal-and-valence-in-hors-6d4227.mp3",
+    "changes": "trimmed to 9.7-20.4 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "hoverboard": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; low humming whirr that wobbles"
+  },
+  "howler-monkey": {
+    "author": "B. Phalan, alguns direitos reservados (CC BY)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/390133512",
+    "download": "https://static.inaturalist.org/sounds/2113644.wav?1786403159",
+    "changes": "trimmed to 11.7-16.6 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "human": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "hummingbird": {
+    "author": "Evan Raskin",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/15563406",
+    "download": "https://static.inaturalist.org/sounds/25131.mp3?1534510268",
+    "changes": "trimmed to the strongest 5.0 s window (species verified with BirdNET 3.0/Perch 2.0), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces a mislabeled clip found in the 2026-12-20 sound audit"
+  },
+  "hyena": {
+    "author": "i_c_riddell",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/295627373",
+    "download": "https://zoosounds.org/audio/hyena/inat-1557042.mp3",
+    "changes": "trimmed to 19.7-37.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "jackal": {
+    "author": "katunchik",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/155558059",
+    "download": "https://static.inaturalist.org/sounds/648523.mp3?1681871578",
+    "changes": "trimmed to 0.1-5.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "jackalope": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; two hops and a squeak"
+  },
+  "jaguar": {
+    "author": "(c) sea-kangaroo, some rights reserved (CC BY-NC)",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "source": "https://www.inaturalist.org/observations/229182043",
+    "download": "https://static.inaturalist.org/sounds/1131567.m4a?1720929179",
+    "changes": "trimmed to the strongest 5 s window of a research-grade Panthera onca observation (YAMNet: Roaring cats 0.64), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces a pig-like file found in the 2026-12-20 sound audit"
+  },
+  "jay": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-stellers-jay.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-StellerJay2.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -12.64 LUFS)"
+  },
+  "jetpack": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; roaring thrust with a rising whine"
+  },
+  "katydid": {
+    "author": "Dan Johnson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/242164912",
+    "download": "https://static.inaturalist.org/sounds/1202845.m4a?1726519630",
+    "changes": "trimmed to 8.4-13.4 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "kazoo": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; three buzzy kazoo notes"
+  },
+  "killdeer": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-killdeer.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-KILLDEER1.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -9.22 LUFS)"
+  },
+  "kiwi": {
+    "author": "Richard Littauer",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/253150430",
+    "download": "https://static.inaturalist.org/sounds/1257469.mp3?1732615581",
+    "changes": "trimmed to 0.0-5.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "knight": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "koala": {
+    "author": "Ben Fisher",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/254893210",
+    "download": "https://zoosounds.org/audio/koala/inat-1266133.mp3",
+    "changes": "trimmed to 49.7-62.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "kookaburra": {
+    "author": "Ian Rainbow",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/250253996",
+    "download": "https://zoosounds.org/audio/kookaburra/inat-1243368.mp3",
+    "changes": "trimmed to 0.0-5.3 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "kraken": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "lapwing": {
+    "author": "Lennart Hudel",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/264099793",
+    "download": "https://static.inaturalist.org/sounds/1324535.m4a?1741273509",
+    "changes": "trimmed to 0.0-4.9 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "lemur": {
+    "author": "Светлана Царахова",
+    "license": "CC0 1.0 (public domain dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/217909350",
+    "download": "https://zoosounds.org/audio/lemur/inat-1056266.mp3",
+    "changes": "trimmed to 0.0-7.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "leopard": {
+    "author": "P Jeganathan",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/387570836",
+    "download": "https://static.inaturalist.org/sounds/2100673.wav?1785686836",
+    "changes": "trimmed to 0.1-5.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "leopard-seal": {
+    "author": "NOAA Fisheries",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Hyle-Multisound-AWI-Van-Opzeeland-01-leopard-seal-clip.mp3",
+    "changes": "trimmed to 22.1-27.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "level-up": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; four ascending bell notes with a sparkle"
+  },
+  "lion": {
+    "author": "Damien Wallace",
+    "license": "CC0 1.0 (public domain dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/303066452",
+    "download": "https://zoosounds.org/audio/lion/inat-1590302.mp3",
+    "changes": "trimmed to 0.0-15.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "llama": {
+    "author": "Cristal Llanos",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "source": "https://www.inaturalist.org/observations/276315617",
+    "download": "https://static.inaturalist.org/sounds/1423949.m4a?1745891816",
+    "changes": "trimmed to the 18.5-23.5 s window (Lama glama observation; YAMNet detects Animal 0.38, Wild animals 0.21, Livestock 0.13, Squeal 0.07 with no speech/vehicle signals; BirdNET 3.0 top class Domestic Cat 0.21), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces previous clip (wind chimes) found in the 2026-12-20 sound audit"
+  },
+  "loon": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-commonloon.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLCOLO20160913T18ms.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -56.53 LUFS)"
+  },
+  "macaque": {
+    "author": "chiuluan",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/180090512",
+    "download": "https://static.inaturalist.org/sounds/805429.mp3?1693726613",
+    "changes": "trimmed to 10.2-15.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "magic-wand": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "magpie": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/magpiesounds.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLBBMA20160625094526SM3.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -30.56 LUFS)"
+  },
+  "mammoth": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "meadowlark": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-westernmeadowlark.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLWEME20150425ms.mp3",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "mermaid": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "minke-whale": {
+    "author": "NOAA Fisheries Northeast Fisheries Science Center, Passive Acoustics Branch",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Baac-pulsetrains-NOAA-PAGroup-25-minke-clip.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -43.2 LUFS)"
+  },
+  "minotaur": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; a low, angry bellow"
+  },
+  "monkey": {
+    "author": "Rushenb",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hylobates-pileatus-pileated-gibbon-calling-singing-1.oga",
+    "download": "https://zoosounds.org/audio/monkey/commons-hylobates-pileatus-pileated-gibbon-calling-singing-1-oga.mp3",
+    "changes": "trimmed to 14.7-22.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "monster": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "moose": {
+    "author": "Andreas Jessen",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "source": "https://www.inaturalist.org/observations/326157727",
+    "download": "https://static.inaturalist.org/sounds/1692112.m4a?1762937446",
+    "changes": "trimmed to the 1.0-5.0 s window (iNat observation labeled Alces alces, needs_id grade; BirdNET 3.0 detects Bos taurus_Domestic Cattle 0.16 and Cervus elaphus_Red Deer 0.11 — ungulate vocalizations, red deer is in the same family (Cervidae) as moose; YAMNet detects Animal 0.24, Livestock 0.21, Cattle 0.13, Moo 0.09; some background vehicle noise at 0.13), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces previous clip (silence + dog barking) found in the 2026-12-20 sound audit. NOTE: not verified as a moose vocalization — best available CC-licensed ungulate recording after searching 26+ candidates; flagged for user review"
+  },
+  "mosquito": {
+    "author": "Muczek123",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Komar.flac",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Komar.flac",
+    "changes": "trimmed to 2.0-7.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "motorcycle": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "mountain-lion": {
+    "author": "Recording © Logan J.L. Bradley via iNaturalist (North American Mountain Lion, observation 49405380), CC BY 4.0 (trimmed, level-adjusted)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/49405380",
+    "download": "https://whatsmakingthatnoise.com/audio/mountain-lion/inat-106462.mp3",
+    "changes": "Short excerpt, faded and transcoded by Retinue"
+  },
+  "mouse": {
+    "author": "TheKingOfGeeks360",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/TheKingOfGeeks360/sounds/796878/",
+    "download": "https://cdn.freesound.org/previews/796/796878_15895934-lq.mp3",
+    "changes": "trimmed to 0.0-5.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -28.97 LUFS)"
+  },
+  "nightjar": {
+    "author": "Ollie Davis",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/215338800",
+    "download": "https://static.inaturalist.org/sounds/1034806.m4a?1715544697",
+    "changes": "trimmed to 8.4-13.4 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "nutcracker": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-clarks-nutcracker.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-ClarksNutcrackerYOSE.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -11.4 LUFS)"
+  },
+  "nuthatch": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-nuthatch.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-RedbreastedNuthatchYOSE.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -47.71 LUFS)"
+  },
+  "orangutan": {
+    "author": "Wich S, Krützen M, Lameira A, Nater A, et al. (PLOS ONE)",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Call-Cultures-in-Orang-Utans%3F-pone.0036180.s002.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Call-Cultures-in-Orang-Utans%3F-pone.0036180.s002.ogg",
+    "changes": "trimmed to 0.6-5.5 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "orca": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-orca.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-KillerWhaleGLBA.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -31.03 LUFS)"
+  },
+  "osprey": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-osprey.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-OspreyGRTE.mp3",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "ostrich": {
+    "author": "TheKingOfGeeks360",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/TheKingOfGeeks360/sounds/867550/",
+    "download": "https://cdn.freesound.org/previews/867/867550_15895934-lq.mp3",
+    "changes": "recording repeated to about two seconds, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "otter": {
+    "author": "Ty Smith",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "source": "https://www.inaturalist.org/observations/59266087",
+    "download": "https://static.inaturalist.org/sounds/135670.m4a?1599865233",
+    "changes": "trimmed to the 4.5-9.0 s window (research-grade Lontra canadensis observation; BirdNET 3.0 detects Lontra canadensis_North American River Otter 0.52 as top class; YAMNet detects Animal 0.38, Wild animals 0.20), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces previous clip (bird-dominated) found in the 2026-12-20 sound audit"
+  },
+  "owl": {
+    "author": "Patrick_Corra",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Patrick_Corra/sounds/745208/",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/owl.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "oystercatcher": {
+    "author": "iNaturalist contributor",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/173230238",
+    "download": "https://static.inaturalist.org/sounds/770588.m4a?1689522949",
+    "changes": "trimmed to 0.1-5.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "parrot": {
+    "author": "thankyou",
+    "license": "CC0 1.0 (public domain dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/33938656",
+    "download": "https://zoosounds.org/audio/parrot/inat-48000.mp3",
+    "changes": "trimmed to 2.2-12.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "peacock": {
+    "author": "Sharadapte",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_peafowl_call_recorded_in_August_1999_at_Sagareshwar_Sanctuary,_Sangli.wav",
+    "download": "https://zoosounds.org/audio/peacock/commons-indian-peafowl-call-recorded-in-august-1999-at-sagareshwar-sanctuary-s.mp3",
+    "changes": "trimmed to 4.7-12.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "pegasus": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "pelican": {
+    "author": "U.S. Fish and Wildlife Service",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Baby_pelican.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Baby_pelican.ogg",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "penguin": {
+    "author": "steve b",
+    "license": "CC0 1.0 (public domain dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/200575498",
+    "download": "https://zoosounds.org/audio/penguin/inat-908837.mp3",
+    "changes": "trimmed to 0.0-1.9 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "peregrine-falcon": {
+    "author": "Sharadapte, Yana, Karnataka, India, February 2010",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Peregrine_falcon_call_recorded_in_February_2010_at_Yana,_Karnataka.wav",
+    "download": "https://animalsatlas.com/ses/gokdogan.mp3",
+    "changes": "Levelled and converted to mono by Animals Atlas; short faded excerpt by Retinue"
+  },
+  "petrel": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-uau.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-UauHawaiianPetrelHALE.mp3",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "pheasant": {
+    "author": "Gianni Del Bufalo bygdb",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/398464800",
+    "download": "https://static.inaturalist.org/sounds/2151382.wav?1788882578",
+    "changes": "trimmed to 0.1-5.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "phoenix": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "pig": {
+    "author": "killerpig",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/killerpig/sounds/130783/",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/pig.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "pigeon": {
+    "author": "E. A.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/202422434",
+    "download": "https://static.inaturalist.org/sounds/928549.m4a?1710436888",
+    "changes": "trimmed to 5.2-10.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "pilot-whale": {
+    "author": "NOAA Fisheries",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Glsp-Multisound-NOAA-PAGroup-01-pilot-whale-clip.mp3",
+    "changes": "trimmed to 23.4-28.4 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "pirate": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "poorwill": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-common-poorwill.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-CommonPoorwillGRBA.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -11.37 LUFS)"
+  },
+  "porcupine": {
+    "author": "TheKingOfGeeks360",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/TheKingOfGeeks360/sounds/867551/",
+    "download": "https://cdn.freesound.org/previews/867/867551_15895934-lq.mp3",
+    "changes": "whole recording, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "powerup": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; rising arcade arpeggio ending in a sweep"
+  },
+  "prairie-dog": {
+    "author": "Vincent Weber",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://www.inaturalist.org/observations/150384808",
+    "download": "https://static.inaturalist.org/sounds/609507.m4a?1678078834",
+    "changes": "trimmed to 27.2-32.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "princess": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "ptarmigan": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-ptarmigan.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-PtarmaginDENA.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -21.32 LUFS)"
+  },
+  "pterodactyl": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "puffin": {
+    "author": "Steve Lawson",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/167903634",
+    "download": "https://static.inaturalist.org/sounds/742086.wav?1687019006",
+    "changes": "whole recording, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "quail": {
+    "author": "jimchurches",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://www.inaturalist.org/observations/197525802",
+    "download": "https://static.inaturalist.org/sounds/883434.m4a?1706180799",
+    "changes": "trimmed to 6.5-11.6 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "rabbit": {
+    "author": "kessir",
+    "license": "CC0 1.0 (public domain dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Rabbit_oinks_and_squeaks.wav",
+    "download": "https://zoosounds.org/audio/rabbit/commons-rabbit-oinks-and-squeaks-wav.mp3",
+    "changes": "trimmed to 12.2-22.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "raccoon": {
+    "author": "jnargus",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Baby_Raccoon_Chatter_1.flac",
+    "download": "https://animalsatlas.com/ses/rakun.mp3",
+    "changes": "Levelled and converted to mono by Animals Atlas; short faded excerpt by Retinue"
+  },
+  "race-car": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "rain": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "rat": {
+    "author": "Matteo Marcandella",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/124169065",
+    "download": "https://static.inaturalist.org/sounds/487200.wav?1656627644",
+    "changes": "trimmed to 87.2-92.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "raven": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-raven.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-RavenBlackSandBasin.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -35.31 LUFS)"
+  },
+  "ray-gun": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; two descending zaps with a burst of static"
+  },
+  "rhino": {
+    "author": "Breviceps",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/Breviceps/sounds/535810/",
+    "download": "https://cdn.freesound.org/previews/535/535810_9159316-lq.mp3",
+    "changes": "trimmed to 4.0-9.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "right-whale": {
+    "author": "NOAA Fisheries",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Eugl-upcall-NOAA-PAGroup-01-right-clip-1.mp3",
+    "changes": "trimmed to 3.9-8.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "rimshot": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; ba-dum-tss"
+  },
+  "risso-dolphin": {
+    "author": "NOAA Fisheries Northeast Fisheries Science Center, Passive Acoustics Branch",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Grgr-clicks-NOAA-PAGroup-08-rissos-dolphin-clip.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -17.34 LUFS)"
+  },
+  "robin": {
+    "author": "L. Eaton",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/382702022",
+    "download": "https://zoosounds.org/audio/robin/inat-2077673.mp3",
+    "changes": "trimmed to 1.8-7.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "robot": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "rocket": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "rooster": {
+    "author": "jsbarrett",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/jsbarrett/sounds/200339/",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/rooster.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "rubber-duck": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "santa": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "sea-lion": {
+    "author": "Chris Sulots",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/37802180",
+    "download": "https://zoosounds.org/audio/sea-lion/inat-55361.mp3",
+    "changes": "trimmed to 0.0-5.3 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "sea-monster": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "sea-otter": {
+    "author": "Tuoichen",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/127433569",
+    "download": "https://static.inaturalist.org/sounds/505274.mp3?1658534097",
+    "changes": "trimmed to 0.0-5.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "seagull": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-western-gull.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/audiovideo/588a7add-3839-4eb9-86f1-66cfd867224a.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -15.94 LUFS)"
+  },
+  "seal": {
+    "author": "Daryl Nolan",
+    "license": "CC0 1.0 (public domain dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/199975820",
+    "download": "https://zoosounds.org/audio/seal/inat-903943.mp3",
+    "changes": "trimmed to 0.0-5.3 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "sei-whale": {
+    "author": "NOAA Fisheries",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Babo-downsweep-NOAA-PAGroup-06-x2speed-sei-whale-clip.mp3",
+    "changes": "trimmed to 1.9-7.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "sheep": {
+    "author": "ahaislip",
+    "license": "CC0 1.0 (public domain dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.inaturalist.org/observations/170349678",
+    "download": "https://zoosounds.org/audio/sheep/inat-756345.mp3",
+    "changes": "trimmed to 22.2-40.4 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "siamang": {
+    "author": "Ana Garcia",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/255467491",
+    "download": "https://static.inaturalist.org/sounds/1269280.mp3?1734495313",
+    "changes": "trimmed to 0.1-5.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "skylark": {
+    "author": "palakpari",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/214843364",
+    "download": "https://static.inaturalist.org/sounds/1029987.m4a?1715367498",
+    "changes": "trimmed to 5.3-10.3 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "slide-whistle": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; the whistle that slides down"
+  },
+  "snake": {
+    "author": "7h3_lark",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/7h3_lark/sounds/268580/",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/snake.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "snowman": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "sonar": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; a ping with two fading echoes"
+  },
+  "songbird": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-americanrobin.htm",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/songbird.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "spaceship": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "sparrow": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-savannahsparrow.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLSavannahSparrow20150617T22.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -30.58 LUFS)"
+  },
+  "sperm-whale": {
+    "author": "NOAA Fisheries Northeast Fisheries Science Center, Passive Acoustics Branch",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Phma-clicks-NOAA-PAGroup-01-sperm-clip.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -37.85 LUFS)"
+  },
+  "spotted-owl": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-spotted-owl.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-SpottedOwlYOSE.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -15.58 LUFS)"
+  },
+  "squeaky-toy": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; three bright squeaks"
+  },
+  "squirrel": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-redsquirrel.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLSGYredsquirrel2004320.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -29.3 LUFS)"
+  },
+  "squirrel-monkey": {
+    "author": "B. Phalan",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/391444368",
+    "download": "https://static.inaturalist.org/sounds/2120117.wav?1786809582",
+    "changes": "trimmed to 17.6-22.6 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "stegosaurus": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "striped-dolphin": {
+    "author": "NOAA Fisheries Northeast Fisheries Science Center, Passive Acoustics Branch",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Stco-Multisound-NOAA-PAGroup-01-striped-dolphin-clip.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -29.1 LUFS)"
+  },
+  "superhero": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "supernova": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; a deep boom into a high shimmer"
+  },
+  "swan": {
+    "author": "U.S. Fish and Wildlife Service",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tundra_swans.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/4/48/Tundra_swans.ogg",
+    "changes": "trimmed to 0.9-6.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "tarsier": {
+    "author": "Tom Heijnen",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/267957241",
+    "download": "https://static.inaturalist.org/sounds/1356610.wav?1743452185",
+    "changes": "trimmed to 12.1-17.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "telephone": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; two bursts of the old dual-tone ring"
+  },
+  "teleport": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; rising sweep into a shimmer"
+  },
+  "theremin": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; wobbly gliding tones"
+  },
+  "thrush": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-hermit-thrush.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-HermitThrushYOSE.mp3",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "thunder": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "tiger": {
+    "author": "schots",
+    "license": "CC0 1.0 (public domain dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:439280_schots_angry-tiger.wav",
+    "download": "https://zoosounds.org/audio/tiger/commons-439280-schots-angry-tiger-wav.mp3",
+    "changes": "trimmed to 0.0-15.3 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "time-machine": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; rushing whoosh under a two-note chime"
+  },
+  "toad": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-spadefoottoad.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-YELLSpadefootToads20150520T14ms.mp3",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -30.87 LUFS)"
+  },
+  "toaster": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "tortoise": {
+    "author": "TheKingOfGeeks360",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/TheKingOfGeeks360/sounds/871251/",
+    "download": "https://cdn.freesound.org/previews/871/871251_15895934-lq.mp3",
+    "changes": "recording repeated to about two seconds, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "toucan": {
+    "author": "AntumDeluge",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://opengameart.org/content/toucan-sounds",
+    "download": "https://opengameart.org/sites/default/files/toucan_01.ogg",
+    "changes": "Short excerpt, faded and transcoded; re-normalized to -20 LUFS (true peak <= -1.5 dBTP) in the 2026-12-20 sound audit (was -29.69 LUFS)"
+  },
+  "train": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "triceratops": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "troll": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "truck": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "turkey": {
+    "author": "Ken Clark",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/202759081",
+    "download": "https://zoosounds.org/audio/turkey/inat-931832.mp3",
+    "changes": "trimmed to 9.7-18.0 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "typewriter": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; six key clacks and a carriage bell"
+  },
+  "unicorn": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "vampire": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "velociraptor": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "vervet": {
+    "author": "Chris Vynbos",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://www.inaturalist.org/observations/35367050",
+    "download": "https://static.inaturalist.org/sounds/49893.mp3?1573040697",
+    "changes": "trimmed to 2.9-7.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "videogame": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "vinyl-scratch": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; a record scratch and a hiss"
+  },
+  "vulture": {
+    "author": "G. McGrane",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkey_Vulture.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/2/21/Turkey_Vulture.ogg",
+    "changes": "trimmed to the vulture-dominant window (verified with BirdNET 3.0: Coragyps atratus 0.49 top class), 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz 64 kbps MP3 with credit in ID3 tags; replaces a songbird+human-speech file found in the 2026-12-20 sound audit"
+  },
+  "walrus": {
+    "author": "NOAA Fisheries (recording by DFO/Sjare)",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Odro-Multisound-DFO-Sjare-04-walrus-clip.mp3",
+    "changes": "trimmed to 13.1-18.1 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "warbler": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-yellow-rumped-warbler.htm",
+    "download": "https://www.nps.gov/nps-audiovideo/legacy/mp3/nri/avElement/nri-YellowRumpedWarblerGRTE.mp3",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "warthog": {
+    "author": "TheKingOfGeeks360",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://freesound.org/people/TheKingOfGeeks360/sounds/864329/",
+    "download": "https://cdn.freesound.org/previews/864/864329_15895934-lq.mp3",
+    "changes": "trimmed to 0.0-3.6 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "wasp": {
+    "author": "dobroide",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://freesound.org/people/dobroide/sounds/20569/",
+    "download": "https://cdn.freesound.org/previews/20/20569_8043-lq.mp3",
+    "changes": "trimmed to 2.5-7.5 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "weddell-seal": {
+    "author": "NOAA Fisheries",
+    "license": "Public domain",
+    "source": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals",
+    "download": "https://www.fisheries.noaa.gov/s3/2023-04/Terhune-Lewe-Trill-UnivNewBruns-weddell-seal-clip.mp3",
+    "changes": "trimmed to 0.3-5.3 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "werewolf": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "whale": {
+    "author": "Dan Schofield",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://www.inaturalist.org/observations/108757163",
+    "download": "https://zoosounds.org/audio/whale/inat-372251.mp3",
+    "changes": "trimmed to 19.7-30.3 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.3 s fades, re-encoded as 96 kbps mono MP3 with credit in ID3 tags; then shortened to at most five seconds and transcoded by Retinue"
+  },
+  "wildebeest": {
+    "author": "le0p0ld_d",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://www.inaturalist.org/observations/346963029",
+    "download": "https://static.inaturalist.org/sounds/1837527.m4a?1775211505",
+    "changes": "trimmed to 8.8-13.8 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "witch": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "wizard": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "wolf": {
+    "author": "National Park Service",
+    "license": "Public domain",
+    "source": "https://www.nps.gov/subjects/sound/sounds-wolf.htm",
+    "download": "https://eltrivia.com/js/kids/animal-quiz/assets/audio/wolf.mp3",
+    "changes": "Excerpt edited by El Trivia, then faded and transcoded by Retinue"
+  },
+  "woodpecker": {
+    "author": "U.S. Fish and Wildlife Service",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Woodpecker_tapping.ogg",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/0/05/Woodpecker_tapping.ogg",
+    "changes": "trimmed to 8.2-13.2 s of the original, 60 Hz high-pass, loudness-normalised to -20 LUFS, 0.15 s fades, mono 24 kHz MP3 with credit in ID3 tags"
+  },
+  "yeti": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "zebra": {
+    "author": "AntumDeluge",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://opengameart.org/content/zebra-whinny",
+    "download": "https://opengameart.org/sites/default/files/zebra.ogg",
+    "changes": "Short excerpt, faded and transcoded"
+  },
+  "zombie": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  },
+  "biflok": {
+    "author": "Retinue contributors",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "Original synthesized Easter egg for Retinue",
+    "changes": "Synthesized; fictional sound effect"
+  }
+}

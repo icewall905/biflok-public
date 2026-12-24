@@ -1,0 +1,6 @@
+{
+  "detail": {
+    "message": "You already have four unfinished research requests",
+    "code": "conflict"
+  }
+}

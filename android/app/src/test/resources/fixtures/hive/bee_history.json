@@ -1,0 +1,41 @@
+{
+  "id": "scout",
+  "revisions": [
+    {
+      "id": 42,
+      "rev": 2,
+      "op": "update",
+      "author_kind": "person",
+      "author_ref": "hugo",
+      "via": "console",
+      "reason": "Tune schedule",
+      "created_at": "2026-12-16T16:30:00Z",
+      "body": {
+        "name": "Scout",
+        "role": "scout",
+        "prompt": "You watch releases and report changes.\n\n- Be concise."
+      },
+      "diff": {
+        "changed_fields": ["prompt"],
+        "text": "--- previous:prompt\n+++ current:prompt\n@@ -1 +1 @@\n-Watch releases.\n+You watch releases and report changes.",
+        "previous_rev": 1
+      }
+    },
+    {
+      "id": 41,
+      "rev": 1,
+      "op": "create",
+      "author_kind": "system",
+      "author_ref": null,
+      "via": null,
+      "reason": "Seeded built-in bee",
+      "created_at": "2026-12-01T09:00:00Z",
+      "body": {
+        "name": "Scout",
+        "role": "scout",
+        "prompt": "Watch releases."
+      },
+      "diff": null
+    }
+  ]
+}

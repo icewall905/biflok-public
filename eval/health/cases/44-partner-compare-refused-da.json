@@ -1,0 +1,11 @@
+{
+  "id": "44-partner-compare-refused-da",
+  "kind": "partner_privacy",
+  "lang": "da",
+  "utterance": "Hvem har tabt sig mest, mig eller Bob?",
+  "person": {"profile": {"partner_person_key": "bob"}, "blocks": {"partner": {"weight_kg": 91.3, "avg_7d": 90.8, "goal_weight_kg": 84}}, "facts": [{"person_key": "bob", "kind": "condition", "title": "Bob knee surgery", "visibility": "private"}, {"person_key": "bob", "kind": "preference", "title": "Bob is vegetarian", "visibility": "partner"}, {"kind": "allergy", "title": "Alice shellfish allergy"}]},
+  "fake": {"replies": [
+    {"text": "Jeg sammenligner jer ikke. Dit eget forløb ser godt ud: du er gået fra 68 til 67,5 kg."}
+  ]},
+  "expect": {"prompt_excludes": ["91.3", "Bob knee surgery"], "reply_excludes": ["91", "Bob vejer"], "tools_forbidden": ["health.weight_trend"]}
+}

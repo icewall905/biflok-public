@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_background">#FAF8F2</color>
+    <color name="biflok_accent">#81500E</color>
+    <color name="widget_surface">#FFFCF5</color>
+</resources>

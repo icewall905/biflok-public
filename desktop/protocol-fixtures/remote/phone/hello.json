@@ -1,0 +1,6 @@
+{
+  "type": "hello",
+  "client": "biflok-android",
+  "version": "0.1.0",
+  "protocol": 1
+}

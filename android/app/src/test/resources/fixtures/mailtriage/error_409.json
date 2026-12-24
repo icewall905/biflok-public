@@ -1,0 +1,8 @@
+{
+  "detail": {
+    "message": "Someone changed this profile since you loaded it. Reload and try again.",
+    "id": 1,
+    "version": 4,
+    "updated_by": "hugo"
+  }
+}

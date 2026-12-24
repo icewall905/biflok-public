@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "note": "Generated from synthetic routing and policy fixtures; the baseline holds no household text. UP-45 added 20 synthetic Danish/English automation cases (change, pause, what's running, create, undo) across the routing and policy suites.",
+  "generated_at": "2026-12-15T14:48:10Z",
+  "suites": {
+    "routing": {
+      "total": 119,
+      "passed": 117
+    },
+    "policy": {
+      "total": 53,
+      "passed": 53,
+      "writes": 0
+    }
+  }
+}

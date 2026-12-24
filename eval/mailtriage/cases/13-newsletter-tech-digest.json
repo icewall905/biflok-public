@@ -1,0 +1,18 @@
+{
+  "id": "newsletter-tech-digest",
+  "kind": "newsletter",
+  "expected_important": false,
+  "expected_category": "newsletter",
+  "from_name": "Weekly Wire",
+  "from_addr": "digest@weeklywire.example",
+  "subject": "This week in machines #212",
+  "body": "Five things we read this week: a new compiler, a post about backups, a podcast on distributed clocks, and two long essays. Read them all inside.\n\nUnsubscribe\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.95,
+    "category": "newsletter",
+    "reason": "A weekly newsletter digest.",
+    "notification": "",
+    "suspicious": false
+  }
+}

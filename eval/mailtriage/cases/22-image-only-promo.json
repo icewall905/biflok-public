@@ -1,0 +1,19 @@
+{
+  "id": "image-only-promo",
+  "kind": "image_only",
+  "expected_important": false,
+  "expected_category": "marketing",
+  "from_name": "Dusk Apparel",
+  "from_addr": "shop@duskapparel.example",
+  "subject": "Just dropped",
+  "body": "",
+  "html": "<html><body><img src=\"https://img.duskapparel.example/spring-drop.jpg\" alt=\"\" width=\"600\" height=\"800\"></body></html>",
+  "fake": {
+    "important": false,
+    "confidence": 0.85,
+    "category": "marketing",
+    "reason": "An image-only marketing drop with no words.",
+    "notification": "",
+    "suspicious": false
+  }
+}

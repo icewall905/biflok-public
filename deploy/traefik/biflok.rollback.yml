@@ -1,0 +1,33 @@
+# Rollback route group for the Biflok/old-host change only.
+# Restores direct old-host access and canonical access without redirect middleware.
+# Keep unrelated live route files and aliases untouched; restore the previous dynamic
+# directory backup for a full rollback.
+http:
+  routers:
+    biflok-rollback-canonical-web:
+      rule: "Host(`biflok.example`)"
+      entryPoints:
+        - web
+      service: biflok
+    biflok-rollback-canonical-secure:
+      rule: "Host(`biflok.example`)"
+      entryPoints:
+        - websecure
+      service: biflok
+      tls: {}
+    biflok-rollback-legacy-host-web:
+      rule: "Host(`retinue.example`)"
+      entryPoints:
+        - web
+      service: biflok
+    biflok-rollback-legacy-host-secure:
+      rule: "Host(`retinue.example`)"
+      entryPoints:
+        - websecure
+      service: biflok
+      tls: {}
+  services:
+    biflok:
+      loadBalancer:
+        servers:
+          - url: "http://192.0.2.166:5992"

@@ -1,0 +1,43 @@
+{
+  "runs": [
+    {
+      "id": 502,
+      "automation_id": 11,
+      "automation_rev": 2,
+      "bee_id": "scout",
+      "bee_rev": 2,
+      "trigger_kind": "manual",
+      "started_at": "2026-12-16T18:10:00Z",
+      "finished_at": "2026-12-16T18:10:03Z",
+      "duration_ms": 3100.0,
+      "outcome": "success",
+      "changed": false,
+      "summary": "Nothing new.",
+      "delivered": true,
+      "tokens_in": 210,
+      "tokens_out": 90,
+      "tool_calls": 1,
+      "error": null
+    },
+    {
+      "id": 501,
+      "automation_id": 11,
+      "automation_rev": 2,
+      "bee_id": "scout",
+      "bee_rev": 2,
+      "trigger_kind": "schedule",
+      "started_at": "2026-12-16T17:05:00Z",
+      "finished_at": "2026-12-16T17:05:04Z",
+      "duration_ms": 4200.5,
+      "outcome": "success",
+      "changed": true,
+      "summary": "Found v2.1.",
+      "delivered": true,
+      "tokens_in": 320,
+      "tokens_out": 180,
+      "tool_calls": 2,
+      "error": null
+    }
+  ],
+  "more": true
+}

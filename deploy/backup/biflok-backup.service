@@ -1,0 +1,11 @@
+[Unit]
+Description=Biflok database dump
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/biflok-backup dump
+TimeoutStartSec=30min
+Nice=10
+IOSchedulingClass=idle

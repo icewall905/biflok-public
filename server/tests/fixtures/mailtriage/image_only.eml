@@ -1,0 +1,21 @@
+From: "Photo Shop" <photo@shop.example>
+To: owner@example.com
+Subject: Your poster is ready
+Date: Fri, 24 Oct 2025 12:00:00 +0000
+Message-ID: <image-0005@shop.example>
+MIME-Version: 1.0
+Content-Type: multipart/related; boundary="image-boundary"
+
+--image-boundary
+Content-Type: text/html; charset="utf-8"
+
+<html><body><img src="https://cdn.shop.example/poster.png" alt="Your poster" width="600"></body></html>
+
+--image-boundary
+Content-Type: image/png; name="poster.png"
+Content-Disposition: attachment; filename="poster.png"
+Content-Transfer-Encoding: base64
+
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==
+
+--image-boundary--

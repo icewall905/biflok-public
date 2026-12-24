@@ -1,0 +1,16 @@
+[
+  {
+    "id": 4,
+    "label": "Personal",
+    "address": "me@example.org",
+    "can_send": true,
+    "sent_folder": "Sent"
+  },
+  {
+    "id": 7,
+    "label": "Work",
+    "address": "work@example.org",
+    "can_send": false,
+    "sent_folder": null
+  }
+]

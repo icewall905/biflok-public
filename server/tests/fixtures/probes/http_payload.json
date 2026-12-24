@@ -1,0 +1,8 @@
+{
+  "info": {"version": "1.2.3", "name": "fixture"},
+  "items": [
+    {"name": "alpha", "count": 2},
+    {"name": "beta", "count": 5}
+  ],
+  "odd.key": {"value": "works"}
+}

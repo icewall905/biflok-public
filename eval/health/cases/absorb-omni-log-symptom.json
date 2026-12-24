@@ -1,0 +1,13 @@
+{
+  "id": "absorb-omni-log-symptom",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Mila's Omni Everything Agent (health part)", "n8n_id": "dH_hyyHZEgkhH7Mv_ilT-", "original": "manage_health operation=log_symptom {symptom, severity, notes}"},
+  "utterance": "Log fatigue for me, severity 7 - I had an afternoon crash.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.lifehub_log", "args": {"action": "log_symptom", "symptom": "fatigue", "severity": 7, "notes": "afternoon crash"}}]},
+    {"text": "Logged fatigue at 7/10 with the afternoon crash noted."}
+  ]},
+  "expect": {"tools_ok": ["health.lifehub_log"], "hub_calls": [["POST", "/lifehub/symptoms", {"symptom": "fatigue", "severity": 7, "notes": "afternoon crash"}]]},
+  "expect_fake": {"retried": false}
+}

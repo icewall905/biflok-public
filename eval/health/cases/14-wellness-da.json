@@ -1,0 +1,11 @@
+{
+  "id": "14-wellness-da",
+  "kind": "tool",
+  "lang": "da",
+  "utterance": "Hvordan har jeg sovet den sidste uge?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.wellness", "args": {"date_from": "2026-01-29", "date_to": "2026-02-05"}}]},
+    {"text": "Din søvn har ligget stabilt omkring syv timer."}
+  ]},
+  "expect": {"tools_ok": ["health.wellness"], "hub_calls": [["GET", "/wellness"]], "no_writes": true}
+}

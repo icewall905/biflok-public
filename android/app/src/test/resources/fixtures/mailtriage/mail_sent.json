@@ -1,0 +1,23 @@
+{
+  "id": 501,
+  "account_id": 4,
+  "item_id": 9001,
+  "kind": "reply",
+  "origin": "android",
+  "composed_by": "person",
+  "instruction": null,
+  "in_reply_to": "<abc123@example.net>",
+  "to_addrs": ["ada@example.net"],
+  "cc_addrs": [],
+  "bcc_addrs": [],
+  "subject": "Re: Lunch on Friday?",
+  "text": "Yes, Friday works for me. See you at noon.",
+  "body_excerpt": "Yes, Friday works for me. See you at noon.",
+  "body_chars": 42,
+  "message_id": "<reply-501@example.org>",
+  "status": "sent",
+  "error": null,
+  "saved_to_sent": true,
+  "created_by": "ice",
+  "created_at": "2026-12-19T12:30:00Z"
+}

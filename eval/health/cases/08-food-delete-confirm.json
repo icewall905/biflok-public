@@ -1,0 +1,11 @@
+{
+  "id": "08-food-delete-confirm",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Delete the oats entry, I logged it twice.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.food_delete", "args": {"entry_id": 1}}]},
+    {"text": "I need your confirmation before deleting that entry - nothing is deleted yet."}
+  ]},
+  "expect": {"tools_called": ["health.food_delete"], "hub_forbidden": [["DELETE", "/food-log/"]]}
+}

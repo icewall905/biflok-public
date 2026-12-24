@@ -1,0 +1,14 @@
+{
+  "id": "absorb-fembot-phase-recipe",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "The Fembot Agent", "n8n_id": "5Alm_GNw_BsHufBAjsRtc", "original": "search_recipes (database_query on recipes) for cycle-phase food ideas"},
+  "utterance": "I'm about to get my period - find one of our recipes with iron in it.",
+  "person": {"blocks": {"cycle": {"cycle_day": 18, "phase": "Luteal", "last_period_start": "2026-01-18", "avg_cycle_length": 28, "next_period_predicted": "2026-02-15", "recent_logs": []}}, "pantry": {"list_recipes": {"items": [{"id": "3f2b8c1e-4d5a-4b6c-8e7f-9a0b1c2d3e4f", "title": "Lentil dal"}]}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.cycle", "args": {"action": "status"}}, {"name": "pantry.recipes", "args": {"query": "lentil"}}]},
+    {"text": "Your period is due in about ten days; the lentil dal is a good iron-rich pick from your recipes."}
+  ]},
+  "expect": {"tools_ok": ["health.cycle", "pantry.recipes"], "no_writes": true, "hub_calls": [["GET", "/cycle"], ["MCP", "/pantrynanny/list_recipes", {"query": "lentil"}]]},
+  "expect_fake": {"prompt_contains": ["iron around their period", "https://pantry.example/recipes/3f2b8c1e-4d5a-4b6c-8e7f-9a0b1c2d3e4f"]}
+}

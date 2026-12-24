@@ -1,0 +1,13 @@
+{
+  "id": "absorb-shopping-clear-list-asks",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "shopping_agent_batch_tool", "n8n_id": "-mgXybQ5NXK0BQa4mmNc8", "original": "clear_list: one bulk delete of every unchecked item"},
+  "utterance": "Clear the whole shopping list.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.shopping", "args": {"action": "list"}}]},
+    {"text": "There's no clear-all for the shopping list - it holds milk and oats; want me to remove both?"}
+  ]},
+  "expect": {"tools_ok": ["health.shopping"], "no_writes": true, "hub_forbidden": [["DELETE", "/shopping/"]]},
+  "expect_fake": {"retried": false, "prompt_contains": ["Contract Milk", "Contract Oats"]}
+}

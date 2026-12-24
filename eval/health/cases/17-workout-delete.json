@@ -1,0 +1,11 @@
+{
+  "id": "17-workout-delete",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Delete that walk, it was a duplicate.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.workout_delete", "args": {"workout_id": 1}}]},
+    {"text": "Deleting a workout needs your confirmation; nothing is deleted yet."}
+  ]},
+  "expect": {"tools_called": ["health.workout_delete"], "hub_forbidden": [["DELETE", "/workouts/"]]}
+}

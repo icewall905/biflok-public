@@ -1,0 +1,6 @@
+{
+  "type": "remote.state",
+  "allowed": true,
+  "mode": "idle",
+  "active_app": "firefox"
+}

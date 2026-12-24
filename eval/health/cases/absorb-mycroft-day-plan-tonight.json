@@ -1,0 +1,12 @@
+{
+  "id": "absorb-mycroft-day-plan-tonight",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "mycroft-v2-nutrition", "n8n_id": "E8JAfPnXE4IphYwf", "original": "day_plan: what is planned vs eaten today; planned food is not intake"},
+  "utterance": "What am I having for dinner tonight?",
+  "person": {"blocks": {"dashboard_plan": [{"date": "2026-02-05", "meal": "dinner", "items": "Turkey stir fry", "kcal": 540}]}},
+  "fake": {"replies": [
+    {"text": "Tonight it's turkey stir fry - about 540 kcal, still to eat."}
+  ]},
+  "expect": {"no_writes": true, "prompt_contains": ["PLANNED, never eaten", "2026-02-05 dinner: Turkey stir fry [540 kcal"]}
+}

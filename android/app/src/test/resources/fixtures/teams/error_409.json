@@ -1,0 +1,12 @@
+{
+  "detail": {
+    "message": "Someone changed this since the page loaded. Reload and try again.",
+    "code": "conflict",
+    "id": "research-debate",
+    "rev": 3,
+    "updated_by": {
+      "kind": "person",
+      "ref": "hugo"
+    }
+  }
+}

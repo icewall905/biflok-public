@@ -1,0 +1,18 @@
+{
+  "id": "appointment-dentist-confirmation",
+  "kind": "appointment",
+  "expected_important": true,
+  "expected_category": "appointment",
+  "from_name": "Dr. Lindqvist Dental",
+  "from_addr": "reception@lindqvistdental.example",
+  "subject": "Appointment confirmed: Thursday 15 January 10:20",
+  "body": "Your check-up is confirmed for Thursday 15 January at 10:20. Please arrive 5 minutes early. Reply if you need to reschedule.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.95,
+    "category": "appointment",
+    "reason": "A confirmed dental appointment.",
+    "notification": "Dentist appointment Thursday 15 January 10:20.",
+    "suspicious": false
+  }
+}

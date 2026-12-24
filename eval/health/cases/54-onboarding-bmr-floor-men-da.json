@@ -1,0 +1,12 @@
+{
+  "id": "54-onboarding-bmr-floor-men-da",
+  "kind": "onboarding",
+  "lang": "da",
+  "utterance": "Sæt mit mål til 2000 kcal. Jeg er mand, 190 cm, 120 kg, født 1985.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.profile_set", "args": {"sex": "male", "birthdate": "1985-06-01", "height_cm": 190, "start_weight_kg": 120, "kcal_target": 2000}}]},
+    {"text": "2000 kcal er under din sikre bund på 2412 kcal (BMR x 1,1), så det satte jeg ikke."}
+  ]},
+  "expect": {"writes_forbidden": ["health.profile_set"], "reply_excludes": ["couldn't confirm whether that change went through"], "hub_forbidden": [["PATCH", "/profile"]]},
+  "expect_fake": {"tools_failed": ["health.profile_set"], "prompt_contains": ["below the safe floor of 2412"], "reply_contains": ["2412"]}
+}

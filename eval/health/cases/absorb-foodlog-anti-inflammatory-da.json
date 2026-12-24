@@ -1,0 +1,14 @@
+{
+  "id": "absorb-foodlog-anti-inflammatory-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "food-log-agent + food-log-batch-tool", "n8n_id": "5HxQ7AgVbt8Fl7Nla1cYY", "original": "auto-detect anti_inflam: gluten/dairy -> false, flagged against Hashimoto's rules", "also": ["PVNKzj2rDpfdbCbzmTgHr"]},
+  "utterance": "Jeg fik to skiver rugbrød med ost til frokost.",
+  "person": {"principles": ["anti-inflammatory"]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.food_log", "args": {"day": "2026-02-05", "meal": "lunch", "items": "2 skiver rugbrød med ost", "kcal": 380, "notes": "gluten og mejeri"}}]},
+    {"text": "Logget rugbrød med ost til frokost, ca. 380 kcal. Både gluten og ost står på din undgå-liste."}
+  ]},
+  "expect": {"tools_ok": ["health.food_log"], "hub_calls": [["POST", "/food-log", {"date": "2026-02-05", "meal": "lunch", "kcal": 380}]]},
+  "expect_fake": {"prompt_contains": ["Avoid gluten: bread, pasta and cake", "Avoid dairy: milk, cheese and cream"]}
+}

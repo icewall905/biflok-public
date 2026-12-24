@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-12-16T17:00:00Z",
+  "notify_enabled": true,
+  "channels": [
+    {
+      "kind": "matrix",
+      "target": "@hugo:matrix.example",
+      "priority": 10,
+      "quiet_hours": null,
+      "enabled": true,
+      "presence_entity": null,
+      "mode": "direct"
+    },
+    {
+      "kind": "ntfy",
+      "target": "biflok-test-topic",
+      "priority": 20,
+      "quiet_hours": null,
+      "enabled": false,
+      "presence_entity": null,
+      "mode": null
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "absorb-companion-log-daily-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "Health Companion Agent", "n8n_id": "DlKqf6BPFcbSLe6V", "original": "health_batch_tool log_daily {energy, sleep, mood}"},
+  "utterance": "Min energi er kun 3 ud af 10 i aften, og jeg sov dårligt i nat.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.lifehub_log", "args": {"action": "log_energy", "timepoint": "evening", "energy_level": 3, "sleep_quality": 3}}]},
+    {"text": "Noteret: energi 3/10 i aften og dårlig søvn. Tag den med ro i aften."}
+  ]},
+  "expect": {"tools_ok": ["health.lifehub_log"], "hub_calls": [["POST", "/lifehub/energy-events", {"timepoint": "evening", "energy_level": 3, "sleep_quality": 3}]]}
+}

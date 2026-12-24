@@ -1,0 +1,52 @@
+{
+  "report": {
+    "id": 42,
+    "person_key": "hugo",
+    "question": "Which heat pumps work best?",
+    "depth": "normal",
+    "status": "done",
+    "plan": {
+      "queries": ["best heat pumps"],
+      "sub_questions": ["Which work in winter?"]
+    },
+    "body": "## Findings\n\nHeat pumps work well in Danish winters [1].\n\n- Efficient\n- Quiet",
+    "summary": "Heat pumps work well with a good installer.",
+    "stats": {
+      "sources_found": 3,
+      "sources_used": 2,
+      "claims": 4,
+      "claims_dropped": 1,
+      "model_calls": 5,
+      "tool_calls": 6,
+      "seconds": 42.5,
+      "origin": "console"
+    },
+    "error": null,
+    "bee_id": null,
+    "run_id": null,
+    "team_run_id": null,
+    "created_at": "2026-12-16T12:00:00+00:00",
+    "finished_at": "2026-12-16T12:04:00+00:00"
+  },
+  "sources": [
+    {
+      "n": 2,
+      "url": "https://example.org/heat-pumps/two",
+      "title": "Second source",
+      "fetched_at": "2026-12-16T12:01:00+00:00",
+      "notes": [
+        {
+          "claim": "Works in winter",
+          "quote": "Tested at -10 C."
+        }
+      ]
+    },
+    {
+      "n": 1,
+      "url": "https://www.example.com/heat-pumps",
+      "title": null,
+      "fetched_at": null,
+      "notes": []
+    }
+  ]
+}

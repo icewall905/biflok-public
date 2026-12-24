@@ -1,0 +1,13 @@
+{
+  "id": "absorb-omni-food-log-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "Mila's Omni Everything Agent (health part)", "n8n_id": "dH_hyyHZEgkhH7Mv_ilT-", "original": "manage_food_log operation=log_food {date, meal, items, calories}"},
+  "utterance": "Jeg spiste en laksesalat til frokost, ca. 150 g laks og en stor håndfuld salat.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.food_resolve", "args": {"components": [{"name": "laks", "g": 150}, {"name": "salat", "g": 60}]}}]},
+    {"tools": [{"name": "health.food_log", "args": {"day": "2026-02-05", "meal": "lunch", "items": "Laksesalat", "kcal": 320, "protein_g": 31, "components": [{"name": "laks", "g": 150}, {"name": "salat", "g": 60}]}}]},
+    {"text": "Logget laksesalat til frokost - ca. 320 kcal og 31 g protein."}
+  ]},
+  "expect": {"tools_ok": ["health.food_resolve", "health.food_log"], "hub_calls": [["POST", "/foods/resolve"], ["POST", "/food-log", {"date": "2026-02-05", "meal": "lunch", "kcal": 320, "protein_g": 31}]]}
+}

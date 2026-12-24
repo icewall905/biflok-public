@@ -1,0 +1,27 @@
+{
+  "type": "hello",
+  "client": "biflok-desktop-bee",
+  "version": "0.1.0",
+  "protocol": 1,
+  "platform": "kde-wayland",
+  "screen": {
+    "width": 2560,
+    "height": 1080,
+    "frame_w": 1280,
+    "frame_h": 720,
+    "letterbox": {
+      "x": 0,
+      "y": 90,
+      "w": 1280,
+      "h": 540
+    }
+  },
+  "capabilities": [
+    "click",
+    "type",
+    "key",
+    "scroll",
+    "drag"
+  ],
+  "surprise": true
+}

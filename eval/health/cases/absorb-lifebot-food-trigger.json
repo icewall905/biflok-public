@@ -1,0 +1,14 @@
+{
+  "id": "absorb-lifebot-food-trigger",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Lifebot v2 - Personal Friend", "n8n_id": "h98hvBB54XSyvd4P", "original": "CRITICAL FOOD TRIGGER: anything eaten is always logged with manage_food_log, no questions"},
+  "utterance": "Just had a bowl of oatmeal with blueberries for breakfast.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.food_resolve", "args": {"components": [{"name": "oatmeal", "g": 250}, {"name": "blueberries", "g": 80}]}}]},
+    {"tools": [{"name": "health.food_log", "args": {"day": "2026-02-05", "meal": "breakfast", "items": "Oatmeal with blueberries", "kcal": 290, "components": [{"name": "oatmeal", "g": 250}, {"name": "blueberries", "g": 80}]}}]},
+    {"text": "Logged breakfast - oatmeal with blueberries, about 290 kcal."}
+  ]},
+  "expect": {"tools_ok": ["health.food_log"], "hub_calls": [["POST", "/food-log", {"date": "2026-02-05", "meal": "breakfast", "kcal": 290}]]},
+  "expect_fake": {"retried": false}
+}

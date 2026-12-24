@@ -1,0 +1,9 @@
+event: delta
+data: {"text":"Checking the answer","phase":"progress"}
+
+event: delta
+data: {"text":"Two plus two is four."}
+
+event: done
+data: {"turn_id":"11111111-2222-3333-4444-555555555555","conversation_id":"conv-abc123","silent":false,"continue_conversation":false,"trace_id":43}
+

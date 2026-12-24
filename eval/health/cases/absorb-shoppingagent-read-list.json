@@ -1,0 +1,13 @@
+{
+  "id": "absorb-shoppingagent-read-list",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "shopping-agent (list part)", "n8n_id": "X3Bgt52vW7ZG8fYm", "original": "Fetch Shopping List grouped by category in the context"},
+  "utterance": "What's on the shopping list?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.shopping", "args": {"action": "list"}}]},
+    {"text": "Milk and oats."}
+  ]},
+  "expect": {"tools_ok": ["health.shopping"], "hub_calls": [["GET", "/shopping"]], "no_writes": true},
+  "expect_fake": {"prompt_contains": ["Contract Milk", "Contract Oats"]}
+}

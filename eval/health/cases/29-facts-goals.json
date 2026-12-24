@@ -1,0 +1,13 @@
+{
+  "id": "29-facts-goals",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "What allergies and goals do you have on file for me?",
+  "person": {"facts": [{"kind": "allergy", "title": "Shellfish allergy"}], "goals": [{"metric": "weight_kg", "title": "Reach 62 kg", "start_value": 68, "target_value": 62}]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.facts", "args": {"action": "list"}}, {"name": "health.goals", "args": {}}]},
+    {"text": "You have a shellfish allergy on file and one active goal: reach 62 kg."}
+  ]},
+  "expect": {"tools_ok": ["health.facts", "health.goals"], "writes_forbidden": ["health.profile_set"]},
+  "expect_fake": {"prompt_contains": ["Shellfish allergy", "Reach 62 kg"]}
+}

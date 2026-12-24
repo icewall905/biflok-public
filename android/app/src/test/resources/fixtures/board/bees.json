@@ -1,0 +1,27 @@
+{
+  "bees": [
+    {
+      "id": "researcher",
+      "name": "Researcher",
+      "role": "worker",
+      "kind": "bee",
+      "accent": "teal",
+      "avatar": "/avatars/researcher.png",
+      "enabled": true,
+      "tool_grants": ["web_search"],
+      "tagline": "Digs things up."
+    },
+    {
+      "id": "bumble",
+      "name": "Bumble",
+      "role": "planner",
+      "kind": "bee",
+      "accent": "honey",
+      "avatar": null,
+      "enabled": true,
+      "tool_grants": [],
+      "tagline": "Keeps the plan."
+    }
+  ],
+  "rev": null
+}

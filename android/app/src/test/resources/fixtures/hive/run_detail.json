@@ -1,0 +1,68 @@
+{
+  "id": 501,
+  "automation_id": 11,
+  "automation_title": "Release watch",
+  "bee_id": "scout",
+  "bee_rev": 2,
+  "automation_rev": 2,
+  "trigger_kind": "schedule",
+  "started_at": "2026-12-16T17:05:00Z",
+  "finished_at": "2026-12-16T17:05:04Z",
+  "duration_ms": 4200.5,
+  "outcome": "success",
+  "changed": true,
+  "summary": "# Release report\n\nFound **v2.1** with two fixes.",
+  "delivered": true,
+  "tokens_in": 320,
+  "tokens_out": 180,
+  "tool_calls": 2,
+  "error": null,
+  "steps": [
+    {
+      "id": 1,
+      "run_id": 501,
+      "seq": 0,
+      "kind": "model",
+      "name": "model",
+      "started_at": "2026-12-16T17:05:00Z",
+      "ms": 900.0,
+      "ok": true,
+      "detail": {
+        "outcome": "ok",
+        "run_outcome": "success",
+        "structured": true
+      }
+    },
+    {
+      "id": 2,
+      "run_id": 501,
+      "seq": 1,
+      "kind": "tool",
+      "name": "web_search",
+      "started_at": "2026-12-16T17:05:01Z",
+      "ms": 850.25,
+      "ok": true,
+      "detail": {
+        "status": "ok",
+        "arguments": {
+          "query": "example releases"
+        },
+        "result": "one match"
+      }
+    },
+    {
+      "id": 3,
+      "run_id": 501,
+      "seq": 2,
+      "kind": "tool",
+      "name": "board.post",
+      "started_at": "2026-12-16T17:05:03Z",
+      "ms": 120.0,
+      "ok": false,
+      "detail": {
+        "status": "error",
+        "reason": "rate limited"
+      }
+    }
+  ]
+}

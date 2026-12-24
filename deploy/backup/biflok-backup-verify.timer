@@ -1,0 +1,9 @@
+[Unit]
+Description=Biflok restore test every month
+
+[Timer]
+OnCalendar=*-*-02 04:30
+Persistent=true
+
+[Install]
+WantedBy=timers.target

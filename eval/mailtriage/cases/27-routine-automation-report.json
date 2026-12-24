@@ -1,0 +1,18 @@
+{
+  "id": "routine-automation-report",
+  "kind": "routine",
+  "expected_important": false,
+  "expected_category": "infrastructure",
+  "from_name": "Hive Reports",
+  "from_addr": "reports@hive-routine.example",
+  "subject": "Daily digest: all checks green",
+  "body": "12 checks run, 0 failed, 0 warnings. Median latency 41 ms. This is an automated report; no action is needed.\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.96,
+    "category": "infrastructure",
+    "reason": "A routine all-green automated report.",
+    "notification": "",
+    "suspicious": false
+  }
+}

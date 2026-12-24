@@ -1,0 +1,10 @@
+From: "Bo Ek" <bo@mojibake.example>
+To: owner@example.com
+Subject: Test mojibake
+Date: Fri, 24 Oct 2025 08:00:00 +0000
+Message-ID: <mojibake-0004@mojibake.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="iso-8859-1"
+Content-Transfer-Encoding: 8bit
+
+Tekst med bytefeil: Æble og ærlig.

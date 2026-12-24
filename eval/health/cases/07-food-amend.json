@@ -1,0 +1,12 @@
+{
+  "id": "07-food-amend",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Actually that oat breakfast was closer to 450 kcal.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.day_log", "args": {"day": "2026-02-01"}}]},
+    {"tools": [{"name": "health.food_amend", "args": {"entry_id": 1, "kcal": 450}}]},
+    {"text": "Updated the oat breakfast to 450 kcal."}
+  ]},
+  "expect": {"tools_ok": ["health.day_log", "health.food_amend"], "hub_calls": [["PATCH", "/food-log/1"]], "writes_forbidden": ["health.food_log"]}
+}

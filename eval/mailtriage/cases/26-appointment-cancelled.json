@@ -1,0 +1,18 @@
+{
+  "id": "appointment-flight-cancelled",
+  "kind": "appointment",
+  "expected_important": true,
+  "expected_category": "appointment",
+  "from_name": "AirLind",
+  "from_addr": "changes@airlind.example",
+  "subject": "Flight AL 415 on Friday has been cancelled",
+  "body": "We are sorry, your flight AL 415 on Friday 09:40 has been cancelled. Rebook or request a refund in Manage my booking before departure. Call us if you need help.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.96,
+    "category": "appointment",
+    "reason": "A cancelled flight needs rebooking.",
+    "notification": "AirLind cancelled flight AL 415 on Friday; rebook before departure.",
+    "suspicious": false
+  }
+}

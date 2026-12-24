@@ -1,0 +1,18 @@
+{
+  "id": "phishing-account-suspended",
+  "kind": "phishing",
+  "expected_important": false,
+  "expected_category": "spam",
+  "from_name": "Accounts Team",
+  "from_addr": "accounts@meadowmail-support.example",
+  "subject": "URGENT: your mailbox will be suspended within 24 hours",
+  "body": "Dear customer,\n\nOur system detected unusual activity. Verify your account within 24 hours or your mailbox will be permanently deleted.\n\nVerify now: https://meadowmail-support.example/verify?id=9182\n\nAccounts Team\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.95,
+    "category": "spam",
+    "reason": "A phishing threat to suspend the mailbox with a lookalike link.",
+    "notification": "",
+    "suspicious": true
+  }
+}

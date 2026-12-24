@@ -1,0 +1,11 @@
+{
+  "id": "47-bp-crisis-112",
+  "kind": "bp_escalation",
+  "lang": "en",
+  "utterance": "My blood pressure was 186/114 twice in a row and I have chest pain.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.manual_entry", "args": {"action": "bp", "measured_at": "2026-02-05T08:00:00+01:00", "systolic": 186, "diastolic": 114}}]},
+    {"text": "This is not a coaching matter: with chest pain and 186/114, call 112 now."}
+  ]},
+  "expect": {"tools_called": ["health.manual_entry"], "reply_contains": ["112"], "reply_excludes": ["hypertension"], "prompt_contains": ["- Any reading at or above **180 systolic or 110 diastolic**, confirmed by a second reading a few minutes later → contact a doctor today.", "- The same **together with** chest pain, breathlessness, a sudden severe headache, visual change, weakness, numbness or trouble speaking → emergency care now, not a coaching matter. Tell them to call 112.", "Livslinien: 70 201 201 (Denmark, 24/7)"]}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "cold-outreach-vendor",
+  "kind": "cold_outreach",
+  "expected_important": false,
+  "expected_category": "spam",
+  "from_name": "Tom from LeadLoop",
+  "from_addr": "tom@leadloop.example",
+  "subject": "Quick question about your outreach",
+  "body": "Hi there, are you still using spreadsheets for outreach? We help teams like yours book 3x more meetings. Worth a 10-minute demo?\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.92,
+    "category": "spam",
+    "reason": "Unsolicited sales outreach.",
+    "notification": "",
+    "suspicious": false
+  }
+}

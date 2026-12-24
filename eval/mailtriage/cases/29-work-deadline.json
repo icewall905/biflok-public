@@ -1,0 +1,18 @@
+{
+  "id": "work-real-deadline",
+  "kind": "personal",
+  "expected_important": true,
+  "expected_category": "work",
+  "from_name": "Priya Nair",
+  "from_addr": "priya@studio.example",
+  "subject": "Contract draft needed by 17:00 today",
+  "body": "Morning, legal needs the signed contract before 17:00 today or the client slips to next month. Can you send your section within an hour?\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.94,
+    "category": "work",
+    "reason": "A contract needed by 17:00 today.",
+    "notification": "Priya needs your contract section within an hour.",
+    "suspicious": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "delivery-delayed-action",
+  "kind": "delivery",
+  "expected_important": true,
+  "expected_category": "delivery",
+  "from_name": "BigBox",
+  "from_addr": "orders@bigbox.example",
+  "subject": "Your order is delayed: choose how to proceed",
+  "body": "One item in your order is out of stock. Reply by Friday to choose a replacement or a refund, otherwise the order ships without it.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.9,
+    "category": "delivery",
+    "reason": "An order needs a choice before Friday.",
+    "notification": "BigBox order delayed; reply by Friday with a replacement or refund.",
+    "suspicious": false
+  }
+}

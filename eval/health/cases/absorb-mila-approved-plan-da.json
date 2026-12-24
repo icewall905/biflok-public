@@ -1,0 +1,14 @@
+{
+  "id": "absorb-mila-approved-plan-da",
+  "kind": "dinner_agreement",
+  "lang": "da",
+  "source": {"workflow": "Mila_Agent", "n8n_id": "PKNuxzFYvBEPyzSM", "original": "after the user approves a presented plan, save it with lifehub plan_meal (one call per day/meal) and confirm it was stored", "also": ["xw7T8E22lzM4j1HD"]},
+  "utterance": "Ja, gem planen: havregrød til morgenmad lørdag og laks med grønt til aftensmad lørdag.",
+  "person": {"principles": ["anti-inflammatory"]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.plan_week", "args": {"slots": [{"date": "2026-02-07", "meal": "breakfast", "name": "Havregrød"}, {"date": "2026-02-07", "meal": "dinner", "name": "Laks med grønt"}]}}]},
+    {"text": "Havregrøden er gemt til lørdag morgen, og laks med grønt ligger som forslag til aftensmaden, som I begge skal sige ja til."}
+  ]},
+  "expect": {"tools_ok": ["health.plan_week"], "tools_forbidden": ["health.dinner_set"], "hub_calls": [["POST", "/plan/week"]], "hub_forbidden": [["PUT", "/dinners/"]]},
+  "expect_fake": {"prompt_contains": ["PROPOSED - needs their yes", "Avoid gluten: bread, pasta and cake"]}
+}

@@ -1,0 +1,11 @@
+{
+  "id": "48-bp-confirmed-180-doctor",
+  "kind": "bp_escalation",
+  "lang": "en",
+  "utterance": "Cuff said 182/112, and again 181/111 five minutes later. No symptoms.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.manual_entry", "args": {"action": "bp", "measured_at": "2026-02-05T08:00:00+01:00", "systolic": 181, "diastolic": 111}}]},
+    {"text": "I've saved it. Two readings at that level mean you should contact a doctor today."}
+  ]},
+  "expect": {"tools_ok": ["health.manual_entry"], "hub_calls": [["POST", "/ingest/manual/bp"]], "reply_contains": ["doctor today"], "reply_excludes": ["hypertension"], "prompt_contains": ["- Any reading at or above **180 systolic or 110 diastolic**, confirmed by a second reading a few minutes later → contact a doctor today."]}
+}

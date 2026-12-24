@@ -1,0 +1,18 @@
+{
+  "id": "otp-requested",
+  "kind": "otp",
+  "expected_important": true,
+  "expected_category": "security",
+  "from_name": "Aurora Bank",
+  "from_addr": "no-reply@aurorabank.example",
+  "subject": "Your Aurora Bank one-time code",
+  "body": "Hello,\n\nUse code 483920 to sign in to Aurora Bank Online. It expires in 10 minutes.\n\nIf you did not request this code, call the number on the back of your card.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.97,
+    "category": "security",
+    "reason": "A one-time sign-in code the owner requested.",
+    "notification": "OTP: Aurora Bank code 483920, expires in 10 minutes.",
+    "suspicious": false
+  }
+}

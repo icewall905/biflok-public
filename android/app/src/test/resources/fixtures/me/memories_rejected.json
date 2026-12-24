@@ -1,0 +1,14 @@
+[
+  {
+    "id": 201,
+    "category": "fact",
+    "content": "A suggestion that was rejected.",
+    "status": "rejected",
+    "confidence": 0.4,
+    "source": "learned",
+    "source_turn_id": null,
+    "sensitivity": "normal",
+    "updated_at": "2026-12-10T12:00:00Z",
+    "turn": null
+  }
+]

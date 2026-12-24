@@ -1,0 +1,18 @@
+{
+  "id": "promo-brand-drip",
+  "kind": "promo",
+  "expected_important": false,
+  "expected_category": "marketing",
+  "from_name": "Notely",
+  "from_addr": "team@notely.example",
+  "subject": "You're 3 steps into Notely",
+  "body": "You've created your first note. Next, try templates, then invite a teammate. Here is a quick guide.\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.93,
+    "category": "marketing",
+    "reason": "An onboarding drip campaign.",
+    "notification": "",
+    "suspicious": false
+  }
+}

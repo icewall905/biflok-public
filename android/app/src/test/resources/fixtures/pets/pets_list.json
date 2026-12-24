@@ -1,0 +1,26 @@
+{
+  "pets": [
+    {
+      "id": "pip",
+      "name": "Pip",
+      "species": "bumblebee",
+      "avatar": "/avatars/pip.png",
+      "mood": "curious",
+      "enabled": true,
+      "last_activity": {
+        "kind": "noticed",
+        "text": "Noticed a flower by the shed.",
+        "at": "2026-12-16T17:05:03Z"
+      }
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "species": "honeybee",
+      "avatar": null,
+      "mood": "content",
+      "enabled": false,
+      "last_activity": null
+    }
+  ]
+}

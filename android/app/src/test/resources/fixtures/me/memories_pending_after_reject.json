@@ -1,0 +1,14 @@
+[
+  {
+    "id": 301,
+    "category": "fact",
+    "content": "Might be training for a marathon.",
+    "status": "pending",
+    "confidence": 0.6,
+    "source": "learned",
+    "source_turn_id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+    "sensitivity": "private",
+    "updated_at": "2026-12-16T09:05:00Z",
+    "turn": 13
+  }
+]

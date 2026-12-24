@@ -1,0 +1,6 @@
+{
+  "detail": {
+    "message": "Research question must be 1 to 1000 characters",
+    "code": "invalid"
+  }
+}

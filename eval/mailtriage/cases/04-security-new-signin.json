@@ -1,0 +1,18 @@
+{
+  "id": "security-new-signin",
+  "kind": "security_alert",
+  "expected_important": true,
+  "expected_category": "security",
+  "from_name": "Meadow Mail",
+  "from_addr": "no-reply@meadowmail.example",
+  "subject": "New sign-in to your account",
+  "body": "A new sign-in was detected.\n\nDevice: Chrome on Linux\nLocation: anonymous proxy\nTime: today 06:42 UTC\n\nIf this was not you, open Settings > Security and revoke the session.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.94,
+    "category": "security",
+    "reason": "A new sign-in from an anonymous proxy.",
+    "notification": "New Meadow Mail sign-in from a proxy; revoke it if it was not you.",
+    "suspicious": true
+  }
+}

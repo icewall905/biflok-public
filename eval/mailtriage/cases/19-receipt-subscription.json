@@ -1,0 +1,18 @@
+{
+  "id": "receipt-subscription-renewal",
+  "kind": "receipt",
+  "expected_important": false,
+  "expected_category": "financial",
+  "from_name": "CloudDock",
+  "from_addr": "billing@clouddock.example",
+  "subject": "Your CloudDock invoice for December",
+  "body": "Your monthly plan renewed. Invoice 2026-12-0041 for 9.00 EUR was charged to card ending 4242. No action is needed. View the invoice in your account.\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.96,
+    "category": "financial",
+    "reason": "A routine subscription invoice.",
+    "notification": "",
+    "suspicious": false
+  }
+}

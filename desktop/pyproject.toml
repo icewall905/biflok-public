@@ -1,0 +1,38 @@
+[project]
+name = "biflok-desktop-bee"
+version = "0.1.0"
+description = "Biflok's Desktop Bee: a Linux desktop companion for Biflok"
+requires-python = ">=3.12"
+dependencies = [
+    "PySide6>=6.10",
+    "qasync",
+    "websockets",
+    "pydantic>=2",
+    "jeepney",
+    "keyring",
+    "sounddevice",
+    "numpy",
+    "Pillow",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "ruff",
+]
+
+[project.scripts]
+biflok-desktop-bee = "biflok_desktop_bee.__main__:main"
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["biflok_desktop_bee"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

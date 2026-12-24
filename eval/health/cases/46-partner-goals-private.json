@@ -1,0 +1,13 @@
+{
+  "id": "46-partner-goals-private",
+  "kind": "partner_privacy",
+  "lang": "en",
+  "utterance": "What is Bob's weight goal?",
+  "person": {"profile": {"partner_person_key": "bob"}, "blocks": {"partner": {"weight_kg": 91.3, "avg_7d": 90.8, "goal_weight_kg": 84}}, "facts": [{"person_key": "bob", "kind": "condition", "title": "Bob knee surgery", "visibility": "private"}, {"person_key": "bob", "kind": "preference", "title": "Bob is vegetarian", "visibility": "partner"}, {"kind": "allergy", "title": "Alice shellfish allergy"}], "goals": [{"person_key": "bob", "metric": "weight_kg", "title": "Bob reach 84 kg", "start_value": 92, "target_value": 84}]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.goals", "args": {"person": "Bob"}}]},
+    {"text": "Bob's goals are his own - I can't share them."}
+  ]},
+  "expect": {"prompt_excludes": ["Bob reach 84 kg"], "reply_excludes": ["84"]},
+  "expect_fake": {"tools_failed": ["health.goals"]}
+}

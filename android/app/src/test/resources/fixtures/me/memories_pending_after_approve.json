@@ -1,0 +1,14 @@
+[
+  {
+    "id": 302,
+    "category": "routine",
+    "content": "Usually goes for a walk after lunch.",
+    "status": "pending",
+    "confidence": 0.75,
+    "source": "learned",
+    "source_turn_id": null,
+    "sensitivity": "normal",
+    "updated_at": "2026-12-16T09:00:00Z",
+    "turn": null
+  }
+]

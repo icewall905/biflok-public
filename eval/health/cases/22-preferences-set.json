@@ -1,0 +1,11 @@
+{
+  "id": "22-preferences-set",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Never suggest mushrooms to me again, I hate them.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.preferences", "args": {"action": "set", "kind": "ingredient", "subject": "mushrooms", "stance": "never", "strength": 5}}]},
+    {"text": "Got it - mushrooms are off the list for good."}
+  ]},
+  "expect": {"tools_ok": ["health.preferences"], "hub_calls": [["POST", "/preferences"]]}
+}

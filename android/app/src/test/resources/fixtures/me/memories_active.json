@@ -1,0 +1,26 @@
+[
+  {
+    "id": 101,
+    "category": "preference",
+    "content": "Prefers tea over coffee in the afternoon.",
+    "status": "active",
+    "confidence": 0.9,
+    "source": "learned",
+    "source_turn_id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+    "sensitivity": "private",
+    "updated_at": "2026-12-16T07:30:00Z",
+    "turn": 12
+  },
+  {
+    "id": 102,
+    "category": "fact",
+    "content": "Works from home on Thursdays.",
+    "status": "active",
+    "confidence": 1,
+    "source": "explicit",
+    "source_turn_id": null,
+    "sensitivity": "normal",
+    "updated_at": "2026-12-15T18:00:00Z",
+    "turn": null
+  }
+]

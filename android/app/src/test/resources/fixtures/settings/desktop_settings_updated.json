@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "remote_enabled": false,
+  "max_steps": 30,
+  "observe_min_seconds": 20,
+  "confirm_tools": ["desktop.type_submit"],
+  "allowed_server_tools": [],
+  "retain_turn_text": false,
+  "updated_at": "2026-12-16T17:05:00Z",
+  "updated_by": "hugo"
+}

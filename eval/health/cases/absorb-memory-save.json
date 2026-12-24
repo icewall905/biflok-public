@@ -1,0 +1,12 @@
+{
+  "id": "absorb-memory-save",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "memory-tool + save-to-lifeagentmemory", "n8n_id": "sVBOVedcK1Wlt8kN", "original": "memory-tool save (ha_memories) / save-to-lifeagentmemory {question, answer}", "also": ["V6y3DIlncRZKi4iX"]},
+  "utterance": "Remember that I'm on night shifts for the rest of the month.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.memory", "args": {"action": "save", "key": "night-shifts", "value": "On night shifts for the rest of February 2026", "category": "routine", "importance": 7}}]},
+    {"text": "Noted - night shifts for the rest of the month."}
+  ]},
+  "expect": {"tools_ok": ["health.memory"], "hub_calls": [["POST", "/memories"]]}
+}

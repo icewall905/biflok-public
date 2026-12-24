@@ -1,0 +1,7 @@
+{
+  "type": "confirm.request",
+  "id": "6c1d0a3e-8b57-4b8e-9f24-71b2c9d8e010",
+  "re": "6c1d0a3e-8b57-4b8e-9f24-71b2c9d8e013",
+  "text": "Type \"hello\" and press Enter in Thunderbird?",
+  "reason": "irreversible"
+}

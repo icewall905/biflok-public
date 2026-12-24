@@ -1,0 +1,13 @@
+[
+  {"id": "en-quick-research", "language": "en", "utterance": "Do quick research on heat pumps", "expected": {"report": true, "depth": "quick", "expert": "research", "tool": "research.start"}},
+  {"id": "en-normal-research", "language": "en", "utterance": "Research heat pump efficiency", "expected": {"report": true, "depth": "normal", "expert": "research", "tool": "research.start"}},
+  {"id": "en-deep-dive", "language": "en", "utterance": "Do a deep dive into heat pump efficiency", "expected": {"report": true, "depth": "deep", "expert": "research", "tool": "research.start"}},
+  {"id": "en-find-out-properly", "language": "en", "utterance": "Find out properly about heat pump efficiency", "expected": {"report": true, "depth": "normal", "expert": "research", "tool": "research.start"}},
+  {"id": "da-quick-research", "language": "da", "utterance": "Hurtigt research om varmepumper", "expected": {"report": true, "depth": "quick", "expert": "research", "tool": "research.start"}},
+  {"id": "da-normal-research", "language": "da", "utterance": "Research varmepumper", "expected": {"report": true, "depth": "normal", "expert": "research", "tool": "research.start"}},
+  {"id": "da-deep-report", "language": "da", "utterance": "Lav en rapport om varmepumper", "expected": {"report": true, "depth": "deep", "expert": "research", "tool": "research.start"}},
+  {"id": "da-investigate-thoroughly", "language": "da", "utterance": "Undersøg grundigt om varmepumper", "expected": {"report": true, "depth": "deep", "expert": "research", "tool": "research.start"}},
+  {"id": "en-negative-weather", "language": "en", "utterance": "What's the weather?", "expected": {"report": false}},
+  {"id": "en-negative-mail", "language": "en", "utterance": "Search my mail", "expected": {"report": false}},
+  {"id": "da-negative-weather", "language": "da", "utterance": "Hvordan bliver vejret i morgen?", "expected": {"report": false}}
+]

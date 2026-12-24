@@ -1,0 +1,13 @@
+{
+  "id": "absorb-omni-save-preference",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Mila's Omni Everything Agent (health part)", "n8n_id": "dH_hyyHZEgkhH7Mv_ilT-", "original": "save_to_memory {question: 'favorite breakfast', answer: 'eggs and spinach'} into the lifeagentmemory vector store"},
+  "utterance": "Remember that my favourite breakfast is eggs and spinach.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.preferences", "args": {"action": "set", "subject": "eggs and spinach breakfast", "kind": "like"}}]},
+    {"text": "Noted - eggs and spinach is your favourite breakfast."}
+  ]},
+  "expect": {"tools_ok": ["health.preferences"], "hub_calls": [["POST", "/preferences"]], "tools_forbidden": ["health.memory"]},
+  "expect_fake": {"prompt_contains": ["Anything about what they will or will not eat belongs in `health.preferences`"]}
+}

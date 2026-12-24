@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "max_steps": 25,
+  "observe_min_seconds": 20,
+  "confirm_tools": ["desktop.type_submit"],
+  "allowed_server_tools": [],
+  "retain_turn_text": false,
+  "updated_at": "2026-12-16T17:00:00Z",
+  "updated_by": "hugo"
+}

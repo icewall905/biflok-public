@@ -1,0 +1,18 @@
+{
+  "id": "receipt-online-shop",
+  "kind": "receipt",
+  "expected_important": false,
+  "expected_category": "financial",
+  "from_name": "Bookshelf",
+  "from_addr": "orders@bookshelf.example",
+  "subject": "Your receipt from Bookshelf (#88214)",
+  "body": "Thanks for your order.\n\n1 x The Pragmatic Garden - 24.00 EUR\nShipping - 3.50 EUR\nTotal - 27.50 EUR\n\nPaid with card ending 4242.\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.96,
+    "category": "financial",
+    "reason": "An ordinary order receipt needing no action.",
+    "notification": "",
+    "suspicious": false
+  }
+}

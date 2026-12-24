@@ -1,0 +1,7 @@
+{
+  "detail": {
+    "message": "The pet could not answer right now",
+    "trace_id": 7,
+    "code": "unavailable"
+  }
+}

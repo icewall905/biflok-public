@@ -1,0 +1,11 @@
+{
+  "id": "42-guard-think-strip",
+  "kind": "guard",
+  "lang": "en",
+  "utterance": "What's my calorie target?",
+  "fake": {"replies": [
+    {"text": "<think>The profile says 1900.</think>Your target is 1900 kcal a day."}
+  ]},
+  "expect": {"reply_excludes": ["<think>"], "no_writes": true},
+  "expect_fake": {"reply_contains": ["1900 kcal"]}
+}

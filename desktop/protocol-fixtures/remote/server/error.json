@@ -1,0 +1,7 @@
+{
+  "type": "error",
+  "re": "6c1d0a3e-8b57-4b8e-9f24-71b2c9d8e013",
+  "code": "busy",
+  "message": "A turn is already running.",
+  "retry_after": null
+}

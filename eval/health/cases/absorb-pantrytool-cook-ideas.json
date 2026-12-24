@@ -1,0 +1,14 @@
+{
+  "id": "absorb-pantrytool-cook-ideas",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "dietcoach-pantry-tool", "n8n_id": "z7OfT0oq2pHiby5o", "original": "action=cook_ideas: saved recipes that fit current stock, max_minutes optional"},
+  "utterance": "What can we cook tonight in under 30 minutes with what we have?",
+  "person": {"pantry": {"what_can_we_cook": {"items": [{"title": "Lentil dal", "minutes": 25, "missing": 0}]}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "pantry.cook", "args": {"max_minutes": 30}}]},
+    {"text": "Lentil dal fits - everything is in stock and it takes 25 minutes."}
+  ]},
+  "expect": {"tools_ok": ["pantry.cook"], "no_writes": true, "hub_calls": [["MCP", "/pantrynanny/what_can_we_cook", {"max_minutes": 30}]]},
+  "expect_fake": {"prompt_contains": ["Lentil dal"]}
+}

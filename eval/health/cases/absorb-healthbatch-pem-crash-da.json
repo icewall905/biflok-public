@@ -1,0 +1,12 @@
+{
+  "id": "absorb-healthbatch-pem-crash-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "health-agent-batch-tool + health-log-batch-tool-v2", "n8n_id": "vLrQblqXtg6eeJmC_OELU", "original": "log_event / energy_insert {timepoint, crash_severity, trigger_description} (health_energy_events)", "also": ["HQ6v4njOymDCRCGl"]},
+  "utterance": "Jeg fik et crash i eftermiddags efter en lang gåtur, alvorlighed 7.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.lifehub_log", "args": {"action": "log_energy", "timepoint": "crash_detail", "had_crash": true, "crash_severity": 7, "trigger_description": "lang gåtur"}}]},
+    {"text": "Crashet er logget med alvorlighed 7 og gåturen som udløser."}
+  ]},
+  "expect": {"tools_ok": ["health.lifehub_log"], "hub_calls": [["POST", "/lifehub/energy-events", {"timepoint": "crash_detail", "had_crash": true, "crash_severity": 7, "trigger_description": "lang gåtur"}]]}
+}

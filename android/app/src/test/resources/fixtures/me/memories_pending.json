@@ -1,0 +1,26 @@
+[
+  {
+    "id": 301,
+    "category": "fact",
+    "content": "Might be training for a marathon.",
+    "status": "pending",
+    "confidence": 0.6,
+    "source": "learned",
+    "source_turn_id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+    "sensitivity": "private",
+    "updated_at": "2026-12-16T08:15:00Z",
+    "turn": 13
+  },
+  {
+    "id": 302,
+    "category": "routine",
+    "content": "Usually goes for a walk after lunch.",
+    "status": "pending",
+    "confidence": 0.75,
+    "source": "learned",
+    "source_turn_id": null,
+    "sensitivity": "normal",
+    "updated_at": "2026-12-16T06:00:00Z",
+    "turn": null
+  }
+]

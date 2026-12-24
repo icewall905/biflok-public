@@ -1,0 +1,11 @@
+{
+  "key": "hugo",
+  "display_name": "Hugo Test",
+  "kind": "adult",
+  "birthday": "1988-04-12",
+  "language": "en",
+  "timezone": "Europe/Copenhagen",
+  "gender": "male",
+  "enabled": true,
+  "updated_at": "2026-12-16T17:05:00Z"
+}

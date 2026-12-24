@@ -1,0 +1,9 @@
+[
+  { "name": "INBOX", "display": "Inbox", "special": "inbox" },
+  { "name": "Sent", "display": "Sent", "special": "sent" },
+  { "name": "Drafts", "display": "Drafts", "special": "drafts" },
+  { "name": "Trash", "display": "Trash", "special": "trash" },
+  { "name": "Junk", "display": "Junk", "special": "junk" },
+  { "name": "Archive", "display": "Archive", "special": "archive" },
+  { "name": "Receipts", "display": "Receipts", "special": null }
+]

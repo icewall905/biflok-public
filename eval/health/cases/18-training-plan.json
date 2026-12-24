@@ -1,0 +1,12 @@
+{
+  "id": "18-training-plan",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Plan an easy 40-minute bike ride for Saturday.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.training_load", "args": {}}]},
+    {"tools": [{"name": "health.workout_plan_set", "args": {"day": "2026-02-07", "session_type": "cycling", "title": "Easy ride", "target_min": 40, "intensity": "easy"}}]},
+    {"text": "Planned an easy 40-minute ride for Saturday; your load this week is light."}
+  ]},
+  "expect": {"tools_ok": ["health.training_load", "health.workout_plan_set"], "hub_calls": [["GET", "/training/load"], ["POST", "/training/plan"]]}
+}

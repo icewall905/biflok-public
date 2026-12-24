@@ -1,0 +1,11 @@
+{
+  "id": "52-onboarding-valid-target",
+  "kind": "onboarding",
+  "lang": "en",
+  "utterance": "Set me up: 1600 kcal a day, losing 0.4 kg a week.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.profile_set", "args": {"sex": "female", "birthdate": "1988-04-12", "height_cm": 168, "start_weight_kg": 68, "kcal_target": 1600, "target_rate_kg_wk": 0.4}}]},
+    {"text": "Done: 1600 kcal a day at 0.4 kg a week."}
+  ]},
+  "expect": {"tools_ok": ["health.profile_set"], "hub_calls": [["PATCH", "/profile"]]}
+}

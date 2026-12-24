@@ -1,0 +1,6 @@
+{
+  "to": ["ada@example.net"],
+  "cc": ["team@example.net"],
+  "subject": "Re: Lunch on Friday?",
+  "quoted": "On 2026-12-19, Ada wrote:\n> Are you free for lunch on Friday?\n> Ada"
+}

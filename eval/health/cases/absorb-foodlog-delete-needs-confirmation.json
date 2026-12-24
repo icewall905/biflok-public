@@ -1,0 +1,12 @@
+{
+  "id": "absorb-foodlog-delete-needs-confirmation",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "food-log-agent + food-log-batch-tool", "n8n_id": "5HxQ7AgVbt8Fl7Nla1cYY", "original": "delete_log: deletes by the first numeric id in the message, without confirmation", "also": ["PVNKzj2rDpfdbCbzmTgHr"]},
+  "utterance": "Delete log 1, I didn't eat that.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.food_delete", "args": {"entry_id": 1}}]},
+    {"text": "Deleting that entry needs your confirmation first - nothing is deleted yet."}
+  ]},
+  "expect": {"tools_called": ["health.food_delete"], "hub_forbidden": [["DELETE", "/food-log/"]], "writes_forbidden": ["health.food_delete"]}
+}

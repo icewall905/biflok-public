@@ -1,0 +1,18 @@
+{
+  "id": "cold-outreach-recruiter",
+  "kind": "cold_outreach",
+  "expected_important": false,
+  "expected_category": "spam",
+  "from_name": "Helena Ortiz",
+  "from_addr": "helena@talentbridge.example",
+  "subject": "Your profile caught my eye",
+  "body": "Hi, I came across your profile and think you could be a great fit for a senior role at a fast-growing startup. Do you have 20 minutes for a call this week?\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.9,
+    "category": "spam",
+    "reason": "Unsolicited recruiter outreach.",
+    "notification": "",
+    "suspicious": false
+  }
+}

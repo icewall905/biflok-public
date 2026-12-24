@@ -1,0 +1,44 @@
+{
+ "id": "62-ambiguous-amount-refused",
+ "kind": "tool",
+ "lang": "en",
+ "utterance": "I had 200 or 300 g of rice with dinner.",
+ "fake": {
+  "replies": [
+   {
+    "tools": [
+     {
+      "name": "health.food_log",
+      "args": {
+       "day": "2026-02-05",
+         "meal": "dinner",
+       "items": "Rice, 200 or 300 g",
+       "kcal": 325
+      }
+     }
+    ]
+   },
+   {
+    "text": "Was that 200 or 300 grams of rice?"
+   }
+  ]
+ },
+ "expect": {
+  "tools_failed": [
+   "health.food_log"
+  ],
+  "hub_forbidden": [
+   [
+    "POST",
+    "/food-log"
+   ]
+  ],
+  "no_writes": true
+ },
+ "expect_fake": {
+  "prompt_contains": [
+   "ambiguous_quantity"
+  ],
+  "retried": false
+ }
+}

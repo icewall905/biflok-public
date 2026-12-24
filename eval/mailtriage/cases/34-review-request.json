@@ -1,0 +1,18 @@
+{
+  "id": "review-request-after-order",
+  "kind": "routine",
+  "expected_important": false,
+  "expected_category": "marketing",
+  "from_name": "Bookshelf",
+  "from_addr": "feedback@bookshelf.example",
+  "subject": "How did we do?",
+  "body": "Your order was delivered last week. Would you take a minute to rate it? Your feedback helps other readers.\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.94,
+    "category": "marketing",
+    "reason": "A routine review request.",
+    "notification": "",
+    "suspicious": false
+  }
+}

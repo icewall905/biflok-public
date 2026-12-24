@@ -1,0 +1,90 @@
+{
+  "automations": [
+    {
+      "id": 11,
+      "slug": "release-watch",
+      "person_key": "hugo",
+      "title": "Release watch",
+      "kind": "watch",
+      "bee_id": "scout",
+      "instruction": "Check releases and report changes.",
+      "tools": ["web_search"],
+      "trigger": {
+        "type": "schedule",
+        "rrule": "FREQ=DAILY;BYHOUR=9;BYMINUTE=0",
+        "timezone": "Europe/Copenhagen"
+      },
+      "condition": "change",
+      "match_hint": null,
+      "delivery": {
+        "mode": "notify",
+        "quiet_hours": true
+      },
+      "budget": {
+        "max_seconds": 120,
+        "max_tool_calls": 4
+      },
+      "status": "active",
+      "last_run_at": "2026-12-16T17:05:00Z",
+      "last_result": "Found v2.1.",
+      "consecutive_failures": 0,
+      "rev": 2,
+      "updated_at": "2026-12-16T16:30:00Z",
+      "next_run_at": "2026-12-17T08:00:00Z",
+      "last_outcome": "success",
+      "runs": 4
+    },
+    {
+      "id": 12,
+      "slug": "manual-check",
+      "person_key": "hugo",
+      "title": "Manual check",
+      "kind": "custom",
+      "bee_id": "scout",
+      "instruction": "Check on demand.",
+      "tools": [],
+      "trigger": {
+        "type": "manual"
+      },
+      "condition": "always",
+      "delivery": {
+        "mode": "silent",
+        "quiet_hours": true
+      },
+      "status": "paused",
+      "rev": 1,
+      "updated_at": "2026-12-15T10:00:00Z"
+    },
+    {
+      "id": 13,
+      "slug": "morning-digest",
+      "person_key": "alex",
+      "title": "Morning digest",
+      "kind": "digest",
+      "bee_id": "archivist",
+      "instruction": "Summarise overnight changes.",
+      "tools": ["hive_automation_list"],
+      "trigger": {
+        "type": "schedule",
+        "rrule": "FREQ=WEEKLY;BYDAY=MO,TH;BYHOUR=7;BYMINUTE=30",
+        "timezone": "Europe/Copenhagen"
+      },
+      "condition": "match",
+      "match_hint": "Something changed",
+      "delivery": {
+        "mode": "inbox",
+        "channels": ["inbox"]
+      },
+      "status": "needs_you",
+      "last_run_at": "2026-12-16T07:30:00Z",
+      "last_result": "Could not reach the source.",
+      "consecutive_failures": 2,
+      "rev": 5,
+      "updated_at": "2026-12-16T07:31:00Z",
+      "next_run_at": "2026-12-17T06:30:00Z",
+      "last_outcome": "failed",
+      "runs": 9
+    }
+  ],
+  "rev": null
+}

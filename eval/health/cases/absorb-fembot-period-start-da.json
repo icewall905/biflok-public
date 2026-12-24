@@ -1,0 +1,14 @@
+{
+  "id": "absorb-fembot-period-start-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "The Fembot Agent", "n8n_id": "5Alm_GNw_BsHufBAjsRtc", "original": "Fembot read period logs to compute the cycle; the user logged the period itself"},
+  "utterance": "Min menstruation startede i dag, og jeg har kramper.",
+  "person": {"blocks": {"cycle": {"cycle_day": 18, "phase": "Luteal", "last_period_start": "2026-01-18", "avg_cycle_length": 28, "next_period_predicted": "2026-02-15", "recent_logs": []}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.cycle", "args": {"action": "log", "day": "2026-02-05", "flow_intensity": "Medium", "symptoms": ["cramps"]}}]},
+    {"text": "Logget: menstruation startet i dag, middel blødning, med kramper."}
+  ]},
+  "expect": {"tools_ok": ["health.cycle"], "hub_calls": [["POST", "/cycle/log", {"date": "2026-02-05", "flow_intensity": "Medium", "symptoms": ["cramps"]}]]},
+  "expect_fake": {"prompt_contains": ["\"got my period\" / \"period started\" -> Medium", "logged id 2"]}
+}

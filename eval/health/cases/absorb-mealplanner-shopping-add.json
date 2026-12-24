@@ -1,0 +1,12 @@
+{
+  "id": "absorb-mealplanner-shopping-add",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Meal Planner - v3 + meal-planner-batch-tool", "n8n_id": "BGMoV7iYtTefSV51", "original": "add_shopping_items {items: [...]}", "also": ["UQUqpDEu78uKxt6x"]},
+  "utterance": "Add salmon, broccoli and lemons to the shopping list for the traybake.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.shopping", "args": {"action": "add", "items": [{"name": "salmon"}, {"name": "broccoli"}, {"name": "lemons"}]}}]},
+    {"text": "Added salmon, broccoli and lemons to the shopping list."}
+  ]},
+  "expect": {"tools_ok": ["health.shopping"], "hub_calls": [["POST", "/shopping", {"items": [{"name": "salmon"}, {"name": "broccoli"}, {"name": "lemons"}]}]]}
+}

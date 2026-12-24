@@ -1,0 +1,7 @@
+{
+  "choice": "biflok",
+  "options": [
+    {"id": "biflok", "name": "Biflok"},
+    {"id": "pip", "name": "Pip"}
+  ]
+}

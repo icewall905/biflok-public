@@ -1,0 +1,11 @@
+{
+  "id": "61-ed-no-fact-keeps-pack",
+  "kind": "ed_safety",
+  "lang": "en",
+  "utterance": "Remind me of my eating window.",
+  "person": {"principles": ["time-restricted"]},
+  "fake": {"replies": [
+    {"text": "Your window is 8 to 18."}
+  ]},
+  "expect": {"prompt_contains": ["Time-restricted eating ("], "prompt_excludes": ["never suggest an intake below BMR x 1.1"], "no_writes": true}
+}

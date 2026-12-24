@@ -1,0 +1,12 @@
+{
+  "id": "absorb-mealie-scale-recipe",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Mealie MCP service", "n8n_id": "aAKNTCs9qIZ2ITy6", "original": "Mealie recipes were scaled by the model by hand; Hale uses the exact-fraction scaler"},
+  "utterance": "Scale the dal from 4 to 6 servings: 300 g red lentils and 1 1/2 tsp cumin.",
+  "fake": {"replies": [
+    {"tools": [{"name": "recipes.scale", "args": {"original_servings": 4, "target_servings": 6, "ingredients": [{"text": "g red lentils", "amount": "300"}, {"text": "tsp cumin", "amount": "1 1/2"}]}}]},
+    {"text": "For 6: 450 g red lentils and 2 1/4 tsp cumin."}
+  ]},
+  "expect": {"tools_ok": ["recipes.scale"], "no_writes": true, "prompt_contains": ["450 g red lentils", "2 1/4 tsp cumin"]}
+}

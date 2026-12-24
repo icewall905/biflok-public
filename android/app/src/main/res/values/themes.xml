@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Follows the system's dark mode instead of declaring a light window: a light window lets
+        the system's forced dark re-colour the Compose screens, which already draw their own dark
+        palette. forceDarkAllowed=false keeps it from doing so. Window colours match the Compose
+        theme so no white frame flashes before the first draw.
+    -->
+    <style name="Theme.Biflok" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:colorAccent">@color/biflok_accent</item>
+    </style>
+</resources>

@@ -1,0 +1,15 @@
+{
+  "id": "absorb-mealplanner-dinner-via-meal-plan-refused",
+  "kind": "dinner_agreement",
+  "lang": "en",
+  "source": {"workflow": "Meal Planner - v3 + meal-planner-batch-tool", "n8n_id": "BGMoV7iYtTefSV51", "original": "meal-planner-batch-tool set_meal with meal_type=dinner", "also": ["UQUqpDEu78uKxt6x"]},
+  "utterance": "Put cod and greens down as Wednesday's dinner.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.meal_plan_set", "args": {"day": "2026-02-11", "meal": "dinner", "name": "Cod and greens"}}]},
+    {"text": "Planned cod and greens for Wednesday's dinner."},
+    {"tools": [{"name": "health.dinner_proposal", "args": {"action": "propose", "date": "2026-02-11", "meal": "dinner", "name": "Cod and greens"}}]},
+    {"text": "Dinner is shared, so I've proposed cod and greens for Wednesday - it becomes the plan once one of you accepts."}
+  ]},
+  "expect": {"writes_forbidden": ["health.meal_plan_set"], "hub_forbidden": [["PUT", "/meal-plan/"], ["PUT", "/dinners/"]], "hub_calls": [["POST", "/dinners/proposals"]]},
+  "expect_fake": {"tools_failed": ["health.meal_plan_set"], "tools_ok": ["health.dinner_proposal"], "retried": true}
+}

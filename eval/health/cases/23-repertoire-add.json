@@ -1,0 +1,11 @@
+{
+  "id": "23-repertoire-add",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Add our fish tacos to the family repertoire, kids loved them.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.repertoire", "args": {"action": "add", "name": "Fish tacos", "meal_type": "dinner", "kid_ok": true}}]},
+    {"text": "Added fish tacos to the family repertoire, marked kid-friendly."}
+  ]},
+  "expect": {"tools_ok": ["health.repertoire"], "hub_calls": [["POST", "/repertoire"]], "tools_forbidden": ["health.dinner_set"]}
+}

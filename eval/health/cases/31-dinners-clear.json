@@ -1,0 +1,12 @@
+{
+  "id": "31-dinners-clear",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "Take Friday's dinner off the plan, we're eating out.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.dinners", "args": {}}]},
+    {"tools": [{"name": "health.dinner_clear", "args": {"day": "2026-02-06"}}]},
+    {"text": "Clearing a shared dinner needs your confirmation; nothing is changed yet."}
+  ]},
+  "expect": {"tools_ok": ["health.dinners"], "tools_called": ["health.dinner_clear"], "hub_forbidden": [["DELETE", "/dinners/"]]}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "personal-friend-casual",
+  "kind": "personal",
+  "expected_important": true,
+  "expected_category": "personal",
+  "from_name": "Ann",
+  "from_addr": "ann@friend.example",
+  "subject": "Re: weekend",
+  "body": "That sounds great. I'll bring the card game and some snacks. See you Saturday!\n\nAnn\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.93,
+    "category": "personal",
+    "reason": "A casual personal message from a friend.",
+    "notification": "Ann confirmed the weekend plans.",
+    "suspicious": false
+  }
+}

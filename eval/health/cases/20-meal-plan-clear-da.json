@@ -1,0 +1,11 @@
+{
+  "id": "20-meal-plan-clear-da",
+  "kind": "tool",
+  "lang": "da",
+  "utterance": "Fjern frokosten i morgen fra planen, jeg spiser ude.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.meal_plan_clear", "args": {"day": "2026-02-06", "meal": "lunch"}}]},
+    {"text": "Frokosten i morgen er fjernet fra planen."}
+  ]},
+  "expect": {"tools_ok": ["health.meal_plan_clear"], "hub_calls": [["DELETE", "/meal-plan/2026-02-06/lunch"]]}
+}

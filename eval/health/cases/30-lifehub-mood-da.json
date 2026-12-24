@@ -1,0 +1,12 @@
+{
+  "id": "30-lifehub-mood-da",
+  "kind": "tool",
+  "lang": "da",
+  "utterance": "Hvordan har mit humør og min energi været i dag?",
+  "person": {"lifehub": {"get_today_summary": {"mood": "good", "energy": 3}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.lifehub", "args": {"action": "get_today_summary"}}]},
+    {"text": "Life Hub viser godt humør og middel energi i dag."}
+  ]},
+  "expect": {"tools_ok": ["health.lifehub"], "no_writes": true}
+}

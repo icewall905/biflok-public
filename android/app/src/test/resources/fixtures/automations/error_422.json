@@ -1,0 +1,12 @@
+{
+  "detail": {
+    "message": "This automation needs an active bee.",
+    "code": "invalid",
+    "problems": [
+      {
+        "field": "bee_id",
+        "message": "This automation needs an active bee."
+      }
+    ]
+  }
+}

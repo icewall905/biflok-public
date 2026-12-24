@@ -1,0 +1,14 @@
+{
+  "id": "absorb-pantrytool-stock-query",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "dietcoach-pantry-tool", "n8n_id": "z7OfT0oq2pHiby5o", "original": "action=stock with a query filter: what is actually in stock"},
+  "utterance": "Do we have any salmon in the freezer?",
+  "person": {"pantry": {"list_inventory": {"items": [{"name": "Frozen salmon fillets", "quantity": 2, "location": "freezer"}]}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "pantry.inventory", "args": {"query": "salmon"}}]},
+    {"text": "Yes - two packs of frozen salmon fillets."}
+  ]},
+  "expect": {"tools_ok": ["pantry.inventory"], "no_writes": true, "hub_calls": [["MCP", "/pantrynanny/list_inventory", {"query": "salmon"}]]},
+  "expect_fake": {"prompt_contains": ["Frozen salmon fillets"]}
+}

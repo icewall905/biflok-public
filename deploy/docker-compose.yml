@@ -1,0 +1,196 @@
+x-database: &database
+  POSTGRES_DB: ${POSTGRES_DB:-biflok}
+  POSTGRES_USER: ${POSTGRES_USER:-biflok}
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a database password}
+
+# Docker keeps container logs for ever by default; five files of 20 MB cover several days.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "20m"
+    max-file: "5"
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    # A query over half a second is written to the log.
+    command: ["postgres", "-c", "log_min_duration_statement=${POSTGRES_SLOW_MS:-500}"]
+    environment: *database
+    mem_limit: ${POSTGRES_MEMORY:-1536m}
+    volumes:
+      - postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    logging: *logging
+    restart: unless-stopped
+
+  migrate:
+    image: ${BIFLOK_IMAGE:-biflok:local}
+    environment: *database
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  worker:
+    image: ${BIFLOK_IMAGE:-biflok:local}
+    # Limits keep one container that grows from taking the others down with it.
+    mem_limit: ${BIFLOK_WORKER_MEMORY:-2g}
+    environment:
+      <<: *database
+      BIFLOK_SECRET_KEY: ${BIFLOK_SECRET_KEY:-}
+      BIFLOK_MEMORY_EMBED_CACHE: ${BIFLOK_MEMORY_EMBED_CACHE:-/embeddings}
+      BIFLOK_CURATOR_URL: ${BIFLOK_CURATOR_URL:-}
+      BIFLOK_CURATOR_MODEL: ${BIFLOK_CURATOR_MODEL:-}
+      BIFLOK_CURATOR_API_KEY: ${BIFLOK_CURATOR_API_KEY:-}
+      BIFLOK_PRIMARY_URL: ${BIFLOK_PRIMARY_URL:?Set the primary model URL}
+      BIFLOK_PRIMARY_MAX_STREAMS: ${BIFLOK_PRIMARY_MAX_STREAMS:-1}
+      BIFLOK_PRIMARY_MODEL: ${BIFLOK_PRIMARY_MODEL:?Set the primary model name}
+      BIFLOK_PRIMARY_API_KEY: ${BIFLOK_PRIMARY_API_KEY:-}
+      BIFLOK_PRIMARY_DISABLE_THINKING: ${BIFLOK_PRIMARY_DISABLE_THINKING:-false}
+      BIFLOK_FALLBACK_URL: ${BIFLOK_FALLBACK_URL:-}
+      BIFLOK_FALLBACK_MAX_STREAMS: ${BIFLOK_FALLBACK_MAX_STREAMS:-1}
+      BIFLOK_FALLBACK_MODEL: ${BIFLOK_FALLBACK_MODEL:-}
+      BIFLOK_FALLBACK_API_KEY: ${BIFLOK_FALLBACK_API_KEY:-}
+      BIFLOK_FALLBACK_DISABLE_THINKING: ${BIFLOK_FALLBACK_DISABLE_THINKING:-false}
+      BIFLOK_ATTEMPT_TIMEOUT: ${BIFLOK_ATTEMPT_TIMEOUT:-8}
+      BIFLOK_FALLBACK_ATTEMPT_TIMEOUT: ${BIFLOK_FALLBACK_ATTEMPT_TIMEOUT:-}
+      BIFLOK_WEB_SEARCH_URL: ${BIFLOK_WEB_SEARCH_URL:-}
+      BIFLOK_LIFEHUB_URL: ${BIFLOK_LIFEHUB_URL:-}
+      BIFLOK_WEB_FETCH_USER_AGENT: ${BIFLOK_WEB_FETCH_USER_AGENT:-BiflokBot/1.0}
+      BIFLOK_MCP_SERVERS: ${BIFLOK_MCP_SERVERS:-}
+      BIFLOK_TOOLS_ENABLED: ${BIFLOK_TOOLS_ENABLED:-false}
+      BIFLOK_MAIL_SEND_DISABLED: ${BIFLOK_MAIL_SEND_DISABLED:-}
+      BIFLOK_MAILTRIAGE_DISABLED: ${BIFLOK_MAILTRIAGE_DISABLED:-}
+      BIFLOK_HEALTH_DISABLED: ${BIFLOK_HEALTH_DISABLED:-}
+      BIFLOK_HEALTH_DRY_RUN: ${BIFLOK_HEALTH_DRY_RUN:-}
+      BIFLOK_PEBBLE_TOKEN: ${BIFLOK_PEBBLE_TOKEN:-}
+      BIFLOK_PEBBLE_URL: ${BIFLOK_PEBBLE_URL:-}
+      BIFLOK_ACTIVITY_NAMES: ${BIFLOK_ACTIVITY_NAMES:-}
+      BIFLOK_GARMIN_FALLBACK: ${BIFLOK_GARMIN_FALLBACK:-}
+      BIFLOK_ALERT_ROOM: ${BIFLOK_ALERT_ROOM:-}
+      BIFLOK_PII_NAMES: ${BIFLOK_PII_NAMES:-}
+      BIFLOK_TIMEZONE: ${BIFLOK_TIMEZONE:-UTC}
+      TZ: ${BIFLOK_TIMEZONE:-UTC}
+      BIFLOK_CONSOLE_URL: ${BIFLOK_CONSOLE_URL:-https://biflok.example}
+      BIFLOK_API_KEY: ${BIFLOK_API_KEY:?Set an API key}
+    volumes:
+      - ${BIFLOK_EMBED_CACHE_DIR:-embeddings}:/embeddings:ro
+    command: ["python", "-m", "biflok.jobs"]
+    healthcheck:
+      test: ["CMD", "python", "-m", "biflok.heartbeat"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 90s
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    logging: *logging
+    restart: unless-stopped
+
+  biflok:
+    image: ${BIFLOK_IMAGE:-biflok:local}
+    mem_limit: ${BIFLOK_MEMORY:-2g}
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+      args:
+        BIFLOK_ROUTING_EMBEDDINGS: ${BIFLOK_ROUTING_EMBEDDINGS:-false}
+    environment:
+      <<: *database
+      BIFLOK_API_KEY: ${BIFLOK_API_KEY:?Set an API key}
+      BIFLOK_AGENT_TOKEN: ${BIFLOK_AGENT_TOKEN:-}
+      BIFLOK_RELEASE: ${BIFLOK_IMAGE:-biflok:local}
+      BIFLOK_ADMIN_USER: ${BIFLOK_ADMIN_USER:-admin}
+      BIFLOK_ADMIN_PASSWORD: ${BIFLOK_ADMIN_PASSWORD:-}
+      BIFLOK_SECURE_COOKIE: ${BIFLOK_SECURE_COOKIE:-true}
+      BIFLOK_SECRET_KEY: ${BIFLOK_SECRET_KEY:-}
+      BIFLOK_MEMORY_EMBED_CACHE: ${BIFLOK_MEMORY_EMBED_CACHE:-/embeddings}
+      BIFLOK_CURATOR_URL: ${BIFLOK_CURATOR_URL:-}
+      BIFLOK_CURATOR_MODEL: ${BIFLOK_CURATOR_MODEL:-}
+      BIFLOK_PRIMARY_URL: ${BIFLOK_PRIMARY_URL:?Set the primary model URL}
+      BIFLOK_PRIMARY_MAX_STREAMS: ${BIFLOK_PRIMARY_MAX_STREAMS:-1}
+      BIFLOK_PRIMARY_MODEL: ${BIFLOK_PRIMARY_MODEL:?Set the primary model name}
+      BIFLOK_PRIMARY_API_KEY: ${BIFLOK_PRIMARY_API_KEY:-}
+      BIFLOK_PRIMARY_DISABLE_THINKING: ${BIFLOK_PRIMARY_DISABLE_THINKING:-false}
+      BIFLOK_FALLBACK_URL: ${BIFLOK_FALLBACK_URL:-}
+      BIFLOK_FALLBACK_MAX_STREAMS: ${BIFLOK_FALLBACK_MAX_STREAMS:-1}
+      BIFLOK_FALLBACK_MODEL: ${BIFLOK_FALLBACK_MODEL:-}
+      BIFLOK_FALLBACK_API_KEY: ${BIFLOK_FALLBACK_API_KEY:-}
+      BIFLOK_FALLBACK_DISABLE_THINKING: ${BIFLOK_FALLBACK_DISABLE_THINKING:-false}
+      BIFLOK_ATTEMPT_TIMEOUT: ${BIFLOK_ATTEMPT_TIMEOUT:-8}
+      BIFLOK_FALLBACK_ATTEMPT_TIMEOUT: ${BIFLOK_FALLBACK_ATTEMPT_TIMEOUT:-}
+      BIFLOK_TRACE_RETAIN_MESSAGES: ${BIFLOK_TRACE_RETAIN_MESSAGES:-false}
+      BIFLOK_TRACE_RETENTION_DAYS: ${BIFLOK_TRACE_RETENTION_DAYS:-30}
+      BIFLOK_ROUTING_SEED: ${BIFLOK_ROUTING_SEED:-}
+      BIFLOK_ROUTING_LLM: ${BIFLOK_ROUTING_LLM:-false}
+      BIFLOK_CONVERSATION_ROUTING: ${BIFLOK_CONVERSATION_ROUTING:-true}
+      BIFLOK_ROUTING_SHADOW: ${BIFLOK_ROUTING_SHADOW:-false}
+      BIFLOK_WEB_SEARCH_URL: ${BIFLOK_WEB_SEARCH_URL:-}
+      BIFLOK_LIFEHUB_URL: ${BIFLOK_LIFEHUB_URL:-}
+      BIFLOK_ROUTING_EMBED_CACHE: ${BIFLOK_ROUTING_EMBED_CACHE:-}
+      BIFLOK_MCP_SERVERS: ${BIFLOK_MCP_SERVERS:-}
+      BIFLOK_TOOLS_ENABLED: ${BIFLOK_TOOLS_ENABLED:-false}
+      BIFLOK_MAIL_SEND_DISABLED: ${BIFLOK_MAIL_SEND_DISABLED:-}
+      BIFLOK_MAILTRIAGE_DISABLED: ${BIFLOK_MAILTRIAGE_DISABLED:-}
+      BIFLOK_HEALTH_DISABLED: ${BIFLOK_HEALTH_DISABLED:-}
+      BIFLOK_HEALTH_DRY_RUN: ${BIFLOK_HEALTH_DRY_RUN:-}
+      BIFLOK_PEBBLE_TOKEN: ${BIFLOK_PEBBLE_TOKEN:-}
+      BIFLOK_PEBBLE_URL: ${BIFLOK_PEBBLE_URL:-}
+      BIFLOK_ACTIVITY_NAMES: ${BIFLOK_ACTIVITY_NAMES:-}
+      BIFLOK_GARMIN_FALLBACK: ${BIFLOK_GARMIN_FALLBACK:-}
+      BIFLOK_ALERT_ROOM: ${BIFLOK_ALERT_ROOM:-}
+      BIFLOK_PII_NAMES: ${BIFLOK_PII_NAMES:-}
+      BIFLOK_MISHEARD_NAMES: ${BIFLOK_MISHEARD_NAMES:-}
+      BIFLOK_HA_CALENDAR_ENTITY: ${BIFLOK_HA_CALENDAR_ENTITY:-}
+      BIFLOK_FAST_PATH_MODE: ${BIFLOK_FAST_PATH_MODE:-off}
+      BIFLOK_SATELLITE_LIGHT_PILOT: ${BIFLOK_SATELLITE_LIGHT_PILOT:-}
+      BIFLOK_TOOL_LIGHT_TARGETS: ${BIFLOK_TOOL_LIGHT_TARGETS:-}
+      BIFLOK_TOOL_ADULTS: ${BIFLOK_TOOL_ADULTS:-}
+      BIFLOK_TOOL_ROUNDS: ${BIFLOK_TOOL_ROUNDS:-4}
+      BIFLOK_TIMEZONE: ${BIFLOK_TIMEZONE:-UTC}
+      TZ: ${BIFLOK_TIMEZONE:-UTC}
+      BIFLOK_CONSOLE_URL: ${BIFLOK_CONSOLE_URL:-https://biflok.example}
+      BIFLOK_BROWSER_URL: ${BIFLOK_BROWSER_URL:-}
+      BIFLOK_BROWSER_TOKEN: ${BIFLOK_BROWSER_TOKEN:-}
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    volumes:
+      - ${BIFLOK_EMBED_CACHE_DIR:-embeddings}:/embeddings:ro
+    ports:
+      - "${BIFLOK_BIND:-127.0.0.1}:${BIFLOK_PORT:-5992}:5992"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5992/healthz', timeout=2).close()"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+    logging: *logging
+    restart: unless-stopped
+
+  # Headless Chromium for browser.open. No published port: only Biflok reaches it.
+  # Enable with COMPOSE_PROFILES=browser, BIFLOK_BROWSER_URL=http://browser:3000 and a token.
+  browser:
+    profiles: ["browser"]
+    image: ${BIFLOK_BROWSER_IMAGE:-ghcr.io/browserless/chromium@sha256:a82f059f55af673eb5d42c18e7c9b4bf5ee7ffc7450f3403a16c2f29c6d04367}
+    environment:
+      TOKEN: ${BIFLOK_BROWSER_TOKEN:-}
+      CONCURRENT: "2"
+      QUEUED: "4"
+      TIMEOUT: "25000"
+      HEALTH: "true"
+    mem_limit: 1g
+    cpus: 1.5
+    shm_size: 512m
+    logging: *logging
+    restart: unless-stopped
+
+volumes:
+  postgres:
+  embeddings:

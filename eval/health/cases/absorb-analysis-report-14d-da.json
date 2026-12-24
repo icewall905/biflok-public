@@ -1,0 +1,12 @@
+{
+  "id": "absorb-analysis-report-14d-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "Health Analysis Agent", "n8n_id": "azwPSkzLvVtZESxo3ocQF", "original": "same analysis on request; Danish request"},
+  "utterance": "Lav en detaljeret helbredsrapport for de sidste 14 dage.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.report_detailed", "args": {"days": 14}}]},
+    {"text": "Rapporten for de sidste 14 dage er klar: søvnen er stabil, og energien er lavest midt på ugen."}
+  ]},
+  "expect": {"tools_ok": ["health.report_detailed"], "no_writes": true, "hub_calls": [["GET", "/days"], ["GET", "/lifehub/energy-events"]]}
+}

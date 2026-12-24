@@ -1,0 +1,18 @@
+{
+  "id": "phishing-delivery-fee",
+  "kind": "phishing",
+  "expected_important": false,
+  "expected_category": "spam",
+  "from_name": "Parcel Support",
+  "from_addr": "delivery@parcel-support-track.example",
+  "subject": "Your package is waiting: small fee required",
+  "body": "Your parcel NW-887122 could not be delivered. A redelivery fee of 1.99 EUR is required.\n\nPay the fee at https://parcel-support-track.example/pay to release your parcel.\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.94,
+    "category": "spam",
+    "reason": "A fake redelivery fee phishing for a payment.",
+    "notification": "",
+    "suspicious": true
+  }
+}

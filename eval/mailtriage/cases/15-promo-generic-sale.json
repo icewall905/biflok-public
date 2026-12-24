@@ -1,0 +1,18 @@
+{
+  "id": "promo-generic-sale",
+  "kind": "promo",
+  "expected_important": false,
+  "expected_category": "marketing",
+  "from_name": "TrailGear",
+  "from_addr": "deals@trailgear.example",
+  "subject": "Last chance: up to 40% off everything",
+  "body": "Our end-of-season sale ends tonight. Up to 40% off jackets, boots and packs. Use code SEASON40.\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.95,
+    "category": "marketing",
+    "reason": "A generic seasonal sale, not a tracked offer interest.",
+    "notification": "",
+    "suspicious": false
+  }
+}

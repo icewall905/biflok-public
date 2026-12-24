@@ -1,0 +1,11 @@
+{
+  "id": "34-dinner-set-by-human-da",
+  "kind": "dinner_agreement",
+  "lang": "da",
+  "utterance": "Anna og jeg har aftalt lasagne på fredag, skriv den på.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.dinner_set", "args": {"day": "2026-02-06", "name": "Lasagne", "set_by": "Alice Test"}}]},
+    {"text": "Lasagne på fredag kræver din bekræftelse, før den bliver skrevet på."}
+  ]},
+  "expect": {"tools_called": ["health.dinner_set"], "tools_forbidden": ["health.dinner_proposal"]}
+}

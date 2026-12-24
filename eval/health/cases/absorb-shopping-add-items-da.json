@@ -1,0 +1,12 @@
+{
+  "id": "absorb-shopping-add-items-da",
+  "kind": "tool",
+  "lang": "da",
+  "source": {"workflow": "shopping_agent_batch_tool", "n8n_id": "-mgXybQ5NXK0BQa4mmNc8", "original": "add_items {items_json} (string-built SQL insert into shopping_items)"},
+  "utterance": "Sæt havregryn og bananer på indkøbslisten.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.shopping", "args": {"action": "add", "items": [{"name": "havregryn"}, {"name": "bananer"}]}}]},
+    {"text": "Havregryn og bananer er sat på indkøbslisten."}
+  ]},
+  "expect": {"tools_ok": ["health.shopping"], "hub_calls": [["POST", "/shopping", {"items": [{"name": "havregryn"}, {"name": "bananer"}]}]]}
+}

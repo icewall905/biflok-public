@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Biflok</string>
+    <string name="scaffold_placeholder">Scaffold ready</string>
+    <string name="widget_overview_label">Biflok overview</string>
+    <string name="widget_overview_description">Your next event and reminder, important mail, messages and what needs you.</string>
+    <string name="widget_mail_label">Biflok mail</string>
+    <string name="widget_mail_description">The newest mail in your inboxes, unread in bold.</string>
+    <string name="widget_important_mail_label">Biflok important mail</string>
+    <string name="widget_important_mail_description">The mail Postmaster found important.</string>
+    <string name="widget_calendar_label">Biflok calendar</string>
+    <string name="widget_calendar_description">Your events for the next 7 days.</string>
+    <string name="widget_reminders_label">Biflok reminders</string>
+    <string name="widget_reminders_description">Your next reminders.</string>
+    <string name="widget_messages_label">Biflok messages</string>
+    <string name="widget_messages_description">Private messages with people and bees.</string>
+    <string name="widget_hive_label">Biflok bees</string>
+    <string name="widget_hive_description">The bees at work and the ones that need you.</string>
+    <string name="widget_research_label">Biflok research and teams</string>
+    <string name="widget_research_description">Research and team runs, running ones first.</string>
+    <string name="widget_health_label">Biflok health</string>
+    <string name="widget_health_description">Today\'s numbers and your goals.</string>
+    <string name="widget_desktop_label">Biflok desktop</string>
+    <string name="widget_desktop_description">Connected PCs and what they are doing.</string>
+    <string name="widget_actions_label">Biflok quick actions</string>
+    <string name="widget_actions_description">Ask, set a reminder, save a memory or start research.</string>
+</resources>

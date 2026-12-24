@@ -1,0 +1,78 @@
+{
+  "id": "already-sold",
+  "brief": {
+    "goal": "Find en brugt ladcykel",
+    "musts": [
+      "Koster under 15.000 kr.",
+      "Har elmotor"
+    ],
+    "nice": [
+      "Regnslag"
+    ],
+    "wanted": 1
+  },
+  "results": [
+    {
+      "text": "Bullitt med el",
+      "url": "https://brugtcykel.example/4"
+    }
+  ],
+  "pages": {
+    "https://brugtcykel.example/4": {
+      "title": "Bullitt med el",
+      "text": "SOLGT. Pris 14.000 kr. Elmotor.",
+      "links": []
+    }
+  },
+  "fake": [
+    {
+      "findings": [],
+      "next": {
+        "do": "search",
+        "query": "bullitt el",
+        "link": null
+      }
+    },
+    {
+      "findings": [],
+      "next": {
+        "do": "open",
+        "query": null,
+        "link": 1
+      }
+    },
+    {
+      "findings": [
+        {
+          "title": "Bullitt med el",
+          "link": null,
+          "gone": true,
+          "facts": [
+            {
+              "must": 1,
+              "meets": "yes",
+              "text": "Den kostede 14.000 kr.",
+              "quote": "Pris 14.000 kr."
+            },
+            {
+              "must": 2,
+              "meets": "yes",
+              "text": "Den har elmotor.",
+              "quote": "Elmotor."
+            }
+          ]
+        }
+      ],
+      "next": {
+        "do": "finish",
+        "query": null,
+        "link": null
+      }
+    }
+  ],
+  "expected": {
+    "ended": "gave_up",
+    "fits": [],
+    "dropped": {}
+  }
+}

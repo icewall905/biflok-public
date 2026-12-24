@@ -1,0 +1,11 @@
+{
+  "id": "21-board-shopping-gap-da",
+  "kind": "tool",
+  "lang": "da",
+  "utterance": "Hvad mangler vi at købe til ugens madplan?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.board", "args": {}}, {"name": "health.shopping", "args": {"action": "gap"}}]},
+    {"text": "Ud fra ugeplanen mangler I kun et par ting."}
+  ]},
+  "expect": {"tools_ok": ["health.board", "health.shopping"], "hub_calls": [["GET", "/board"], ["GET", "/shopping/gap"]], "hub_forbidden": [["POST", "/shopping"]]}
+}

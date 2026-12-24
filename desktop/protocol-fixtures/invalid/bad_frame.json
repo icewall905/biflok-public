@@ -1,0 +1,35 @@
+{
+  "type": "turn.start",
+  "id": "6c1d0a3e-8b57-4b8e-9f24-71b2c9d8e001",
+  "text": "What is the Files window showing?",
+  "frame": "data:image/jpeg;base64,***not-base64***",
+  "active_window": {
+    "app": "org.kde.dolphin",
+    "title": "Home \u2014 Dolphin"
+  },
+  "context": {
+    "summary": "The user is tidying downloads.",
+    "notes": [
+      {
+        "at": "2026-12-16T10:02:00Z",
+        "text": "opened the Downloads folder",
+        "app": "org.kde.dolphin"
+      }
+    ],
+    "pinned": [
+      "keep answers short"
+    ]
+  },
+  "history": [
+    {
+      "role": "user",
+      "text": "hello"
+    },
+    {
+      "role": "assistant",
+      "text": "Hi! What are we looking at?"
+    }
+  ],
+  "allow_actions": true,
+  "speak": false
+}

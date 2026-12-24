@@ -1,0 +1,12 @@
+{
+  "id": "absorb-mealplanner-save-recipe",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Meal Planner - v3 + meal-planner-batch-tool", "n8n_id": "BGMoV7iYtTefSV51", "original": "save_recipe only when the user explicitly asks to save a recipe in 'Your Recipes'", "also": ["UQUqpDEu78uKxt6x"]},
+  "utterance": "Save the turmeric chicken traybake to our recipes - about 30 minutes, the kids like it.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.repertoire", "args": {"action": "add", "name": "Turmeric chicken traybake", "meal_type": "dinner", "effort_min": 30, "kid_ok": true}}]},
+    {"text": "Saved turmeric chicken traybake to your repertoire."}
+  ]},
+  "expect": {"tools_ok": ["health.repertoire"], "hub_calls": [["POST", "/repertoire"]]}
+}

@@ -1,0 +1,6 @@
+{
+  "detail": {
+    "message": "You cannot read this pet",
+    "code": "forbidden"
+  }
+}

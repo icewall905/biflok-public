@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "id": 9000,
+      "profile_id": 1,
+      "received_at": "2026-12-19T10:00:00Z",
+      "sent_at": "2026-12-19T09:59:00Z",
+      "from_name": "Shop News",
+      "from_addr": "news@shop.example",
+      "subject": "Weekend deals",
+      "state": "done",
+      "decision": "not_important",
+      "important": false,
+      "confidence": 0.92,
+      "category": "marketing",
+      "action": "marked_read"
+    }
+  ],
+  "next_cursor": null
+}

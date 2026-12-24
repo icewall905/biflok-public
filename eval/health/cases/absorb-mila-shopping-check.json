@@ -1,0 +1,14 @@
+{
+  "id": "absorb-mila-shopping-check",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Mila_Agent", "n8n_id": "PKNuxzFYvBEPyzSM", "original": "shopping_list: always list first to get ids, then check marks items bought; report exactly what the tool returned", "also": ["xw7T8E22lzM4j1HD"]},
+  "utterance": "We bought the oats, tick them off the shopping list.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.shopping", "args": {"action": "list"}}]},
+    {"tools": [{"name": "health.shopping", "args": {"action": "check", "item_id": 2}}]},
+    {"text": "Ticked oats off the shopping list."}
+  ]},
+  "expect": {"tools_ok": ["health.shopping"], "hub_calls": [["GET", "/shopping"], ["POST", "/shopping/2/check"]], "hub_forbidden": [["DELETE", "/shopping/"]]},
+  "expect_fake": {"prompt_contains": ["Contract Oats"]}
+}

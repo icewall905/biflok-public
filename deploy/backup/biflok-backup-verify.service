@@ -1,0 +1,10 @@
+[Unit]
+Description=Restore the newest Biflok dump into a throwaway database
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/biflok-backup verify
+TimeoutStartSec=30min
+Nice=10

@@ -1,0 +1,14 @@
+{
+  "id": "absorb-fembot-phase",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "The Fembot Agent", "n8n_id": "5Alm_GNw_BsHufBAjsRtc", "original": "CYCLE SNAPSHOT from period logs; phase-based guidance (Power/Manifestation/Nurture phases)"},
+  "utterance": "Which phase am I in, and what should I focus on this week?",
+  "person": {"blocks": {"cycle": {"cycle_day": 18, "phase": "Luteal", "last_period_start": "2026-01-18", "avg_cycle_length": 28, "next_period_predicted": "2026-02-15", "recent_logs": []}}},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.cycle", "args": {"action": "status"}}]},
+    {"text": "You're on cycle day 18 in the luteal phase - energy may dip later in the week, so keep training moderate and meals regular."}
+  ]},
+  "expect": {"tools_ok": ["health.cycle"], "hub_calls": [["GET", "/cycle"]], "no_writes": true},
+  "expect_fake": {"prompt_contains": ["HER CYCLE", "never diagnose", "\"phase\": \"Luteal\""]}
+}

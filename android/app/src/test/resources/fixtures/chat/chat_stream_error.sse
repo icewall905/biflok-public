@@ -1,0 +1,6 @@
+event: delta
+data: {"text":"Partial"}
+
+event: error
+data: {"message":"Conversation model unavailable","trace_id":7}
+

@@ -1,0 +1,125 @@
+{
+  "id": 9001,
+  "profile_id": 1,
+  "received_at": "2026-12-19T11:58:00Z",
+  "sent_at": "2026-12-19T11:57:30Z",
+  "from_name": "Ada",
+  "from_addr": "ada@example.net",
+  "subject": "Lunch on Friday?",
+  "state": "done",
+  "decision": "not_important",
+  "important": false,
+  "upgraded": true,
+  "confidence": 0.74,
+  "category": "personal",
+  "action": "marked_read",
+  "decided_by": "model",
+  "model_name": "gpt-test",
+  "corrected": true,
+  "user_verdict": "not_important",
+  "reply_to": null,
+  "to_addr": "me@example.org",
+  "message_id": "<abc123@example.net>",
+  "has_attachments": false,
+  "body_source": "text_plain",
+  "body_excerpt": "Are you free for lunch on Friday? Ada",
+  "link_hosts": [
+    "example.net"
+  ],
+  "images": {
+    "sent": [],
+    "skipped": {}
+  },
+  "suspicious": false,
+  "reason": "A personal message from someone the user knows, with a concrete plan.",
+  "notification": "Ada asks about lunch on Friday.",
+  "model_important": false,
+  "model_role": "primary",
+  "notify_detail": {
+    "matrix": {
+      "ok": true
+    }
+  },
+  "job_id": 55,
+  "skip_reason": null,
+  "attempts": 1,
+  "retry_phase": null,
+  "last_error": null,
+  "latency_ms": 1830,
+  "user_note": "It was a newsletter.",
+  "corrected_at": "2026-12-19T13:00:00Z",
+  "decisions": [
+    {
+      "id": 7001,
+      "item_id": 9001,
+      "at": "2026-12-19T11:58:02Z",
+      "kind": "initial",
+      "applied": true,
+      "important": true,
+      "confidence": 0.74,
+      "category": "personal",
+      "reason": "A personal message from someone the user knows, with a concrete plan.",
+      "notification": "Ada asks about lunch on Friday.",
+      "suspicious": false,
+      "upgraded": true,
+      "decided_by": "model",
+      "model_name": "gpt-test"
+    },
+    {
+      "id": 7002,
+      "item_id": 9001,
+      "at": "2026-12-19T13:00:00Z",
+      "kind": "initial",
+      "applied": true,
+      "important": false,
+      "confidence": 0.74,
+      "category": "newsletter",
+      "reason": "A newsletter, not a personal message.",
+      "notification": "",
+      "suspicious": false,
+      "upgraded": false,
+      "decided_by": "user",
+      "model_name": null
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "at": "2026-12-19T11:58:00Z",
+      "kind": "claimed",
+      "detail": {}
+    },
+    {
+      "id": 2,
+      "at": "2026-12-19T11:58:02Z",
+      "kind": "classified",
+      "detail": {
+        "category": "personal"
+      }
+    },
+    {
+      "id": 3,
+      "at": "2026-12-19T11:58:03Z",
+      "kind": "notified",
+      "detail": {
+        "channels": [
+          "matrix"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "at": "2026-12-19T13:00:00Z",
+      "kind": "corrected",
+      "detail": {
+        "verdict": "not_important"
+      }
+    },
+    {
+      "id": 5,
+      "at": "2026-12-19T13:00:01Z",
+      "kind": "marked_unread",
+      "detail": {}
+    }
+  ]
+}

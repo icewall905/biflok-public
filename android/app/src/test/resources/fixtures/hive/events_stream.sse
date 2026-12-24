@@ -1,0 +1,8 @@
+id: 101
+event: run.started
+data: {"id":"101","kind":"run.started","at":"2026-12-16T17:05:00Z","data":{"bee_id":"scout","run_id":501}}
+
+id: 102
+event: run.finished
+data: {"id":"102","kind":"run.finished","at":"2026-12-16T17:05:04Z","data":{"bee_id":"scout","run_id":501}}
+

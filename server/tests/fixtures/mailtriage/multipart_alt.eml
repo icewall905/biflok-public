@@ -1,0 +1,23 @@
+From: "Bank Alerts" <alerts@bank.example>
+Reply-To: "Bank Support" <support@bank.example>
+To: owner@example.com
+Subject: A transfer needs your approval
+Date: Sat, 25 Oct 2025 10:05:00 +0000
+Message-ID: <alt-0006@bank.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="multi-boundary"
+
+--multi-boundary
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+A transfer of 250,00 EUR needs your approval.
+Approve it at https://bank.example/approve/1 now.
+
+--multi-boundary
+Content-Type: text/html; charset="utf-8"
+
+<html><body><p>A transfer of 250,00 EUR needs your approval.</p>
+<p><a href="https://bank.example/approve/1">Approve it</a> now.</p></body></html>
+
+--multi-boundary--

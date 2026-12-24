@@ -1,0 +1,11 @@
+{
+  "id": "26-reports-recent",
+  "kind": "tool",
+  "lang": "en",
+  "utterance": "What did last week's report say?",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.reports", "args": {"kind": "weekly", "days": 14}}]},
+    {"text": "There is no weekly report in the last two weeks yet."}
+  ]},
+  "expect": {"tools_ok": ["health.reports"], "hub_calls": [["GET", "/reports"]], "no_writes": true}
+}

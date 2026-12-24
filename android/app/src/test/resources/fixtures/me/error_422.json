@@ -1,0 +1,12 @@
+{
+  "detail": [
+    {
+      "loc": [
+        "body",
+        "minutes"
+      ],
+      "msg": "Input should be less than or equal to 1440",
+      "type": "less_than_equal"
+    }
+  ]
+}

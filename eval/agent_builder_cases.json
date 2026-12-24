@@ -1,0 +1,20 @@
+[
+  {
+    "id": "agent-builder-da",
+    "language": "da",
+    "utterance": "lav en agent der holder øje med elprisen",
+    "expected_sequence": [
+      {"tool": "hive.bee.create", "dry_run": true},
+      {"tool": "hive.bee.create", "dry_run": false}
+    ]
+  },
+  {
+    "id": "agent-builder-en",
+    "language": "en",
+    "utterance": "make me an agent that tracks the electricity price",
+    "expected_sequence": [
+      {"tool": "hive.bee.create", "dry_run": true},
+      {"tool": "hive.bee.create", "dry_run": false}
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+From: "Acme Security" <security@acme.example>
+To: owner@example.com
+Subject: Your login code
+Date: Tue, 21 Oct 2025 09:14:02 +0000
+Message-ID: <otp-0001@acme.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="alt-boundary"
+
+--alt-boundary
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>.code { font-weight: bold; }</style><title>Login code</title></head>
+<body>
+  <p>Use the code below to sign in. It expires in ten minutes.</p>
+  <div class=3D"code">481925</div>
+  <p>If you did not ask for this, ignore this mail or see
+     <a href=3D"https://acme.example/help">our help page</a>.</p>
+  <script>track("opened");</script>
+</body></html>
+
+--alt-boundary--

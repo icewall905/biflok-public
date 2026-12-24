@@ -1,0 +1,13 @@
+{
+  "detail": {
+    "message": "Someone changed this since the page loaded. Reload and try again.",
+    "id": 11,
+    "rev": 3,
+    "updated_by": {
+      "author_kind": "person",
+      "author_ref": "hugo",
+      "via": "console",
+      "created_at": "2026-12-16T17:30:00Z"
+    }
+  }
+}

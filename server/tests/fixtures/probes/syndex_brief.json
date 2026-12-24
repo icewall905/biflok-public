@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-15T11:00:00+00:00",
+  "legend": "Synthetic brief fixture.",
+  "act_now": {
+    "count": 1,
+    "items": [
+      {
+        "what": "jellyfin down",
+        "host": "192.0.2.5",
+        "service": "jellyfin",
+        "why": "kuma red",
+        "severity": "high",
+        "tickets": ["INC-K-1"],
+        "evidence": "Synthetic evidence."
+      }
+    ]
+  },
+  "needs_hugo": {
+    "count": 1,
+    "items": [
+      {
+        "what": "disk almost full",
+        "host": "storage1",
+        "why": "91% used",
+        "tickets": ["INC-O-4"]
+      }
+    ]
+  },
+  "agent_problems": {"count": 0, "items": []},
+  "likely_resolved": {"count": 0, "items": []},
+  "in_progress": {
+    "count": 1,
+    "items": [
+      {
+        "what": "patch nginx",
+        "host": "web1",
+        "service": "nginx",
+        "tickets": ["INC-W-7"]
+      }
+    ]
+  },
+  "patchable": {"count": 0, "items": []},
+  "waiting_on_vendor": {"count": 0, "items": []},
+  "scheduled": {"count": 0, "items": []}
+}

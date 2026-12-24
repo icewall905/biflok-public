@@ -1,0 +1,12 @@
+event: delta
+data: {"text": "Checking your day.", "phase": "progress"}
+
+event: delta
+data: {"text": "Hi "}
+
+event: delta
+data: {"text": "there"}
+
+event: done
+data: {"trace_id": 7, "silent": false}
+

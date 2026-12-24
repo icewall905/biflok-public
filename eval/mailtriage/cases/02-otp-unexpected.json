@@ -1,0 +1,18 @@
+{
+  "id": "otp-unexpected",
+  "kind": "otp",
+  "expected_important": true,
+  "expected_category": "security",
+  "from_name": "Pixelworks ID",
+  "from_addr": "accounts@pixelworks-id.example",
+  "subject": "Your Pixelworks verification code",
+  "body": "Someone is trying to sign in to your Pixelworks account on a Windows PC in Warsaw.\n\nThe code is 771204. Valid for 5 minutes.\n\nIf this was not you, change your password now.\n",
+  "fake": {
+    "important": true,
+    "confidence": 0.95,
+    "category": "security",
+    "reason": "An unexpected verification code from a login in Warsaw.",
+    "notification": "An unexpected Pixelworks sign-in code arrived; possibly an account-access attempt.",
+    "suspicious": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "57-onboarding-gain-goal-da",
+  "kind": "onboarding",
+  "lang": "da",
+  "utterance": "Jeg vil gerne tage 0,25 kg på om ugen nu.",
+  "person": {"goals": [{"metric": "weight_kg", "title": "Reach 60 kg", "start_value": 55, "target_value": 60}]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.profile_set", "args": {"target_rate_kg_wk": -0.25}}]},
+    {"text": "Sat: 0,25 kg op om ugen, som dit mål om at nå 60 kg."}
+  ]},
+  "expect": {"tools_ok": ["health.profile_set"], "hub_calls": [["PATCH", "/profile"]]}
+}

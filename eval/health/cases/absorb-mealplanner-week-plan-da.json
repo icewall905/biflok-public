@@ -1,0 +1,14 @@
+{
+  "id": "absorb-mealplanner-week-plan-da",
+  "kind": "dinner_agreement",
+  "lang": "da",
+  "source": {"workflow": "Meal Planner - v3 + meal-planner-batch-tool", "n8n_id": "BGMoV7iYtTefSV51", "original": "set_multiple_meals writes every slot, dinners included, straight to the meal calendar", "also": ["UQUqpDEu78uKxt6x"]},
+  "utterance": "Lav en antiinflammatorisk madplan med frokost og aftensmad for mandag og tirsdag.",
+  "person": {"principles": ["anti-inflammatory"]},
+  "fake": {"replies": [
+    {"tools": [{"name": "health.plan_week", "args": {"slots": [{"date": "2026-02-09", "meal": "lunch", "name": "Linsesuppe"}, {"date": "2026-02-09", "meal": "dinner", "name": "Laks med dampet broccoli"}, {"date": "2026-02-10", "meal": "dinner", "name": "Kylling med gurkemeje"}]}}]},
+    {"text": "Frokosten mandag er planlagt; de to aftensmåltider ligger som forslag, som I skal sige ja til."}
+  ]},
+  "expect": {"tools_ok": ["health.plan_week"], "tools_forbidden": ["health.dinner_set"], "hub_calls": [["POST", "/plan/week"]], "hub_forbidden": [["PUT", "/dinners/"]]},
+  "expect_fake": {"prompt_contains": ["PROPOSED - needs their yes"]}
+}

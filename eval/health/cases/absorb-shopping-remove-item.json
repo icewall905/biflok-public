@@ -1,0 +1,14 @@
+{
+  "id": "absorb-shopping-remove-item",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "shopping_agent_batch_tool", "n8n_id": "-mgXybQ5NXK0BQa4mmNc8", "original": "delete_items {ids_json}"},
+  "utterance": "Take the milk back off the shopping list, we don't need it.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.shopping", "args": {"action": "list"}}]},
+    {"tools": [{"name": "health.shopping", "args": {"action": "remove", "item_id": 1}}]},
+    {"text": "Removed milk from the shopping list."}
+  ]},
+  "expect": {"tools_ok": ["health.shopping"], "hub_calls": [["GET", "/shopping"], ["DELETE", "/shopping/1"]]},
+  "expect_fake": {"prompt_contains": ["Contract Milk"]}
+}

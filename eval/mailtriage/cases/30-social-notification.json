@@ -1,0 +1,18 @@
+{
+  "id": "social-notification",
+  "kind": "routine",
+  "expected_important": false,
+  "expected_category": "social",
+  "from_name": "Lingua",
+  "from_addr": "notifications@lingua.example",
+  "subject": "Ravi and 4 others reacted to your post",
+  "body": "Your post in the Garden Club group got 5 new reactions. Open Lingua to see the conversation.\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.96,
+    "category": "social",
+    "reason": "A social network reaction notification.",
+    "notification": "",
+    "suspicious": false
+  }
+}

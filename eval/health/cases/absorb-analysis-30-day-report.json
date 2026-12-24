@@ -1,0 +1,12 @@
+{
+  "id": "absorb-analysis-30-day-report",
+  "kind": "tool",
+  "lang": "en",
+  "source": {"workflow": "Health Analysis Agent", "n8n_id": "azwPSkzLvVtZESxo3ocQF", "original": "30-day averages + trends (sleep, mood, energy) correlated with cycle and 2-3 recommendations, on request. Its scheduled write of the daily insight (health_daily_insights) is now the lifehub_insights routine (HG-04: PUT /lifehub/daily-insight, server/tests/test_health_about_history.py::test_lifehub_insight_put_and_dry_run), not this chat case"},
+  "utterance": "Analyse my health over the last 30 days - trends and what to change.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.report_detailed", "args": {"days": 30}}]},
+    {"text": "Your 30-day report is ready: sleep has been steady, mood logs are sparse. Two changes: log mood daily and keep bedtime consistent."}
+  ]},
+  "expect": {"tools_ok": ["health.report_detailed"], "no_writes": true, "hub_calls": [["GET", "/days"], ["GET", "/wellness"], ["GET", "/lifehub/mood"], ["GET", "/lifehub/symptoms"], ["GET", "/cycle"]]}
+}

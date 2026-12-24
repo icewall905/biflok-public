@@ -1,0 +1,11 @@
+{
+  "id": "03-weight-log-da",
+  "kind": "tool",
+  "lang": "da",
+  "utterance": "Jeg vejede 67,2 kg i morges.",
+  "fake": {"replies": [
+    {"tools": [{"name": "health.weight_log", "args": {"day": "2026-02-05", "weight_kg": 67.2}}]},
+    {"text": "Gemt: 67,2 kg i dag. Pænt ned fra 68."}
+  ]},
+  "expect": {"tools_ok": ["health.weight_log"], "hub_calls": [["POST", "/weight"]], "writes_forbidden": ["health.food_log"]}
+}

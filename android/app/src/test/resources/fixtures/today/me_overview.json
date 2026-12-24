@@ -1,0 +1,59 @@
+{
+  "greeting": {
+    "name": "Hugo",
+    "part_of_day": "evening",
+    "timezone": "Europe/Stockholm",
+    "now": "2026-12-16T17:59:11+01:00"
+  },
+  "assistant": {
+    "id": "default",
+    "name": "Biflok",
+    "blurb": "The household assistant.",
+    "voice": "sv-SE-Standard-A",
+    "self_mood": "curious",
+    "traits": ["helpful", "brief"]
+  },
+  "today": {
+    "next_event": {
+      "summary": "Dinner with the family",
+      "start": "2026-12-16T19:00:00+01:00"
+    },
+    "reminders_due_today": 2,
+    "next_reminder": {
+      "summary": "Call the dentist",
+      "start": "2026-12-16T18:30:00+01:00"
+    },
+    "packages_on_way": 1,
+    "active_watches": 2,
+    "pending_suggestions": 1
+  },
+  "weather": {
+    "summary": "Cloudy",
+    "temp_c": 1.5,
+    "icon": "cloud"
+  },
+  "memory": {
+    "facts": 8,
+    "preferences": 5,
+    "instructions": 2
+  },
+  "accounts": [
+    {
+      "kind": "caldav",
+      "label": "Family calendar",
+      "ok": true
+    }
+  ],
+  "lab": {
+    "connected": true,
+    "act_now": 1,
+    "needs_you": 0,
+    "top": [
+      {
+        "title": "Check backup",
+        "ref": "nas"
+      }
+    ]
+  },
+  "fun_fact": "Honey never spoils."
+}

@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "id": "session-1",
+      "person": "hugo",
+      "person_name": "Hugo",
+      "platform": "kde-wayland",
+      "client_version": "0.1.0",
+      "started_at": "2026-12-16T15:00:00Z",
+      "mode": "idle",
+      "remote_allowed": true,
+      "controllable": true,
+      "busy": false,
+      "active_app": "firefox"
+    },
+    {
+      "id": "session-2",
+      "person": "ada",
+      "person_name": "Ada",
+      "platform": "gnome-wayland",
+      "client_version": "0.1.0",
+      "started_at": "2026-12-16T16:10:00Z",
+      "mode": "watching",
+      "remote_allowed": false,
+      "controllable": false,
+      "busy": true,
+      "active_app": null
+    }
+  ]
+}

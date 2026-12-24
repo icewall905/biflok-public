@@ -1,0 +1,30 @@
+# Desktop Bee launcher entry — written by desktop/packaging/install.sh (04 §4.7, DB-23).
+# The file name is the app id, and Icon= and StartupWMClass= repeat it: Qt's setDesktopFileName,
+# the Wayland app_id, the launcher and the portal all match on it. The portal needs this entry
+# to exist before host.portal.Registry.Register is accepted (notes/DB-05-calibration.md: without
+# it the portal answers "App info not found" and the app is never registered as a host app).
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=Desktop Bee
+GenericName=Biflok desktop companion
+Comment=Answers what is on your screen, and lends a hand when you let it drive
+Exec=@EXEC@
+TryExec=@EXEC@
+Icon=org.biflok.DesktopBee
+Terminal=false
+Categories=Utility;
+Keywords=biflok;bee;assistant;desktop;screen;
+StartupWMClass=org.biflok.DesktopBee
+StartupNotify=false
+NoDisplay=false
+X-GNOME-UsesNotifications=true
+Actions=FakePlatform;ResetPortal;
+
+[Desktop Action FakePlatform]
+Name=Start with the fake platform
+Exec=@EXEC@ --fake-platform
+
+[Desktop Action ResetPortal]
+Name=Forget the screen-capture permission
+Exec=@EXEC@ --reset-portal

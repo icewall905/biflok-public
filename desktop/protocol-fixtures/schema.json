@@ -1,0 +1,1611 @@
+{
+  "protocol": 1,
+  "client": {
+    "$defs": {
+      "ActionResult": {
+        "additionalProperties": false,
+        "description": "Client → server: what happened to one `action.request`, plus the screen afterwards.",
+        "properties": {
+          "type": {
+            "const": "action.result",
+            "default": "action.result",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "ok": {
+            "title": "Ok",
+            "type": "boolean"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Error"
+          },
+          "frame": {
+            "title": "Frame",
+            "type": "string"
+          },
+          "active_window": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ActiveWindow"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Note"
+          }
+        },
+        "required": [
+          "re",
+          "ok",
+          "frame"
+        ],
+        "title": "ActionResult",
+        "type": "object"
+      },
+      "ActiveWindow": {
+        "additionalProperties": false,
+        "description": "The focused window: its app (resource class), its caption and, when known, its place.\n\nA client that sends `area` needs a server that knows it, so the server is updated first.",
+        "properties": {
+          "app": {
+            "title": "App",
+            "type": "string"
+          },
+          "title": {
+            "default": "",
+            "title": "Title",
+            "type": "string"
+          },
+          "area": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/WindowArea"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          }
+        },
+        "required": [
+          "app"
+        ],
+        "title": "ActiveWindow",
+        "type": "object"
+      },
+      "AskDone": {
+        "additionalProperties": false,
+        "description": "Client → server: the question card for this action closed, and who answered it.",
+        "properties": {
+          "type": {
+            "const": "ask.done",
+            "default": "ask.done",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "by": {
+            "enum": [
+              "desktop",
+              "phone",
+              "timeout"
+            ],
+            "title": "By",
+            "type": "string"
+          }
+        },
+        "required": [
+          "re",
+          "by"
+        ],
+        "title": "AskDone",
+        "type": "object"
+      },
+      "AskPending": {
+        "additionalProperties": false,
+        "description": "Client → server: a `desktop.ask_user` question card is open; a phone may answer it.",
+        "properties": {
+          "type": {
+            "const": "ask.pending",
+            "default": "ask.pending",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "question": {
+            "title": "Question",
+            "type": "string"
+          }
+        },
+        "required": [
+          "re",
+          "question"
+        ],
+        "title": "AskPending",
+        "type": "object"
+      },
+      "ConfirmDone": {
+        "additionalProperties": false,
+        "description": "Client → server: the confirm card for this action closed, and who closed it.",
+        "properties": {
+          "type": {
+            "const": "confirm.done",
+            "default": "confirm.done",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "ok": {
+            "title": "Ok",
+            "type": "boolean"
+          },
+          "by": {
+            "enum": [
+              "desktop",
+              "phone",
+              "timeout"
+            ],
+            "title": "By",
+            "type": "string"
+          }
+        },
+        "required": [
+          "re",
+          "ok",
+          "by"
+        ],
+        "title": "ConfirmDone",
+        "type": "object"
+      },
+      "ConfirmPending": {
+        "additionalProperties": false,
+        "description": "Client → server: a confirm card is open for this action; a phone may answer it.",
+        "properties": {
+          "type": {
+            "const": "confirm.pending",
+            "default": "confirm.pending",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "reason": {
+            "default": "irreversible",
+            "enum": [
+              "irreversible",
+              "local_rule",
+              "step_limit"
+            ],
+            "title": "Reason",
+            "type": "string"
+          }
+        },
+        "required": [
+          "re",
+          "text"
+        ],
+        "title": "ConfirmPending",
+        "type": "object"
+      },
+      "Hello": {
+        "additionalProperties": false,
+        "description": "Client → server: the first message on the socket; the server answers `welcome`.",
+        "properties": {
+          "type": {
+            "const": "hello",
+            "default": "hello",
+            "title": "Type",
+            "type": "string"
+          },
+          "client": {
+            "title": "Client",
+            "type": "string"
+          },
+          "version": {
+            "title": "Version",
+            "type": "string"
+          },
+          "protocol": {
+            "default": 1,
+            "minimum": 1,
+            "title": "Protocol",
+            "type": "integer"
+          },
+          "platform": {
+            "title": "Platform",
+            "type": "string"
+          },
+          "screen": {
+            "$ref": "#/$defs/Screen"
+          },
+          "capabilities": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Capabilities",
+            "type": "array"
+          },
+          "device_name": {
+            "anyOf": [
+              {
+                "maxLength": 64,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Device Name"
+          }
+        },
+        "required": [
+          "client",
+          "version",
+          "platform",
+          "screen"
+        ],
+        "title": "Hello",
+        "type": "object"
+      },
+      "HistoryEntry": {
+        "additionalProperties": false,
+        "description": "One earlier exchange of this session, oldest first.",
+        "properties": {
+          "role": {
+            "enum": [
+              "user",
+              "assistant"
+            ],
+            "title": "Role",
+            "type": "string"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "role",
+          "text"
+        ],
+        "title": "HistoryEntry",
+        "type": "object"
+      },
+      "Letterbox": {
+        "additionalProperties": false,
+        "description": "The content rectangle inside the frame (the whole frame when it has the screen's shape).",
+        "properties": {
+          "x": {
+            "minimum": 0,
+            "title": "X",
+            "type": "integer"
+          },
+          "y": {
+            "minimum": 0,
+            "title": "Y",
+            "type": "integer"
+          },
+          "w": {
+            "exclusiveMinimum": 0,
+            "title": "W",
+            "type": "integer"
+          },
+          "h": {
+            "exclusiveMinimum": 0,
+            "title": "H",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "x",
+          "y",
+          "w",
+          "h"
+        ],
+        "title": "Letterbox",
+        "type": "object"
+      },
+      "NoteEntry": {
+        "additionalProperties": false,
+        "description": "One background note or observation. `at` is an ISO-8601 timestamp string.",
+        "properties": {
+          "at": {
+            "title": "At",
+            "type": "string"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "app": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "App"
+          }
+        },
+        "required": [
+          "at",
+          "text"
+        ],
+        "title": "NoteEntry",
+        "type": "object"
+      },
+      "Observe": {
+        "additionalProperties": false,
+        "description": "Client → server: may the observer note what changed on screen?",
+        "properties": {
+          "type": {
+            "const": "observe",
+            "default": "observe",
+            "title": "Type",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "frame": {
+            "title": "Frame",
+            "type": "string"
+          },
+          "previous": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Previous"
+          },
+          "active_window": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ActiveWindow"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "recent_notes": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Recent Notes",
+            "type": "array"
+          },
+          "summary": {
+            "default": "",
+            "title": "Summary",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "frame"
+        ],
+        "title": "Observe",
+        "type": "object"
+      },
+      "Ping": {
+        "additionalProperties": false,
+        "description": "Client → server: keep the session alive (every 30 s).",
+        "properties": {
+          "type": {
+            "const": "ping",
+            "default": "ping",
+            "title": "Type",
+            "type": "string"
+          }
+        },
+        "title": "Ping",
+        "type": "object"
+      },
+      "RemoteState": {
+        "additionalProperties": false,
+        "description": "Client → server: whether the PC allows its owner's phone in, and what the bee is doing.",
+        "properties": {
+          "type": {
+            "const": "remote.state",
+            "default": "remote.state",
+            "title": "Type",
+            "type": "string"
+          },
+          "allowed": {
+            "title": "Allowed",
+            "type": "boolean"
+          },
+          "mode": {
+            "default": "idle",
+            "enum": [
+              "idle",
+              "watching",
+              "asking",
+              "driving"
+            ],
+            "title": "Mode",
+            "type": "string"
+          },
+          "active_app": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Active App"
+          }
+        },
+        "required": [
+          "allowed"
+        ],
+        "title": "RemoteState",
+        "type": "object"
+      },
+      "Screen": {
+        "additionalProperties": false,
+        "description": "The real screen and the coordinates the model works in (`hello`).",
+        "properties": {
+          "width": {
+            "exclusiveMinimum": 0,
+            "title": "Width",
+            "type": "integer"
+          },
+          "height": {
+            "exclusiveMinimum": 0,
+            "title": "Height",
+            "type": "integer"
+          },
+          "frame_w": {
+            "default": 1280,
+            "exclusiveMinimum": 0,
+            "maximum": 3840,
+            "title": "Frame W",
+            "type": "integer"
+          },
+          "frame_h": {
+            "default": 720,
+            "exclusiveMinimum": 0,
+            "maximum": 2400,
+            "title": "Frame H",
+            "type": "integer"
+          },
+          "letterbox": {
+            "$ref": "#/$defs/Letterbox"
+          }
+        },
+        "required": [
+          "width",
+          "height",
+          "letterbox"
+        ],
+        "title": "Screen",
+        "type": "object"
+      },
+      "SnapshotResult": {
+        "additionalProperties": false,
+        "description": "Client → server: the screen a phone asked for, or `private` when it may not be shown.",
+        "properties": {
+          "type": {
+            "const": "snapshot.result",
+            "default": "snapshot.result",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "frame": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Frame"
+          },
+          "private": {
+            "default": false,
+            "title": "Private",
+            "type": "boolean"
+          },
+          "active_window": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ActiveWindow"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          }
+        },
+        "required": [
+          "re"
+        ],
+        "title": "SnapshotResult",
+        "type": "object"
+      },
+      "Summarize": {
+        "additionalProperties": false,
+        "description": "Client → server: compact these notes into a session summary.",
+        "properties": {
+          "type": {
+            "const": "summarize",
+            "default": "summarize",
+            "title": "Type",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "notes": {
+            "items": {
+              "$ref": "#/$defs/NoteEntry"
+            },
+            "title": "Notes",
+            "type": "array"
+          },
+          "summary": {
+            "default": "",
+            "title": "Summary",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "title": "Summarize",
+        "type": "object"
+      },
+      "TurnCancel": {
+        "additionalProperties": false,
+        "description": "Client → server: STOP; cancel the turn with this id.",
+        "properties": {
+          "type": {
+            "const": "turn.cancel",
+            "default": "turn.cancel",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          }
+        },
+        "required": [
+          "re"
+        ],
+        "title": "TurnCancel",
+        "type": "object"
+      },
+      "TurnContext": {
+        "additionalProperties": false,
+        "description": "What the client adds to a turn: the session summary, recent notes and pinned notes.",
+        "properties": {
+          "summary": {
+            "default": "",
+            "title": "Summary",
+            "type": "string"
+          },
+          "notes": {
+            "items": {
+              "$ref": "#/$defs/NoteEntry"
+            },
+            "title": "Notes",
+            "type": "array"
+          },
+          "pinned": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Pinned",
+            "type": "array"
+          }
+        },
+        "title": "TurnContext",
+        "type": "object"
+      },
+      "TurnStart": {
+        "additionalProperties": false,
+        "description": "Client → server: the user asked something, with the frame the question is about.\n\n`origin` is \"phone\" when the turn came in as `remote.turn`; `remote_id` is then the phone's\nown turn id. Both default so a client that predates the phone app stays valid.",
+        "properties": {
+          "type": {
+            "const": "turn.start",
+            "default": "turn.start",
+            "title": "Type",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "frame": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Frame"
+          },
+          "active_window": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ActiveWindow"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "context": {
+            "$ref": "#/$defs/TurnContext"
+          },
+          "history": {
+            "items": {
+              "$ref": "#/$defs/HistoryEntry"
+            },
+            "maxItems": 12,
+            "title": "History",
+            "type": "array"
+          },
+          "allow_actions": {
+            "title": "Allow Actions",
+            "type": "boolean"
+          },
+          "speak": {
+            "default": false,
+            "title": "Speak",
+            "type": "boolean"
+          },
+          "origin": {
+            "default": "desktop",
+            "enum": [
+              "phone",
+              "desktop"
+            ],
+            "title": "Origin",
+            "type": "string"
+          },
+          "remote_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Remote Id"
+          }
+        },
+        "required": [
+          "id",
+          "text",
+          "allow_actions"
+        ],
+        "title": "TurnStart",
+        "type": "object"
+      },
+      "WindowArea": {
+        "additionalProperties": false,
+        "description": "Where a window is, in pixels of the frame it goes with.",
+        "properties": {
+          "x": {
+            "minimum": 0,
+            "title": "X",
+            "type": "integer"
+          },
+          "y": {
+            "minimum": 0,
+            "title": "Y",
+            "type": "integer"
+          },
+          "w": {
+            "minimum": 0,
+            "title": "W",
+            "type": "integer"
+          },
+          "h": {
+            "minimum": 0,
+            "title": "H",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "x",
+          "y",
+          "w",
+          "h"
+        ],
+        "title": "WindowArea",
+        "type": "object"
+      }
+    },
+    "discriminator": {
+      "mapping": {
+        "action.result": "#/$defs/ActionResult",
+        "ask.done": "#/$defs/AskDone",
+        "ask.pending": "#/$defs/AskPending",
+        "confirm.done": "#/$defs/ConfirmDone",
+        "confirm.pending": "#/$defs/ConfirmPending",
+        "hello": "#/$defs/Hello",
+        "observe": "#/$defs/Observe",
+        "ping": "#/$defs/Ping",
+        "remote.state": "#/$defs/RemoteState",
+        "snapshot.result": "#/$defs/SnapshotResult",
+        "summarize": "#/$defs/Summarize",
+        "turn.cancel": "#/$defs/TurnCancel",
+        "turn.start": "#/$defs/TurnStart"
+      },
+      "propertyName": "type"
+    },
+    "oneOf": [
+      {
+        "$ref": "#/$defs/Hello"
+      },
+      {
+        "$ref": "#/$defs/TurnStart"
+      },
+      {
+        "$ref": "#/$defs/ActionResult"
+      },
+      {
+        "$ref": "#/$defs/Observe"
+      },
+      {
+        "$ref": "#/$defs/Summarize"
+      },
+      {
+        "$ref": "#/$defs/TurnCancel"
+      },
+      {
+        "$ref": "#/$defs/Ping"
+      },
+      {
+        "$ref": "#/$defs/RemoteState"
+      },
+      {
+        "$ref": "#/$defs/ConfirmPending"
+      },
+      {
+        "$ref": "#/$defs/ConfirmDone"
+      },
+      {
+        "$ref": "#/$defs/AskPending"
+      },
+      {
+        "$ref": "#/$defs/AskDone"
+      },
+      {
+        "$ref": "#/$defs/SnapshotResult"
+      }
+    ]
+  },
+  "server": {
+    "$defs": {
+      "ActionRequest": {
+        "additionalProperties": false,
+        "description": "Server → client: run one `desktop.*` tool locally and answer with `action.result`.",
+        "properties": {
+          "type": {
+            "const": "action.request",
+            "default": "action.request",
+            "title": "Type",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "tool": {
+            "title": "Tool",
+            "type": "string"
+          },
+          "args": {
+            "additionalProperties": true,
+            "title": "Args",
+            "type": "object"
+          },
+          "why": {
+            "anyOf": [
+              {
+                "maxLength": 120,
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Why"
+          },
+          "needs_confirmation": {
+            "default": false,
+            "title": "Needs Confirmation",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "re",
+          "tool"
+        ],
+        "title": "ActionRequest",
+        "type": "object"
+      },
+      "BeeInfo": {
+        "additionalProperties": false,
+        "description": "The Desktop bee the session runs as.",
+        "properties": {
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "name": {
+            "title": "Name",
+            "type": "string"
+          },
+          "avatar_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Avatar Url"
+          }
+        },
+        "required": [
+          "id",
+          "name"
+        ],
+        "title": "BeeInfo",
+        "type": "object"
+      },
+      "ErrorMessage": {
+        "additionalProperties": false,
+        "description": "Server → client: something was refused. `code` is from ERROR_* or added by the server.",
+        "properties": {
+          "type": {
+            "const": "error",
+            "default": "error",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Re"
+          },
+          "code": {
+            "title": "Code",
+            "type": "string"
+          },
+          "message": {
+            "default": "",
+            "title": "Message",
+            "type": "string"
+          },
+          "retry_after": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Retry After"
+          }
+        },
+        "required": [
+          "code"
+        ],
+        "title": "ErrorMessage",
+        "type": "object"
+      },
+      "Notice": {
+        "additionalProperties": false,
+        "description": "Server → client: a notification for this person (a reminder, a timer, a message).\n\nBiflok sends it when the person's notification channels route to Desktop Bee; the client\nshows it as a desktop notification. It asks for no answer.",
+        "properties": {
+          "type": {
+            "const": "notice",
+            "default": "notice",
+            "title": "Type",
+            "type": "string"
+          },
+          "id": {
+            "maxLength": 64,
+            "minLength": 1,
+            "title": "Id",
+            "type": "string"
+          },
+          "title": {
+            "default": "",
+            "maxLength": 200,
+            "title": "Title",
+            "type": "string"
+          },
+          "text": {
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "text"
+        ],
+        "title": "Notice",
+        "type": "object"
+      },
+      "ObservationNote": {
+        "additionalProperties": false,
+        "description": "One observation the server made from a frame.",
+        "properties": {
+          "text": {
+            "title": "Text",
+            "type": "string"
+          },
+          "app": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "App"
+          },
+          "activity": {
+            "enum": [
+              "coding",
+              "reading",
+              "writing",
+              "meeting",
+              "browsing",
+              "media",
+              "idle",
+              "other"
+            ],
+            "title": "Activity",
+            "type": "string"
+          },
+          "importance": {
+            "maximum": 3,
+            "minimum": 1,
+            "title": "Importance",
+            "type": "integer"
+          },
+          "tags": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Tags",
+            "type": "array"
+          }
+        },
+        "required": [
+          "text",
+          "activity",
+          "importance"
+        ],
+        "title": "ObservationNote",
+        "type": "object"
+      },
+      "ObserveResult": {
+        "additionalProperties": false,
+        "description": "Server → client: a note, or a reason the frame was not worth a note.",
+        "properties": {
+          "type": {
+            "const": "observe.result",
+            "default": "observe.result",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/ObservationNote"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          },
+          "skip_reason": {
+            "anyOf": [
+              {
+                "enum": [
+                  "unchanged",
+                  "blocked"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Skip Reason"
+          }
+        },
+        "required": [
+          "re"
+        ],
+        "title": "ObserveResult",
+        "type": "object"
+      },
+      "Pong": {
+        "additionalProperties": false,
+        "description": "Server → client: the answer to `ping`.",
+        "properties": {
+          "type": {
+            "const": "pong",
+            "default": "pong",
+            "title": "Type",
+            "type": "string"
+          }
+        },
+        "title": "Pong",
+        "type": "object"
+      },
+      "RemoteAnswer": {
+        "additionalProperties": false,
+        "description": "Server → client: the phone answered the question card of this action.",
+        "properties": {
+          "type": {
+            "const": "remote.answer",
+            "default": "remote.answer",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "text": {
+            "maxLength": 4000,
+            "title": "Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "re",
+          "text"
+        ],
+        "title": "RemoteAnswer",
+        "type": "object"
+      },
+      "RemoteAttached": {
+        "additionalProperties": false,
+        "description": "Server → client: how many of the owner's phones are watching this session (0 = none).",
+        "properties": {
+          "type": {
+            "const": "remote.attached",
+            "default": "remote.attached",
+            "title": "Type",
+            "type": "string"
+          },
+          "phones": {
+            "minimum": 0,
+            "title": "Phones",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "phones"
+        ],
+        "title": "RemoteAttached",
+        "type": "object"
+      },
+      "RemoteCancel": {
+        "additionalProperties": false,
+        "description": "Server → client: STOP from the phone, for this turn.",
+        "properties": {
+          "type": {
+            "const": "remote.cancel",
+            "default": "remote.cancel",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          }
+        },
+        "required": [
+          "re"
+        ],
+        "title": "RemoteCancel",
+        "type": "object"
+      },
+      "RemoteConfirm": {
+        "additionalProperties": false,
+        "description": "Server → client: the phone answered the confirm card of this action.",
+        "properties": {
+          "type": {
+            "const": "remote.confirm",
+            "default": "remote.confirm",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "ok": {
+            "title": "Ok",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "re",
+          "ok"
+        ],
+        "title": "RemoteConfirm",
+        "type": "object"
+      },
+      "RemoteSnapshot": {
+        "additionalProperties": false,
+        "description": "Server → client: the phone asks for one fresh frame; answer with `snapshot.result`.",
+        "properties": {
+          "type": {
+            "const": "remote.snapshot",
+            "default": "remote.snapshot",
+            "title": "Type",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "id"
+        ],
+        "title": "RemoteSnapshot",
+        "type": "object"
+      },
+      "RemoteTurn": {
+        "additionalProperties": false,
+        "description": "Server → client: the owner's phone asks something; run it like a typed turn.",
+        "properties": {
+          "type": {
+            "const": "remote.turn",
+            "default": "remote.turn",
+            "title": "Type",
+            "type": "string"
+          },
+          "id": {
+            "title": "Id",
+            "type": "string"
+          },
+          "text": {
+            "maxLength": 4000,
+            "title": "Text",
+            "type": "string"
+          },
+          "allow_actions": {
+            "default": false,
+            "title": "Allow Actions",
+            "type": "boolean"
+          },
+          "speak": {
+            "default": false,
+            "title": "Speak",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "text"
+        ],
+        "title": "RemoteTurn",
+        "type": "object"
+      },
+      "RemoteWatch": {
+        "additionalProperties": false,
+        "description": "Server → client: the phone turns Watching on or off.",
+        "properties": {
+          "type": {
+            "const": "remote.watch",
+            "default": "remote.watch",
+            "title": "Type",
+            "type": "string"
+          },
+          "on": {
+            "title": "On",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "on"
+        ],
+        "title": "RemoteWatch",
+        "type": "object"
+      },
+      "SummarizeResult": {
+        "additionalProperties": false,
+        "description": "Server → client: the compacted summary.",
+        "properties": {
+          "type": {
+            "const": "summarize.result",
+            "default": "summarize.result",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "summary": {
+            "title": "Summary",
+            "type": "string"
+          }
+        },
+        "required": [
+          "re",
+          "summary"
+        ],
+        "title": "SummarizeResult",
+        "type": "object"
+      },
+      "TurnDelta": {
+        "additionalProperties": false,
+        "description": "Server → client: one streamed piece of the reply text.",
+        "properties": {
+          "type": {
+            "const": "turn.delta",
+            "default": "turn.delta",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "text": {
+            "title": "Text",
+            "type": "string"
+          }
+        },
+        "required": [
+          "re",
+          "text"
+        ],
+        "title": "TurnDelta",
+        "type": "object"
+      },
+      "TurnReply": {
+        "additionalProperties": false,
+        "description": "Server → client: the turn is over; `stopped` says why if it was not a plain answer.",
+        "properties": {
+          "type": {
+            "const": "turn.reply",
+            "default": "turn.reply",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "text": {
+            "default": "",
+            "title": "Text",
+            "type": "string"
+          },
+          "stopped": {
+            "anyOf": [
+              {
+                "enum": [
+                  "done",
+                  "step_cap",
+                  "budget",
+                  "cancelled",
+                  "client_timeout",
+                  "error"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Stopped"
+          },
+          "steps": {
+            "default": 0,
+            "minimum": 0,
+            "title": "Steps",
+            "type": "integer"
+          },
+          "audio_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Audio Url"
+          }
+        },
+        "required": [
+          "re"
+        ],
+        "title": "TurnReply",
+        "type": "object"
+      },
+      "TurnStatus": {
+        "additionalProperties": false,
+        "description": "Server → client: what the turn is doing now.",
+        "properties": {
+          "type": {
+            "const": "turn.status",
+            "default": "turn.status",
+            "title": "Type",
+            "type": "string"
+          },
+          "re": {
+            "title": "Re",
+            "type": "string"
+          },
+          "state": {
+            "enum": [
+              "thinking",
+              "acting",
+              "waiting_user"
+            ],
+            "title": "State",
+            "type": "string"
+          },
+          "step": {
+            "default": 0,
+            "minimum": 0,
+            "title": "Step",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "re",
+          "state"
+        ],
+        "title": "TurnStatus",
+        "type": "object"
+      },
+      "Welcome": {
+        "additionalProperties": false,
+        "description": "Server → client: the session is accepted.",
+        "properties": {
+          "type": {
+            "const": "welcome",
+            "default": "welcome",
+            "title": "Type",
+            "type": "string"
+          },
+          "session": {
+            "title": "Session",
+            "type": "string"
+          },
+          "bee": {
+            "$ref": "#/$defs/BeeInfo"
+          },
+          "settings": {
+            "$ref": "#/$defs/WelcomeSettings"
+          }
+        },
+        "required": [
+          "session",
+          "bee",
+          "settings"
+        ],
+        "title": "Welcome",
+        "type": "object"
+      },
+      "WelcomeSettings": {
+        "additionalProperties": false,
+        "description": "Server settings the client needs for this session.",
+        "properties": {
+          "max_steps": {
+            "default": 25,
+            "maximum": 60,
+            "minimum": 1,
+            "title": "Max Steps",
+            "type": "integer"
+          },
+          "observe_min_seconds": {
+            "default": 20,
+            "minimum": 1,
+            "title": "Observe Min Seconds",
+            "type": "integer"
+          },
+          "confirm_tools": {
+            "items": {
+              "type": "string"
+            },
+            "title": "Confirm Tools",
+            "type": "array"
+          }
+        },
+        "title": "WelcomeSettings",
+        "type": "object"
+      }
+    },
+    "discriminator": {
+      "mapping": {
+        "action.request": "#/$defs/ActionRequest",
+        "error": "#/$defs/ErrorMessage",
+        "notice": "#/$defs/Notice",
+        "observe.result": "#/$defs/ObserveResult",
+        "pong": "#/$defs/Pong",
+        "remote.answer": "#/$defs/RemoteAnswer",
+        "remote.attached": "#/$defs/RemoteAttached",
+        "remote.cancel": "#/$defs/RemoteCancel",
+        "remote.confirm": "#/$defs/RemoteConfirm",
+        "remote.snapshot": "#/$defs/RemoteSnapshot",
+        "remote.turn": "#/$defs/RemoteTurn",
+        "remote.watch": "#/$defs/RemoteWatch",
+        "summarize.result": "#/$defs/SummarizeResult",
+        "turn.delta": "#/$defs/TurnDelta",
+        "turn.reply": "#/$defs/TurnReply",
+        "turn.status": "#/$defs/TurnStatus",
+        "welcome": "#/$defs/Welcome"
+      },
+      "propertyName": "type"
+    },
+    "oneOf": [
+      {
+        "$ref": "#/$defs/Welcome"
+      },
+      {
+        "$ref": "#/$defs/TurnStatus"
+      },
+      {
+        "$ref": "#/$defs/TurnDelta"
+      },
+      {
+        "$ref": "#/$defs/ActionRequest"
+      },
+      {
+        "$ref": "#/$defs/TurnReply"
+      },
+      {
+        "$ref": "#/$defs/ObserveResult"
+      },
+      {
+        "$ref": "#/$defs/SummarizeResult"
+      },
+      {
+        "$ref": "#/$defs/ErrorMessage"
+      },
+      {
+        "$ref": "#/$defs/Pong"
+      },
+      {
+        "$ref": "#/$defs/RemoteTurn"
+      },
+      {
+        "$ref": "#/$defs/RemoteCancel"
+      },
+      {
+        "$ref": "#/$defs/RemoteConfirm"
+      },
+      {
+        "$ref": "#/$defs/RemoteAnswer"
+      },
+      {
+        "$ref": "#/$defs/RemoteSnapshot"
+      },
+      {
+        "$ref": "#/$defs/RemoteWatch"
+      },
+      {
+        "$ref": "#/$defs/RemoteAttached"
+      },
+      {
+        "$ref": "#/$defs/Notice"
+      }
+    ]
+  }
+}

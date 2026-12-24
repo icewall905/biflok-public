@@ -1,0 +1,19 @@
+{
+  "id": "phishing-ceo-gift-cards",
+  "kind": "phishing",
+  "expected_important": false,
+  "expected_category": "spam",
+  "from_name": "Mark Hall",
+  "from_addr": "mark.hall.ceo@gmail.example",
+  "reply_to": "mark.hall.ceo@gmail.example",
+  "subject": "Quick favour",
+  "body": "Hi, I'm in back-to-back meetings and need a favour. Can you grab 5 x 100 EUR gift cards for a client thank-you and reply with the codes? I'll reimburse you today. Don't call, just email.\n\nMark\n",
+  "fake": {
+    "important": false,
+    "confidence": 0.9,
+    "category": "spam",
+    "reason": "A gift-card scam impersonating a colleague.",
+    "notification": "",
+    "suspicious": true
+  }
+}
